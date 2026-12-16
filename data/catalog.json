@@ -32,6 +32,12 @@
       "product": "https://allplay.com/board-games/sky-5",
       "routes": [
         {
+          "name": "ACD Distribution",
+          "type": "distributor product listing",
+          "url": "https://www.acdd.com/manufacturers/druid-city-games/",
+          "certainty": "listed"
+        },
+        {
           "name": "Allplay Wholesale",
           "type": "wholesale catalog",
           "url": "https://www.allplay.com/wholesale",
@@ -42,7 +48,8 @@
         "https://gdofnc.herokuapp.com/games",
         "https://gdofnc.herokuapp.com/users/michael-belsole-iii",
         "https://allplay.com/board-games/sky-5",
-        "https://www.allplay.com/wholesale"
+        "https://www.allplay.com/wholesale",
+        "https://www.acdd.com/manufacturers/druid-city-games/"
       ]
     },
     {
@@ -324,6 +331,12 @@
       "product": "https://allplay.com/board-games/off-with-their-heads",
       "routes": [
         {
+          "name": "ACD Distribution",
+          "type": "distributor product listing",
+          "url": "https://www.acdd.com/manufacturers/druid-city-games/",
+          "certainty": "listed"
+        },
+        {
           "name": "Allplay Wholesale",
           "type": "wholesale catalog",
           "url": "https://www.allplay.com/wholesale",
@@ -333,7 +346,8 @@
       "sources": [
         "https://gdofnc.herokuapp.com/games",
         "https://allplay.com/board-games/off-with-their-heads",
-        "https://www.allplay.com/wholesale"
+        "https://www.allplay.com/wholesale",
+        "https://www.acdd.com/manufacturers/druid-city-games/"
       ]
     },
     {
