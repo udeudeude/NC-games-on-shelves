@@ -4,7 +4,7 @@ A research-backed initiative to help stores stock tabletop games by North Caroli
 
 ## First working version (December 16, 2026)
 
-- [Retailer catalog prototype](index.html) with title/designer/publisher search, geography, age, supplier filters, awards, sourcing links, and print shortlist. The static app reads [17 researched game editions](data/catalog.json).
+- [Retailer catalog prototype](index.html) with title/designer/publisher search, geography, age, supplier filters, awards, sourcing links, and print shortlist. The static app reads [19 researched game editions](data/catalog.json).
 - [One-page retailer handout generator](scripts/build_flyer.py), producing a six-game PDF from the same catalog.
 - [PDF download from the latest GitHub Actions run](actions/workflows/verify.yml). The successful workflow builds the PDF as a downloadable artifact; it is not yet checked into the repository as a binary.
 - [Evidence notebook](research/2026-12-16-commercial-leads.md) and [research method](docs/research-method.md).
