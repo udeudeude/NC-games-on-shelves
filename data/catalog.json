@@ -1,0 +1,684 @@
+{
+  "schemaVersion": 1,
+  "researchedOn": "2026-12-16",
+  "availabilityDisclaimer": "A wholesale listing does not confirm live inventory, account eligibility, or terms. Verify directly before ordering.",
+  "calliopeDisclaimer": "Calliope Games publishes a Spindale, NC postal address, while its Faire storefront identifies Redmond, WA. Do not treat its corporate headquarters as verified in North Carolina.",
+  "games": [
+    {
+      "id": "sky-5",
+      "work": "sky-5",
+      "name": "Sky 5",
+      "designers": [
+        "Mike Belsole",
+        "Grace Kendall"
+      ],
+      "publisher": "Druid City Games",
+      "connection": "designer",
+      "region": "Asheville chapter",
+      "regionBasis": "Mike Belsole's GDofNC profile identifies Asheville chapter; Grace Kendall location not independently checked.",
+      "age": 8,
+      "players": [
+        2,
+        6
+      ],
+      "minutes": [
+        15,
+        30
+      ],
+      "msrp": 15,
+      "sku": "DCG-DCGSKY01000",
+      "category": "Push-your-luck cards",
+      "status": "published",
+      "product": "https://allplay.com/board-games/sky-5",
+      "routes": [
+        {
+          "name": "Allplay Wholesale",
+          "type": "wholesale catalog",
+          "url": "https://www.allplay.com/wholesale",
+          "certainty": "listed"
+        }
+      ],
+      "sources": [
+        "https://gdofnc.herokuapp.com/games",
+        "https://gdofnc.herokuapp.com/users/michael-belsole-iii",
+        "https://allplay.com/board-games/sky-5",
+        "https://www.allplay.com/wholesale"
+      ]
+    },
+    {
+      "id": "bullseye",
+      "work": "bullseye",
+      "name": "Bullseye",
+      "designers": [
+        "Mike Belsole",
+        "Grace Kendall"
+      ],
+      "publisher": "25th Century Games",
+      "connection": "designer",
+      "region": "Asheville chapter",
+      "regionBasis": "Mike Belsole GDofNC Asheville chapter; Grace Kendall location not verified.",
+      "age": 10,
+      "players": [
+        3,
+        8
+      ],
+      "minutes": [
+        25,
+        25
+      ],
+      "msrp": null,
+      "sku": null,
+      "category": "Cooperative word game",
+      "status": "published",
+      "product": "https://25thcenturygames.com/products/bullseye",
+      "routes": [],
+      "sources": [
+        "https://gdofnc.herokuapp.com/games",
+        "https://gdofnc.herokuapp.com/users/michael-belsole-iii",
+        "https://25thcenturygames.com/products/bullseye"
+      ]
+    },
+    {
+      "id": "smug-owls",
+      "work": "smug-owls",
+      "name": "Smug Owls",
+      "designers": [
+        "Mike Belsole",
+        "Grace Kendall"
+      ],
+      "publisher": "Runaway Parade Games",
+      "connection": "designer",
+      "region": "Asheville chapter",
+      "regionBasis": "Mike Belsole GDofNC Asheville chapter; Grace Kendall location not independently checked.",
+      "age": 8,
+      "players": [
+        3,
+        15
+      ],
+      "minutes": [
+        15,
+        20
+      ],
+      "msrp": null,
+      "sku": null,
+      "category": "Riddle party game",
+      "status": "published",
+      "product": "https://www.runawayparade.com/shop/p/smug-owls-card-game",
+      "routes": [
+        {
+          "name": "Runaway Parade Retailers",
+          "type": "publisher wholesale inquiry",
+          "url": "https://www.runawayparade.com/retailers",
+          "certainty": "listed"
+        },
+        {
+          "name": "Faire (Runaway Parade)",
+          "type": "wholesale marketplace via publisher link",
+          "url": "https://www.runawayparade.com/retailers",
+          "certainty": "publisher-directed"
+        }
+      ],
+      "awards": [
+        {
+          "name": "Origins Awards",
+          "year": 2023,
+          "result": "Winner",
+          "category": "Best Party/Social Game",
+          "source": "https://boardgamegeek.com/boardgame/393343/smug-owls",
+          "note": "2023 award cycle; presented in June 2024."
+        },
+        {
+          "name": "Mensa Recommended",
+          "year": 2024,
+          "result": "Recommended",
+          "source": "https://boardgamegeek.com/boardgame/393343/smug-owls"
+        }
+      ],
+      "sources": [
+        "https://gdofnc.herokuapp.com/games",
+        "https://gdofnc.herokuapp.com/users/michael-belsole-iii",
+        "https://boardgamegeek.com/boardgame/393343/smug-owls",
+        "https://www.runawayparade.com/retailers"
+      ]
+    },
+    {
+      "id": "holi",
+      "work": "holi",
+      "name": "Holi: Festival of Colors",
+      "designers": [
+        "Julio E. Nazario"
+      ],
+      "publisher": "Floodgate Games",
+      "connection": "designer",
+      "region": "Asheville",
+      "regionBasis": "Designer explicitly identifies Asheville on GDofNC profile.",
+      "age": null,
+      "players": [
+        2,
+        4
+      ],
+      "minutes": [
+        20,
+        40
+      ],
+      "msrp": null,
+      "sku": "FGG-HFC",
+      "category": "Three-dimensional strategy",
+      "status": "publisher sold out",
+      "product": "https://floodgate.games/products/holi",
+      "routes": [],
+      "sources": [
+        "https://gdofnc.herokuapp.com/games",
+        "https://gdofnc.herokuapp.com/users/julio-nazario",
+        "https://floodgate.games/products/holi"
+      ],
+      "warning": "Publisher page currently says sold out; wholesale availability unknown. Age varies across translated rulebooks; verify US box."
+    },
+    {
+      "id": "tether",
+      "work": "tether",
+      "name": "Tether",
+      "designers": [
+        "Mark McGee"
+      ],
+      "publisher": "How to Steam Broccoli",
+      "connection": "nc-designer-publisher",
+      "region": "Triangle",
+      "regionBasis": "Mark McGee GDofNC Triangle profile; publisher NC connection requires further corporate-location verification.",
+      "age": null,
+      "players": [
+        2,
+        4
+      ],
+      "minutes": [
+        15,
+        15
+      ],
+      "msrp": 20,
+      "sku": "HSB-TE",
+      "category": "Two-sided number cards",
+      "status": "published",
+      "product": "https://allplay.com/board-games/tether",
+      "routes": [
+        {
+          "name": "Allplay",
+          "type": "publisher-reported retail wholesale partnership",
+          "url": "https://www.howtosteambroccoli.com/",
+          "certainty": "historical partnership, current stock unverified"
+        }
+      ],
+      "sources": [
+        "https://gdofnc.herokuapp.com/games",
+        "https://gdofnc.herokuapp.com/users/mark-mcgee",
+        "https://allplay.com/board-games/tether",
+        "https://www.howtosteambroccoli.com/"
+      ]
+    },
+    {
+      "id": "dont-botch-broccoli",
+      "work": "dont-botch-broccoli",
+      "name": "Don't Botch the Broccoli",
+      "designers": [
+        "Mark McGee"
+      ],
+      "publisher": "How to Steam Broccoli",
+      "connection": "nc-designer-publisher",
+      "region": "Triangle",
+      "regionBasis": "Designer Mark McGee lists Triangle chapter; publisher location not independently verified.",
+      "age": 14,
+      "players": [
+        3,
+        5
+      ],
+      "minutes": [
+        5,
+        5
+      ],
+      "msrp": 15,
+      "sku": "HSB-DBTB",
+      "category": "Fast simultaneous cards",
+      "status": "published",
+      "product": "https://www.allplay.com/board-games/dont-botch-the-broccoli",
+      "routes": [
+        {
+          "name": "Allplay Wholesale",
+          "type": "wholesale catalog",
+          "url": "https://www.allplay.com/wholesale",
+          "certainty": "listed"
+        }
+      ],
+      "sources": [
+        "https://gdofnc.herokuapp.com/games",
+        "https://gdofnc.herokuapp.com/users/mark-mcgee",
+        "https://www.allplay.com/board-games/dont-botch-the-broccoli",
+        "https://www.allplay.com/wholesale"
+      ]
+    },
+    {
+      "id": "mountain-goats-legacy",
+      "work": "mountain-goats-legacy",
+      "name": "Mountain Goats: Legacy",
+      "designers": [
+        "Alex Cutler",
+        "Mike Mihealsick"
+      ],
+      "publisher": "Allplay",
+      "connection": "designer",
+      "region": "Triangle / NC chapter not verified",
+      "regionBasis": "Alex Cutler GDofNC profile says Wake Forest, NC; second designer location unverified.",
+      "age": 7,
+      "players": [
+        2,
+        5
+      ],
+      "minutes": [
+        25,
+        25
+      ],
+      "msrp": 40,
+      "sku": "GME-MGL",
+      "category": "Family dice adventure",
+      "status": "published",
+      "product": "https://allplay.com/board-games/mountain-goats-legacy",
+      "routes": [
+        {
+          "name": "Allplay Wholesale",
+          "type": "wholesale catalog",
+          "url": "https://www.allplay.com/wholesale",
+          "certainty": "listed"
+        }
+      ],
+      "sources": [
+        "https://gdofnc.herokuapp.com/games",
+        "https://gdofnc.herokuapp.com/users/alex-cutler",
+        "https://allplay.com/board-games/mountain-goats-legacy",
+        "https://www.allplay.com/wholesale"
+      ]
+    },
+    {
+      "id": "off-with-their-heads",
+      "work": "off-with-their-heads",
+      "name": "Off With Their Heads!",
+      "designers": [
+        "Mike Mihealsick"
+      ],
+      "publisher": "Druid City Games",
+      "connection": "designer",
+      "region": "NC, subregion unverified",
+      "regionBasis": "GDofNC member; profile location not independently verified.",
+      "age": 14,
+      "players": [
+        2,
+        4
+      ],
+      "minutes": [
+        30,
+        30
+      ],
+      "msrp": 25,
+      "sku": "DCG-DCGOWTH01000",
+      "category": "Reveal-and-write strategy",
+      "status": "published",
+      "product": "https://allplay.com/board-games/off-with-their-heads",
+      "routes": [
+        {
+          "name": "Allplay Wholesale",
+          "type": "wholesale catalog",
+          "url": "https://www.allplay.com/wholesale",
+          "certainty": "listed"
+        }
+      ],
+      "sources": [
+        "https://gdofnc.herokuapp.com/games",
+        "https://allplay.com/board-games/off-with-their-heads",
+        "https://www.allplay.com/wholesale"
+      ]
+    },
+    {
+      "id": "message-from-stars",
+      "work": "message-from-stars",
+      "name": "A Message From the Stars",
+      "designers": [
+        "Clarence Simpson"
+      ],
+      "publisher": "Allplay",
+      "connection": "designer",
+      "region": "Triangle",
+      "regionBasis": "GDofNC member profile Triangle.",
+      "age": 11,
+      "players": [
+        2,
+        8
+      ],
+      "minutes": [
+        45,
+        45
+      ],
+      "msrp": 40,
+      "sku": "GME-MFS",
+      "category": "Deduction and words",
+      "status": "published",
+      "product": "https://www.allplay.com/board-games/a-message-from-the-stars",
+      "routes": [],
+      "sources": [
+        "https://gdofnc.herokuapp.com/games",
+        "https://gdofnc.herokuapp.com/users/clarence-simpson",
+        "https://www.allplay.com/board-games/a-message-from-the-stars"
+      ]
+    },
+    {
+      "id": "chomp",
+      "work": "chomp",
+      "name": "Chomp",
+      "designers": [
+        "Clarence Simpson"
+      ],
+      "publisher": "Allplay",
+      "connection": "designer",
+      "region": "Triangle",
+      "regionBasis": "GDofNC member profile Triangle.",
+      "age": 10,
+      "players": [
+        1,
+        4
+      ],
+      "minutes": [
+        20,
+        20
+      ],
+      "msrp": 20,
+      "sku": "GME-CH",
+      "category": "Dinosaur card drafting",
+      "status": "published",
+      "product": "https://allplay.com/board-games/chomp",
+      "routes": [],
+      "sources": [
+        "https://gdofnc.herokuapp.com/games",
+        "https://gdofnc.herokuapp.com/users/clarence-simpson",
+        "https://allplay.com/board-games/chomp"
+      ]
+    },
+    {
+      "id": "critter-kitchen",
+      "work": "critter-kitchen",
+      "name": "Critter Kitchen",
+      "designers": [
+        "Alex Cutler"
+      ],
+      "publisher": "Cardboard Alchemy",
+      "connection": "designer",
+      "region": "Triangle",
+      "regionBasis": "Alex Cutler GDofNC profile says Wake Forest, NC.",
+      "age": 12,
+      "players": [
+        1,
+        5
+      ],
+      "minutes": [
+        60,
+        60
+      ],
+      "msrp": null,
+      "sku": "PCBA-CA05-GAMS-EN",
+      "category": "Worker-placement family strategy",
+      "status": "published",
+      "product": "https://allplay.com/board-games/critter-kitchen",
+      "routes": [],
+      "sources": [
+        "https://gdofnc.herokuapp.com/games",
+        "https://gdofnc.herokuapp.com/users/alex-cutler",
+        "https://allplay.com/board-games/critter-kitchen"
+      ],
+      "warning": "Product listing displays $45 while specifications list $39 MSRP; price withheld pending confirmation."
+    },
+    {
+      "id": "art-society",
+      "work": "art-society",
+      "name": "Art Society",
+      "designers": [
+        "Mitch Wallace"
+      ],
+      "publisher": "Mighty Boards",
+      "connection": "designer",
+      "region": "Triangle",
+      "regionBasis": "GDofNC profile lists Triangle.",
+      "age": 10,
+      "players": [
+        2,
+        4
+      ],
+      "minutes": [
+        30,
+        60
+      ],
+      "msrp": 40,
+      "sku": null,
+      "category": "Art-collecting family strategy",
+      "status": "published",
+      "product": "https://mighty-boards.com/3-art-society.html",
+      "routes": [],
+      "awards": [
+        {
+          "name": "Barnes & Noble Game of the Year",
+          "year": 2024,
+          "result": "Winner",
+          "source": "https://www.barnesandnobleinc.com/press-release/barnes-noble-announces-art-society-game-years/"
+        }
+      ],
+      "sources": [
+        "https://gdofnc.herokuapp.com/games",
+        "https://gdofnc.herokuapp.com/users/mitch-wallace",
+        "https://mighty-boards.com/3-art-society.html",
+        "https://www.barnesandnobleinc.com/press-release/barnes-noble-announces-art-society-game-years/"
+      ]
+    },
+    {
+      "id": "tsuro",
+      "work": "tsuro",
+      "name": "Tsuro: The Game of the Path",
+      "designers": [
+        "Tom McMurchie"
+      ],
+      "publisher": "Calliope Games",
+      "connection": "publisher-postal",
+      "region": "Spindale mailing address (business location unresolved)",
+      "regionBasis": "Calliope official contact shows Spindale NC PO box; Faire lists Redmond WA; headquarters unknown.",
+      "age": 8,
+      "players": [
+        2,
+        8
+      ],
+      "minutes": [
+        15,
+        20
+      ],
+      "msrp": 40,
+      "sku": "CLP020",
+      "category": "Family tile-laying",
+      "status": "published",
+      "product": "https://calliopegames.com/shop/tsuro-the-game-of-the-path/",
+      "routes": [
+        {
+          "name": "Faire",
+          "type": "wholesale marketplace",
+          "url": "https://www.faire.com/product/p_x90i8e6f7w",
+          "certainty": "listed"
+        },
+        {
+          "name": "Calliope retailer registration",
+          "type": "publisher retailer inquiry",
+          "url": "https://calliopegames.com/shop/",
+          "certainty": "program link"
+        }
+      ],
+      "sources": [
+        "https://calliopegames.com/contact-us/",
+        "https://www.faire.com/brand/b_b953ec1x4r",
+        "https://calliopegames.com/shop/tsuro-the-game-of-the-path/",
+        "https://www.faire.com/product/p_x90i8e6f7w"
+      ],
+      "warning": "NC connection is a published mailing address only; Faire separately identifies Redmond, Washington."
+    },
+    {
+      "id": "tsuro-anniversary",
+      "work": "tsuro",
+      "name": "Tsuro: 20th Anniversary Edition",
+      "designers": [
+        "Tom McMurchie"
+      ],
+      "publisher": "Calliope Games",
+      "connection": "publisher-postal",
+      "region": "Spindale mailing address (business location unresolved)",
+      "regionBasis": "Official Spindale NC mailing address; Faire lists Redmond WA.",
+      "age": 8,
+      "players": [
+        2,
+        8
+      ],
+      "minutes": [
+        15,
+        20
+      ],
+      "msrp": 50,
+      "sku": "CLP031",
+      "category": "Premium family tile-laying",
+      "status": "published",
+      "product": "https://calliopegames.com/shop/tsuro-the-game-of-the-path-20th/",
+      "routes": [
+        {
+          "name": "Faire",
+          "type": "wholesale marketplace",
+          "url": "https://www.faire.com/product/p_5e3xvbfnqs",
+          "certainty": "listed"
+        },
+        {
+          "name": "Calliope retailer registration",
+          "type": "publisher retailer inquiry",
+          "url": "https://calliopegames.com/shop/",
+          "certainty": "program link"
+        }
+      ],
+      "sources": [
+        "https://calliopegames.com/contact-us/",
+        "https://www.faire.com/brand/b_b953ec1x4r",
+        "https://calliopegames.com/shop/tsuro-the-game-of-the-path-20th/",
+        "https://www.faire.com/product/p_5e3xvbfnqs"
+      ],
+      "warning": "Separate retail edition. NC publisher status unresolved beyond mailing address."
+    },
+    {
+      "id": "tsuro-seas",
+      "work": "tsuro-seas",
+      "name": "Tsuro of the Seas",
+      "designers": [
+        "Tom McMurchie",
+        "Jordan Weisman"
+      ],
+      "publisher": "Calliope Games",
+      "connection": "publisher-postal",
+      "region": "Spindale mailing address (business location unresolved)",
+      "regionBasis": "Official NC PO box; Faire lists Redmond WA.",
+      "age": 8,
+      "players": [
+        2,
+        8
+      ],
+      "minutes": [
+        20,
+        40
+      ],
+      "msrp": 45,
+      "sku": "CLP119",
+      "category": "Family tile-laying",
+      "status": "published",
+      "product": "https://calliopegames.com/shop/tsuro-of-the-seas/",
+      "routes": [
+        {
+          "name": "Faire",
+          "type": "wholesale marketplace",
+          "url": "https://www.faire.com/product/p_el5jyxom01",
+          "certainty": "listed"
+        }
+      ],
+      "sources": [
+        "https://calliopegames.com/contact-us/",
+        "https://www.faire.com/brand/b_b953ec1x4r",
+        "https://calliopegames.com/shop/tsuro-of-the-seas/",
+        "https://www.faire.com/product/p_el5jyxom01"
+      ]
+    },
+    {
+      "id": "roll-for-it-red",
+      "work": "roll-for-it",
+      "name": "Roll For It! Red Edition",
+      "designers": [
+        "Chris Leder"
+      ],
+      "publisher": "Calliope Games",
+      "connection": "publisher-postal",
+      "region": "Spindale mailing address (business location unresolved)",
+      "regionBasis": "Official NC PO box; Faire lists Redmond WA.",
+      "age": 8,
+      "players": [
+        2,
+        4
+      ],
+      "minutes": [
+        20,
+        30
+      ],
+      "msrp": 20,
+      "sku": "CLP123Red",
+      "category": "Portable family dice",
+      "status": "published",
+      "product": "https://calliopegames.com/shop/roll-for-it-red-edition/",
+      "routes": [
+        {
+          "name": "Calliope retailer registration",
+          "type": "publisher retailer inquiry",
+          "url": "https://calliopegames.com/shop/",
+          "certainty": "program link"
+        }
+      ],
+      "sources": [
+        "https://calliopegames.com/contact-us/",
+        "https://www.faire.com/brand/b_b953ec1x4r",
+        "https://calliopegames.com/shop/roll-for-it-red-edition/"
+      ]
+    },
+    {
+      "id": "alpha-team",
+      "work": "alpha-team",
+      "name": "Alpha Team Mechanized Battle Force Go!",
+      "designers": [
+        "Quentin Burleson"
+      ],
+      "publisher": "How to Steam Broccoli",
+      "connection": "designer",
+      "region": "Asheville chapter",
+      "regionBasis": "Quentin Burleson GDofNC profile lists Asheville chapter.",
+      "age": null,
+      "players": [
+        1,
+        5
+      ],
+      "minutes": [
+        null,
+        null
+      ],
+      "msrp": null,
+      "sku": null,
+      "category": "Cooperative robot battle",
+      "status": "upcoming / pledge fulfillment",
+      "product": "https://www.allplay.com/board-games/alpha-team-mechanized-battle-force-go%21",
+      "routes": [],
+      "sources": [
+        "https://gdofnc.herokuapp.com/games",
+        "https://gdofnc.herokuapp.com/users/quentin-burleson",
+        "https://allplay.com/fulfillment/alpha-team-mech-battle-force",
+        "https://www.howtosteambroccoli.com/"
+      ],
+      "warning": "Pledge-manager fulfillment estimated to begin 2026-12-20; not verified as currently available wholesale."
+    }
+  ]
+}
