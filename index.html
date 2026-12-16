@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#122c27">
+<title>NC Games on Shelves | Discover games with North Carolina roots</title>
+<meta name="description" content="Research-backed games with North Carolina designer or publisher connections, their retail fit, and documented purchasing routes.">
+<style>
+:root{--ink:#17342c;--muted:#597068;--line:#d7e2dc;--paper:#f6f7f2;--white:#fff;--accent:#d5e795;--dark:#122c27;--warm:#fff5de;--focus:#1369c4}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--paper);color:var(--ink);line-height:1.48}a{color:#145c48;text-underline-offset:3px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit}button,select{cursor:pointer}
+.skip{position:absolute;top:-100px;left:10px;z-index:12;background:#fff;padding:8px}.skip:focus{top:10px}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+header{background:var(--dark);color:white}header .wrap{padding:16px 24px;display:flex;justify-content:space-between;gap:20px;align-items:center}.wordmark{font-weight:850;letter-spacing:.055em;font-size:14px;text-transform:uppercase}.tiny{font-size:12px}header a{color:#f5f9ed;text-decoration:none}nav{display:flex;gap:22px;font-size:14px}.wrap{max-width:1200px;margin:auto}
+.hero{background:var(--dark);color:#f7faeb;border-top:1px solid #315047}.hero .wrap{padding:65px 24px 72px;display:grid;grid-template-columns:minmax(0,1.7fr) minmax(250px,.8fr);gap:60px;align-items:center}.eyebrow{text-transform:uppercase;font-size:12px;font-weight:800;letter-spacing:.17em;color:#d5e795}h1{font-family:Georgia,serif;font-size:clamp(40px,5.7vw,77px);letter-spacing:-.04em;line-height:1.03;font-weight:600;margin:14px 0 22px}h1 em{color:var(--accent);font-style:normal}.lead{font-size:19px;max-width:650px;color:#d4e1da}.hero aside{border:1px solid #6b8379;padding:27px;border-radius:8px;background:#193d32}.hero aside strong{display:block;font-size:17px;margin-bottom:12px}.hero aside p{font-size:14px;color:#d1e3db;margin:0 0 12px}.hero a.cta{color:var(--ink);background:var(--accent);text-decoration:none;padding:11px 18px;display:inline-block;font-weight:800;border-radius:5px;margin-top:8px}
+main{padding:40px 24px 76px}.intro{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:26px}h2{font-family:Georgia,serif;font-size:clamp(29px,3.5vw,43px);line-height:1.1;font-weight:600;margin:0 0 10px}.intro p{margin:0;color:var(--muted);max-width:700px}.stat{font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
+.filters{border:1px solid var(--line);background:#fff;padding:22px;border-radius:10px;margin:22px 0 18px}.filter-grid{display:grid;grid-template-columns:1.5fr repeat(3,minmax(135px,1fr));gap:14px}.field{display:flex;flex-direction:column;gap:7px}.field label{font-size:12px;text-transform:uppercase;letter-spacing:.055em;font-weight:800;color:#345347}.field input,.field select{width:100%;border:1px solid #b8c8bf;background:#fff;border-radius:5px;padding:10px 12px;color:#132d24;min-height:44px}.filter-bottom{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:16px}.filter-bottom small{color:var(--muted)}.plain{border:0;background:none;text-decoration:underline;color:var(--ink);padding:8px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.game{background:#fff;border:1px solid var(--line);border-radius:9px;padding:22px;display:flex;flex-direction:column;gap:10px;min-width:0}.game h3{font-family:Georgia,serif;font-size:27px;font-weight:600;letter-spacing:-.02em;line-height:1.13;margin:2px 0}.tags{display:flex;gap:6px;flex-wrap:wrap}.tag{font-size:11px;line-height:1.3;background:#edf2ed;color:#304e41;padding:5px 8px;border-radius:30px;font-weight:700}.tag.local{background:#dfeabb}.tag.warning{background:#fff0d6;color:#7a4a09}.kind{font-size:13px;color:#48695b;font-weight:700;margin-top:1px}.meta{font-size:13px;color:var(--muted);margin:0}.meta b{color:#2b493e}.route{font-size:13px;background:#edf5ee;border-left:3px solid #7caa87;padding:9px 11px}.route a{font-weight:700}.route-empty{background:#f3f3ee;border-left-color:#b7bbb3}.award{background:#f4f1e7;font-size:13px;padding:9px 11px;border-left:3px solid #b8a36b}.warningline{font-size:12px;color:#815b22;margin:0}.links{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:auto;padding-top:11px;border-top:1px solid var(--line);font-size:13px}.links a{font-weight:700}.select-btn{background:#fff;border:1px solid #8eaa98;color:var(--ink);padding:7px 10px;border-radius:5px}.select-btn[aria-pressed="true"]{background:var(--ink);color:white}.empty{padding:48px;text-align:center;border:1px dashed #a6b5ab;border-radius:9px;background:#fff}.footnote{font-size:12px;color:#64756d;line-height:1.5;margin-top:16px}
+.info{padding:35px 0;border-top:1px solid var(--line);margin-top:50px;display:grid;grid-template-columns:1fr 1fr;gap:45px}.info h2{font-size:28px}.info p,.info li{font-size:15px;color:#425e51}.info ul{padding-left:22px}footer{background:var(--dark);padding:28px 24px;color:#c5d8ce;font-size:13px}footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}footer a{color:#edf6d3}
+#shortlist{background:#e9efdc;border:1px solid #ced9bf;border-radius:7px;padding:12px 16px;display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:0 0 18px}#shortlist button{background:var(--ink);color:#fff;border:0;padding:8px 12px;border-radius:4px;font-weight:700}.print-note{display:none}
+@media(max-width:950px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.filter-grid{grid-template-columns:repeat(2,1fr)}.hero .wrap{gap:30px}}
+@media(max-width:650px){header .wrap{padding:15px 17px}nav{gap:12px;font-size:12px}.hero .wrap{grid-template-columns:1fr;padding:40px 18px 48px}.hero aside{padding:18px}.lead{font-size:16px}main{padding:31px 16px 55px}.intro{display:block}.stat{margin-top:12px}.filter-grid{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.filters{padding:16px}.info{grid-template-columns:1fr;gap:10px}}
+@media print{header,nav,.hero aside,.filters,.filter-bottom,.links,.select-btn,footer,.info,.footnote,#shortlist button{display:none!important}body{background:white;color:#111}main{padding:0}.hero{background:white;color:#111;border:0}.hero .wrap{padding:0 0 12px;display:block}.hero .eyebrow,.hero .lead{display:none}.hero h1{font-size:30px;margin:0}h1 em{color:#111}.intro{margin:0 0 12px}.intro h2{font-size:20px}.intro p{display:none}.grid{display:block}.game{break-inside:avoid;border:1px solid #999;margin-bottom:7px;padding:9px}.game h3{font-size:18px}.game .tags{display:none}.route,.award{background:white;padding:4px 0;border:0}.print-note{display:block;font-size:10px}#shortlist{border:0;padding:0}#shortlist-info{font-size:12px}}
+</style>
+</head>
+<body>
+<a href="#catalog" class="skip">Skip to catalog</a>
+<header><div class="wrap"><div class="wordmark">NC Games <span style="color:#bbd78b">/</span> On Shelves</div><nav><a href="#catalog">Explore games</a><a href="#how-to-order">For retailers</a><a href="https://github.com/udeudeude/NC-games-on-shelves">Research</a></nav></div></header>
+<section class="hero" aria-labelledby="hero-title"><div class="wrap">
+<div><div class="eyebrow">Designed closer than you think</div><h1 id="hero-title">Great games.<br><em>North Carolina roots.</em></h1><p class="lead">Discover games by North Carolina designers and publishers, see which suppliers list them for retailers, and build a shelf worth exploring.</p><a href="#catalog" class="cta">Explore the catalog &rarr;</a></div>
+<aside><strong>For store owners and buyers</strong><p>Already ordering through Allplay or Faire? Filter by purchasing channel rather than hunting through publisher catalogs.</p><p>Every listed route links to its source. A wholesale listing is not a guarantee of stock.</p><a href="#how-to-order" style="color:#d8e99b;font-size:13px">How to use this research &rarr;</a></aside>
+</div></section>
+<main class="wrap" id="catalog">
+<div class="intro"><div><h2>Find the right game for your shelf.</h2><p>Prioritizing Western North Carolina designers, with additional connections from across the state. Designed for real purchasing decisions, not just discovery.</p></div><div id="count" class="stat" aria-live="polite">Loading verified research…</div></div>
+<div class="filters" aria-label="Game catalog filters">
+<div class="filter-grid">
+<div class="field"><label for="query">Search titles, designers, publishers</label><input id="query" type="search" placeholder="Try Asheville, Tsuro, dice…"></div>
+<div class="field"><label for="region">NC connection</label><select id="region"><option value="all">All research</option><option value="asheville">Asheville-area designer</option><option value="nc">Other NC designers / publishers</option><option value="postal">Publisher NC address (unresolved)</option></select></div>
+<div class="field"><label for="age">Suitable for age</label><select id="age"><option value="all">Any / age not checked</option><option value="7">Age 7</option><option value="8">Age 8</option><option value="10">Age 10</option><option value="12">Age 12</option><option value="14">Age 14</option></select></div>
+<div class="field"><label for="route">Ordering channel</label><select id="route"><option value="all">Any (including unverified)</option><option value="allplay">Allplay wholesale</option><option value="faire">Faire</option><option value="publisher">Publisher inquiry</option><option value="anyroute">Any documented route</option><option value="none">No verified current route</option></select></div>
+</div>
+<div class="filter-bottom"><div class="field" style="flex-direction:row;align-items:center;gap:9px"><input style="width:auto;min-height:auto" type="checkbox" id="includeUnavailable"><label style="text-transform:none;font-size:13px;letter-spacing:normal" for="includeUnavailable">Show upcoming and publisher-sold-out titles</label></div><button class="plain" type="button" id="reset">Reset filters</button></div>
+</div>
+<div id="shortlist" hidden><span id="shortlist-info"></span><div><button id="print" type="button">Print selected games</button> <button id="clear" type="button">Clear selection</button></div></div>
+<div class="grid" id="results" aria-live="polite"></div>
+<p class="footnote">Research checked December 16, 2026. Ordering links are documented channels, not live inventory confirmations. Age is the published recommended minimum, not a clinical or developmental assessment. Some regional memberships are verified only to a GDofNC chapter. Calliope Games has a North Carolina postal address but conflicting location evidence from Faire.</p>
+<div class="info" id="how-to-order">
+<section><h2>Ordering without guesswork</h2><p>Choose a supplier you already use. Listings show documented retailer-facing routes, including wholesale marketplaces and direct publisher inquiries. Retailers must verify current stock, terms, and account eligibility before ordering.</p><p>Not all games from a publisher are necessarily offered through that publisher's wholesale partner. We don't silently infer a route from a brand relationship.</p></section>
+<section><h2>Meet a local designer</h2><p>One of this initiative's goals is to connect willing North Carolina game designers with shops for demonstrations and events. No designer's private contact information is shared here without consent.</p><p>To explore an introduction, begin with <a href="https://gdofnc.herokuapp.com/about.html">Game Designers of North Carolina</a>. A formal opt-in request system is planned.</p></section>
+</div>
+</main>
+<footer><div class="wrap"><div>NC Games on Shelves · Independent research project · Updated <span id="updated">2026-12-16</span></div><div><a href="https://github.com/udeudeude/NC-games-on-shelves/blob/main/docs/research-method.md">Verification standards</a> · <a href="https://github.com/udeudeude/NC-games-on-shelves/issues">Suggest a correction</a></div></div></footer>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+let games=[];
+const chosen=new Set();
+const safe=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const statusAvailable=g=>g.status==="published";
+function regionMatch(g,choice){
+ if(choice==="all")return true;
+ if(choice==="asheville")return g.region.toLowerCase().includes("asheville");
+ if(choice==="postal")return g.connection==="publisher-postal";
+ if(choice==="nc")return g.connection!=="publisher-postal"&&!g.region.toLowerCase().includes("asheville");
+ return true;
+}
+function routeMatch(g,choice){
+ if(choice==="all")return true;
+ if(choice==="anyroute")return g.routes.length>0;
+ if(choice==="none")return !g.routes.some(r=>r.certainty==="listed");
+ if(choice==="allplay")return g.routes.some(r=>r.name==="Allplay Wholesale");
+ if(choice==="faire")return g.routes.some(r=>r.name.toLowerCase().includes("faire"));
+ if(choice==="publisher")return g.routes.some(r=>r.type.toLowerCase().includes("publisher"));
+ return true;
+}
+function rank(g){
+ return (g.region.toLowerCase().includes("asheville")?100:0)+(g.awards?.length?12:0)+(g.routes.some(r=>r.certainty==="listed")?10:0)+(g.connection==="publisher-postal"?-20:0);
+}
+function renderCard(g){
+ const local=g.region.toLowerCase().includes("asheville");
+ const routeHtml=g.routes.length?g.routes.map(r=>'<div class="route"><a target="_blank" rel="noopener noreferrer" href="'+safe(r.url)+'">'+safe(r.name)+'</a> · '+safe(r.type)+'<br><span style="color:#596e5f">'+safe(r.certainty)+'</span></div>').join(''):'<div class="route route-empty">No current wholesale route independently established.</div>';
+ const awardHtml=(g.awards||[]).map(a=>'<div class="award"><strong>'+safe(a.name)+' · '+safe(a.year)+'</strong><br>'+safe(a.result)+(a.category?' · '+safe(a.category):'')+'</div>').join('');
+ const age=g.age===null?'age unverified':'ages '+g.age+'+';
+ const duration=g.minutes[0]===null?'time unverified':g.minutes[0]===g.minutes[1]?g.minutes[0]+' min':g.minutes.join('–')+' min';
+ const players=g.players[0]===g.players[1]?g.players[0]:g.players.join('–');
+ const price=g.msrp===null?'price unverified':'MSRP $'+g.msrp;
+ const warn=g.warning?'<p class="warningline">'+safe(g.warning)+'</p>':'';
+ return '<article class="game" data-id="'+safe(g.id)+'"><div class="tags"><span class="tag '+(local?'local':'')+'">'+safe(local?'Asheville-area':g.connection==="publisher-postal"?'NC mailing address only':'NC designer')+'</span><span class="tag">'+safe(g.status)+'</span></div><div class="kind">'+safe(g.category)+'</div><h3>'+safe(g.name)+'</h3><p class="meta">Design: <b>'+safe(g.designers.join(', '))+'</b><br>Published by '+safe(g.publisher)+'</p><p class="meta">'+safe(age)+' · '+safe(players)+' players · '+safe(duration)+'<br>'+safe(price)+' · '+safe(g.sku||'SKU unverified')+'</p>'+awardHtml+routeHtml+warn+'<div class="links"><a target="_blank" rel="noopener noreferrer" href="'+safe(g.product)+'">Game details ↗</a><a target="_blank" rel="noopener noreferrer" href="'+safe(g.sources[0])+'">Source ↗</a><button class="select-btn" type="button" data-select="'+safe(g.id)+'" aria-pressed="'+chosen.has(g.id)+'">'+(chosen.has(g.id)?'✓ Selected':'+ Shortlist')+'</button></div></article>';
+}
+function render(){
+ const q=$('query').value.trim().toLowerCase(),region=$('region').value,age=$('age').value,route=$('route').value,more=$('includeUnavailable').checked;
+ let filtered=games.filter(g=>(more||statusAvailable(g))&&regionMatch(g,region)&&(age==="all"||(g.age!==null&&g.age<=Number(age)))&&routeMatch(g,route)&&(!q||[g.name,...g.designers,g.publisher,g.category,g.region].join(" ").toLowerCase().includes(q)));
+ filtered.sort((a,b)=>rank(b)-rank(a)||a.name.localeCompare(b.name));
+ $('count').textContent=filtered.length+' of '+games.length+' researched editions';
+ $('results').innerHTML=filtered.length?filtered.map(renderCard).join(''):'<div class="empty"><h3>No matches</h3><p>Try widening the age, area, or ordering filters. An unverified route is not proof that the game cannot be ordered.</p></div>';
+ $('shortlist').hidden=chosen.size===0;
+ $('shortlist-info').textContent=chosen.size+' game'+(chosen.size===1?'':'s')+' selected for your shelf';
+}
+for(const id of ['query','region','age','route','includeUnavailable'])$(id).addEventListener('input',render);
+$('reset').addEventListener('click',()=>{$('query').value='';$('region').value='all';$('age').value='all';$('route').value='all';$('includeUnavailable').checked=false;render()});
+$('results').addEventListener('click',e=>{const b=e.target.closest('button[data-select]');if(!b)return;const id=b.dataset.select;chosen.has(id)?chosen.delete(id):chosen.add(id);render()});
+$('clear').addEventListener('click',()=>{chosen.clear();render()});
+$('print').addEventListener('click',()=>{if(!chosen.size)return;const all=[...document.querySelectorAll('.game')];let shown=0;all.forEach(c=>{const on=chosen.has(c.dataset.id);c.style.display=on?'':'none';if(on)shown++});if(shown!==chosen.size){alert('Some selected games are hidden by current filters. Reset filters and print again.');all.forEach(c=>c.style.display='');return}window.print();all.forEach(c=>c.style.display='')});
+fetch('./data/catalog.json').then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}).then(data=>{games=data.games||[];$('updated').textContent=data.researchedOn||'unknown';render()}).catch(e=>{$('count').textContent='Catalog unavailable';$('results').innerHTML='<div class="empty"><h3>Unable to load catalog</h3><p>Open this app from a web server rather than from a local file, or try again. '+safe(e.message)+'</p></div>'});
+</script>
+</body></html>
