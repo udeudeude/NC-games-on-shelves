@@ -48,6 +48,17 @@ class CatalogTests(unittest.TestCase):
                      'id="includeUnavailable"', 'data/catalog.json', 'aria-live', 'window.print()'):
             self.assertIn(text, html)
 
+    def test_distinct_nc_publishers_and_distribution(self):
+        by_id = {g["id"]: g for g in GAMES}
+        self.assertEqual(by_id["mantis-falls"]["connection"], "nc-publisher")
+        self.assertEqual(by_id["spirits-of-christmas"]["status"], "publisher sold out")
+        for slug in ("sky-5", "off-with-their-heads"):
+            self.assertTrue(any(r["name"] == "ACD Distribution" and r["certainty"] == "listed"
+                                for r in by_id[slug]["routes"]))
+        html = (ROOT / "index.html").read_text(encoding="utf-8")
+        self.assertIn('value="acd"', html)
+        self.assertIn('g.connection==="nc-publisher"', html)
+
     def test_flyer_ids_exist(self):
         source = (ROOT / "scripts/build_flyer.py").read_text(encoding="utf-8")
         for ident in ("smug-owls", "sky-5", "dont-botch-broccoli",
