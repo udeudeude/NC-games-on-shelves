@@ -1,20 +1,27 @@
 # NC Games on Shelves
 
-A research-backed initiative to help North Carolina retailers discover, evaluate, order, and demonstrate tabletop games with meaningful North Carolina connections.
+A research-backed initiative to help stores stock tabletop games by North Carolina designers and publishers, prioritizing Asheville and Western North Carolina.
 
-## Deliverables
-- A sourced, searchable retailer-facing catalog, prioritizing Western North Carolina.
-- A persuasive one-page PDF generated from the same verified data.
-- Clear wholesale ordering paths, including existing distributor relationships.
-- Optional designer introductions for in-store demonstrations.
+## First working version (December 16, 2026)
 
-## Inclusion
-Track designer and publisher connections separately. GDofNC designers and publishers are the primary discovery cohort, not an exclusive eligibility requirement. Include independent North Carolina designers and publishers, including How to Steam Broccoli and Calliope Games, subject to verification. A North Carolina theme alone does not establish a creator connection.
+- [Retailer catalog prototype](index.html) with title/designer/publisher search, geography, age, supplier filters, awards, sourcing links, and print shortlist. The static app reads [17 researched game editions](data/catalog.json).
+- [One-page retailer handout generator](scripts/build_flyer.py), producing a six-game PDF from the same catalog.
+- [PDF download from the latest GitHub Actions run](actions/workflows/verify.yml). The successful workflow builds the PDF as a downloadable artifact; it is not yet checked into the repository as a binary.
+- [Evidence notebook](research/2026-12-16-commercial-leads.md) and [research method](docs/research-method.md).
+- [Automated catalog tests](tests/test_catalog.py), run with every commit.
 
-## Critical distinctions
-Published is not necessarily in print; listed for wholesale is not necessarily in stock; publisher-direct wholesale is not necessarily an existing distributor route. Every ordering claim needs a source and verification date.
+**Run locally:** From the repository root, run `python -m http.server 8000` and open `http://localhost:8000`. Opening `index.html` directly from the file system may fail to load JSON.
 
-See [plan](docs/plan.md), [research method](docs/research-method.md), and [session log](docs/session-log.md).
+**Build PDF:** Install `reportlab`, then run `python scripts/build_flyer.py`. The output is `flyer/NC-Games-On-Shelves.pdf`. GitHub Actions also builds and validates a one-page PDF on every push.
 
-## Status
-Research foundation in progress; no verified production catalog or live app yet.
+**Public hosting:** The app's source is ready for a static host, but GitHub Pages is not yet confirmed enabled. In GitHub repository Settings > Pages, choose deploy from branch `main`, folder `/(root)` to host it if authorized.
+
+## Important scope and qualifications
+
+Track designers, publishers, specific retail editions, awards, location, and ordering routes independently. GDofNC is the primary discovery community, but other North Carolina creators and publishers are included.
+
+Published is not necessarily in print; wholesale-listed is not necessarily in stock; a publisher's North Carolina mailing address does not establish its operating headquarters. Notably, Calliope Games currently lists a Spindale postal address while its Faire storefront says Redmond, Washington: its location is unresolved. Each ordering claim has source links and should be checked with the supplier.
+
+The present catalog is **a researched starter set, not a comprehensive, live-stock database**. No designer contact details are exposed without consent.
+
+See [project plan](docs/plan.md), [session log](docs/session-log.md), and [research standards](docs/research-method.md).
