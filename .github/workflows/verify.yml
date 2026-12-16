@@ -1,0 +1,41 @@
+name: Verify catalog and PDF
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install PDF tools
+        run: python -m pip install reportlab pypdf
+      - name: Validate research catalog
+        run: python -m unittest discover -s tests -v
+      - name: Generate one-page retailer PDF
+        run: python scripts/build_flyer.py
+      - name: Assert one page
+        run: |
+          python - <<'PY'
+          from pypdf import PdfReader
+          path = 'flyer/NC-Games-On-Shelves.pdf'
+          p = PdfReader(path)
+          assert len(p.pages) == 1, f'Expected one page, got {len(p.pages)}'
+          text = p.pages[0].extract_text()
+          for title in ['Smug Owls', 'Sky 5', "Don't Botch the Broccoli", 'Tsuro']:
+              assert title in text, f'Missing {title}'
+          print('One-page PDF verified:', path)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: NC-games-retailer-flyer
+          path: flyer/NC-Games-On-Shelves.pdf
