@@ -30,3 +30,21 @@
 2. Continue reverse-searching ACD, Alliance, GTS, and other actual distributor catalogs for game-level matches, starting with Bullseye, Art Society, and Tsuro.
 3. Confirm region/location evidence for additional Western North Carolina games and resolve Calliope's operating headquarters if possible.
 4. Once catalog depth is meaningful, implement supplier-aware retailer shelf assortments and production-grade static site hosting.
+
+## 2026-12-16 — Systematic GDofNC coverage and research quality
+
+### Committed
+- Enumerated **105** published/upcoming entries as listed on [GDofNC's game index](https://gdofnc.herokuapp.com/games): **81 published**, **24 upcoming**. Added [source-dated TSV discovery inventory](../research/gdofnc-published-upcoming.tsv) and [generated coverage report](../research/gdofnc-coverage.md). The inventory is intentionally **separate** from the retailer catalog; it does not claim current stock, completed publishing, or confirmed distributor listings.
+- Matched the existing 19-edition catalog against the discovery roster: **13 GDofNC titles represented**, **92 uncurated titles** (**69 historically published**, **23 upcoming**). This gives a measured research backlog rather than another short unsystematic list.
+- Documented **12 Asheville-linked uncurated leads** including eleven GDofNC-listed published items and the upcoming *Coral Gardens*. Note that expansion products require separate suitability and purchasing checks.
+- Added a reproducible [coverage script](../scripts/report_coverage.py), [discovery tests](../tests/test_discovery.py), and a workflow gate to detect a stale [coverage report](../research/gdofnc-coverage.md).
+- Identified a **retail suitability trap**: *Smut Owls* expansion is **18+**, while *Poser Owls* and *Pompous Owls* are sold together as a family-friendly expansion option. Runaway Parade's Faire storefront lists expansion products, but per-pack wholesale ordering remains to be confirmed.
+- Confirmed Calliope Faire seller currently advertises a **$90 minimum order**; this is a mutable supplier term, not an inventory guarantee or an answer to the unresolved location question.
+
+### Adversarial review
+1. **Retail buyer:** A roster of 'published' games is not a useful order sheet. Kept 105 leads apart from the vetted retailer catalog, with explicit 92-title research backlog.
+2. **Reader:** No clear sense of coverage versus aspiration. Added direct-match metrics and a generated, geographically prioritized report.
+3. **Domain specialist:** Expansions and adult-only content could be wrongly recommended in toy shops. Documented the 18+ *Smut Owls* restriction and flagged expansion-specific validation before any retail listings.
+
+### Next highest-value action
+Research the eleven *published* Asheville-linked titles missing from the catalog first, emphasizing **actual distributor/publisher wholesale paths** and age suitability. In particular investigate *Ctrl*, *Championland*, *Freehand*, *Dulce*, and the *Smug Owls* family-friendly expansions. Maintain the distinction between a game's GDofNC publication stage and a retailer's ability to order it.
