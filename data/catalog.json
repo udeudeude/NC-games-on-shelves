@@ -701,6 +701,88 @@
         "https://boardgamegeek.com/project/link/version/735924"
       ],
       "warning": "Pledge-manager fulfillment estimated to begin 2026-12-20; not verified as currently available wholesale."
+    },
+    {
+      "id": "mantis-falls",
+      "work": "mantis-falls",
+      "name": "Mantis Falls",
+      "designers": [
+        "Adrian Kerrihard"
+      ],
+      "publisher": "Distant Rabbit Games",
+      "connection": "nc-publisher",
+      "region": "Chapel Hill, NC",
+      "regionBasis": "Distant Rabbit Games official About page identifies its office in Chapel Hill, NC; designer's own residence not confirmed.",
+      "age": 14,
+      "players": [
+        2,
+        3
+      ],
+      "minutes": [
+        60,
+        90
+      ],
+      "msrp": null,
+      "sku": null,
+      "category": "Hidden-traitor cooperative strategy",
+      "status": "published",
+      "product": "https://www.distantrabbitgames.com/products/mantis-falls-a-game-of-trust",
+      "routes": [
+        {
+          "name": "Faire (Distant Rabbit)",
+          "type": "wholesale marketplace",
+          "url": "https://www.faire.com/brand/b_jgxqcrw9d5",
+          "certainty": "listed"
+        }
+      ],
+      "sources": [
+        "https://www.distantrabbitgames.com/pages/about-us",
+        "https://www.faire.com/brand/b_jgxqcrw9d5",
+        "https://boardgamegeek.com/boardgame/291847/mantis-falls",
+        "https://www.distantrabbitgames.com/products/mantis-falls-a-game-of-trust"
+      ],
+      "warning": "Designer location not independently verified. Direct consumer price $37.99 is not asserted to be wholesale MSRP."
+    },
+    {
+      "id": "spirits-of-christmas",
+      "work": "spirits-of-christmas",
+      "name": "Spirits of Christmas",
+      "designers": [
+        "John Bailey"
+      ],
+      "publisher": "Humble Bard Games",
+      "connection": "nc-designer-publisher",
+      "region": "Statesville, NC",
+      "regionBasis": "Humble Bard Games official About page says studio in Statesville, NC; founder and designer John Bailey.",
+      "age": null,
+      "players": [
+        1,
+        6
+      ],
+      "minutes": [
+        null,
+        null
+      ],
+      "msrp": null,
+      "sku": null,
+      "category": "Cooperative thematic family game",
+      "status": "publisher sold out",
+      "product": "https://thehumblebard.com/pages/spirits-of-christmas",
+      "routes": [
+        {
+          "name": "Humble Bard retailer program",
+          "type": "publisher direct wholesale inquiry",
+          "url": "https://thehumblebard.com/pages/retailers",
+          "certainty": "publisher program, title currently sold out"
+        }
+      ],
+      "sources": [
+        "https://thehumblebard.com/pages/about-humble-bard-games",
+        "https://thehumblebard.com/pages/retailers",
+        "https://thehumblebard.com/pages/spirits-of-christmas",
+        "https://boardgamegeek.com/blog/1/blogpost/189503/designer-diary-spirits-of-christmas"
+      ],
+      "warning": "Official product page says sold out; designer reports potential restock around mid-2027, not a confirmed date. Retailer program advertises no minimum quantity and free shipping to US retailers. Do not represent title as orderable today."
     }
   ]
 }
