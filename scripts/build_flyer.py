@@ -140,7 +140,13 @@ def main():
         c.setFillColor(BLACK)
         c.drawString(x+11, y+33, HOOKS[id_])
         route = g["routes"][0] if g["routes"] else None
-        route_text = ("Order: "+", ".join(r['name'].replace(' Wholesale', '') for r in g["routes"][:2])) if route else "Order: route still being verified"
+        def short_route(name):
+            if name.startswith("Runaway Parade"): return "Runaway Parade"
+            if name.startswith("Faire"): return "Faire"
+            if name == "Calliope retailer registration": return "Calliope direct"
+            if name == "ACD Distribution": return "ACD"
+            return name.replace(" Wholesale", "")
+        route_text = ("Order: "+", ".join(short_route(r['name']) for r in g["routes"][:2])) if route else "Order: route still being verified"
         c.setFillColor(HexColor("#226246"))
         print_lines(c, route_text, x+11, y+16, cw-22, bold, 8, 10, 1)
         if route:
@@ -152,7 +158,7 @@ def main():
     c.roundRect(37, 110, 538, 56, 7, stroke=0, fill=1)
     c.setFillColor(GREEN)
     c.setFont(bold, 10)
-    c.drawString(49, 143, "Already stock from Allplay or Faire?")
+    c.drawString(49, 143, "Already order from ACD, Allplay or Faire?")
     c.setFillColor(HexColor("#E8F2EB"))
     c.setFont(regular, 8.2)
     c.drawString(49, 126, "Use existing wholesale channels where listed; confirm price and inventory before ordering.")
