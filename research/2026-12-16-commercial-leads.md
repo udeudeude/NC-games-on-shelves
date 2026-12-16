@@ -31,3 +31,9 @@ Some Allplay consumer product pages show 'Not currently available in United Stat
 - Direct contact with publishers on live wholesale stock, minimums, demo permissions, and best ordering routes.
 - Further independent NC publisher discovery and Calliope operating-location resolution.
 - Retail interviews about supplier overlap, category mix, and how buyers make purchase decisions.
+
+## Distributor reverse-search breakthrough (same date)
+
+- **ACD's live manufacturer catalog explicitly lists two GDofNC titles under Druid City Games:** [Sky 5 and Off With Their Heads!](https://www.acdd.com/manufacturers/druid-city-games/). These are title-level catalog matches, not merely publisher-level inference. ACD SKU `DCGSKY01000`, MSRP $14.99; ACD SKU `DCGOWTH01000`, MSRP $24.99. Its [retailer account application](https://www.acdd.com/account-application) explicitly describes online ordering and customer support; current stock must still be checked.
+- The [ACD general catalog](https://www.acdd.com/products/) lists Calliope Games as a carried manufacturer (its general catalog reports dozens of entries; its narrower board-game category reports fewer). It also lists 25th Century Games, Pandasaurus, Druid City Games and others. **Do not convert a publisher-level ACD relationship into proof of an individual game's current listing.** Verify by game title and product code.
+- The most strategically useful next action is to index ACD game-level matches, then test whether a sample retailer already has an ACD purchasing account. Demonstrate overlapping purchasing routes, not hypothetical distribution.
