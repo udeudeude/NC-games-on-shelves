@@ -8,6 +8,7 @@ A research-backed initiative to help stores stock tabletop games by North Caroli
 - [One-page retailer handout generator](scripts/build_flyer.py), producing a six-game PDF from the same catalog.
 - [PDF download from the latest GitHub Actions run](actions/workflows/verify.yml). The successful workflow builds the PDF as a downloadable artifact; it is not yet checked into the repository as a binary.
 - [Evidence notebook](research/2026-12-16-commercial-leads.md) and [research method](docs/research-method.md).
+- [GDofNC as-listed discovery roster](research/gdofnc-published-upcoming.tsv): 105 published/upcoming entries recorded from the group's public game index (81 published, 24 upcoming). [Coverage report](research/gdofnc-coverage.md): 13 titles currently represented in the curated catalog and 92 not yet individually vetted. Generate or verify with `python scripts/report_coverage.py [--check]`. These are **leads**, not available-to-order claims.
 - [Automated catalog tests](tests/test_catalog.py), run with every commit.
 
 **Run locally:** From the repository root, run `python -m http.server 8000` and open `http://localhost:8000`. Opening `index.html` directly from the file system may fail to load JSON.
