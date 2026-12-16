@@ -184,7 +184,7 @@
       "publisher": "How to Steam Broccoli",
       "connection": "nc-designer-publisher",
       "region": "Triangle",
-      "regionBasis": "Mark McGee GDofNC Triangle profile; publisher NC connection requires further corporate-location verification.",
+      "regionBasis": "Mark McGee GDofNC Triangle profile; publisher identifies itself as North Carolina-based and 2026 Canadian trademark registry records Cary, NC.",
       "age": null,
       "players": [
         2,
@@ -211,7 +211,8 @@
         "https://gdofnc.herokuapp.com/games",
         "https://gdofnc.herokuapp.com/users/mark-mcgee",
         "https://allplay.com/board-games/tether",
-        "https://www.howtosteambroccoli.com/"
+        "https://www.howtosteambroccoli.com/",
+        "https://ised-isde.canada.ca/cipo/trademark-search/2365218"
       ]
     },
     {
@@ -224,7 +225,7 @@
       "publisher": "How to Steam Broccoli",
       "connection": "nc-designer-publisher",
       "region": "Triangle",
-      "regionBasis": "Designer Mark McGee lists Triangle chapter; publisher location not independently verified.",
+      "regionBasis": "Designer Mark McGee lists Triangle chapter; publisher's North Carolina location independently confirmed through official trademark registry.",
       "age": 14,
       "players": [
         3,
@@ -251,7 +252,8 @@
         "https://gdofnc.herokuapp.com/games",
         "https://gdofnc.herokuapp.com/users/mark-mcgee",
         "https://www.allplay.com/board-games/dont-botch-the-broccoli",
-        "https://www.allplay.com/wholesale"
+        "https://www.allplay.com/wholesale",
+        "https://ised-isde.canada.ca/cipo/trademark-search/2365218"
       ]
     },
     {
@@ -507,7 +509,7 @@
         {
           "name": "Calliope retailer registration",
           "type": "publisher retailer inquiry",
-          "url": "https://calliopegames.com/shop/",
+          "url": "https://calliopegames.com/wholesale-registration/",
           "certainty": "program link"
         }
       ],
@@ -515,7 +517,8 @@
         "https://calliopegames.com/contact-us/",
         "https://www.faire.com/brand/b_b953ec1x4r",
         "https://calliopegames.com/shop/tsuro-the-game-of-the-path/",
-        "https://www.faire.com/product/p_x90i8e6f7w"
+        "https://www.faire.com/product/p_x90i8e6f7w",
+        "https://calliopegames.com/wholesale-registration/"
       ],
       "warning": "NC connection is a published mailing address only; Faire separately identifies Redmond, Washington."
     },
@@ -554,7 +557,7 @@
         {
           "name": "Calliope retailer registration",
           "type": "publisher retailer inquiry",
-          "url": "https://calliopegames.com/shop/",
+          "url": "https://calliopegames.com/wholesale-registration/",
           "certainty": "program link"
         }
       ],
@@ -562,7 +565,8 @@
         "https://calliopegames.com/contact-us/",
         "https://www.faire.com/brand/b_b953ec1x4r",
         "https://calliopegames.com/shop/tsuro-the-game-of-the-path-20th/",
-        "https://www.faire.com/product/p_5e3xvbfnqs"
+        "https://www.faire.com/product/p_5e3xvbfnqs",
+        "https://calliopegames.com/wholesale-registration/"
       ],
       "warning": "Separate retail edition. NC publisher status unresolved beyond mailing address."
     },
@@ -604,7 +608,8 @@
         "https://calliopegames.com/contact-us/",
         "https://www.faire.com/brand/b_b953ec1x4r",
         "https://calliopegames.com/shop/tsuro-of-the-seas/",
-        "https://www.faire.com/product/p_el5jyxom01"
+        "https://www.faire.com/product/p_el5jyxom01",
+        "https://calliopegames.com/wholesale-registration/"
       ]
     },
     {
@@ -636,14 +641,15 @@
         {
           "name": "Calliope retailer registration",
           "type": "publisher retailer inquiry",
-          "url": "https://calliopegames.com/shop/",
+          "url": "https://calliopegames.com/wholesale-registration/",
           "certainty": "program link"
         }
       ],
       "sources": [
         "https://calliopegames.com/contact-us/",
         "https://www.faire.com/brand/b_b953ec1x4r",
-        "https://calliopegames.com/shop/roll-for-it-red-edition/"
+        "https://calliopegames.com/shop/roll-for-it-red-edition/",
+        "https://calliopegames.com/wholesale-registration/"
       ]
     },
     {
@@ -654,12 +660,12 @@
         "Quentin Burleson"
       ],
       "publisher": "How to Steam Broccoli",
-      "connection": "designer",
+      "connection": "nc-designer-publisher",
       "region": "Asheville chapter",
       "regionBasis": "Quentin Burleson GDofNC profile lists Asheville chapter.",
       "age": null,
       "players": [
-        1,
+        2,
         5
       ],
       "minutes": [
@@ -676,7 +682,9 @@
         "https://gdofnc.herokuapp.com/games",
         "https://gdofnc.herokuapp.com/users/quentin-burleson",
         "https://allplay.com/fulfillment/alpha-team-mech-battle-force",
-        "https://www.howtosteambroccoli.com/"
+        "https://www.howtosteambroccoli.com/",
+        "https://ised-isde.canada.ca/cipo/trademark-search/2365218",
+        "https://boardgamegeek.com/project/link/version/735924"
       ],
       "warning": "Pledge-manager fulfillment estimated to begin 2026-12-20; not verified as currently available wholesale."
     }
