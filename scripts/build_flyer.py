@@ -126,7 +126,9 @@ def main():
         ntop = print_lines(c, name, x+11, y+ch-35, cw-22, bold, 12.0, 14, 2)
         c.setFillColor(MUTED)
         c.setFont(regular, 7.7)
-        desc = f"{g['age']}+  |  {g['players'][0]}-{g['players'][1]} players  |  {g['minutes'][0]}-{g['minutes'][1]} min" if g["age"] is not None else "Age not yet verified"
+        players = str(g['players'][0]) if g['players'][0] == g['players'][1] else f"{g['players'][0]}-{g['players'][1]}"
+        minutes = str(g['minutes'][0]) if g['minutes'][0] == g['minutes'][1] else f"{g['minutes'][0]}-{g['minutes'][1]}"
+        desc = f"{g['age']}+  |  {players} players  |  {minutes} min" if g["age"] is not None else "Age not yet verified"
         c.drawString(x+11, ntop-2, desc)
         c.setFillColor(BLACK)
         pub = print_lines(c, "Publisher: "+g["publisher"], x+11, ntop-16, cw-22, regular, 8.0, 10, 1)
@@ -138,7 +140,7 @@ def main():
         c.setFillColor(BLACK)
         c.drawString(x+11, y+33, HOOKS[id_])
         route = g["routes"][0] if g["routes"] else None
-        route_text = ("Order: "+route["name"]) if route else "Order: route still being verified"
+        route_text = ("Order: "+", ".join(r['name'].replace(' Wholesale', '') for r in g["routes"][:2])) if route else "Order: route still being verified"
         c.setFillColor(HexColor("#226246"))
         print_lines(c, route_text, x+11, y+16, cw-22, bold, 8, 10, 1)
         if route:
@@ -166,7 +168,7 @@ def main():
     c.line(37, 49, 575, 49)
     c.setFillColor(MUTED)
     c.setFont(regular, 7.4)
-    c.drawString(37, 35, "Order: allplay.com/wholesale  |  runawayparade.com/retailers  |  faire.com")
+    c.drawString(37, 35, "Order: acdd.com  |  allplay.com/wholesale  |  runawayparade.com/retailers  |  faire.com")
     c.drawString(37, 24, "Research & catalog: github.com/udeudeude/NC-games-on-shelves")
     c.linkURL("https://github.com/udeudeude/NC-games-on-shelves", (37,30,520,45), relative=0)
     c.save()
