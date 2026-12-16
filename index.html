@@ -27,7 +27,7 @@ main{padding:40px 24px 76px}.intro{display:flex;justify-content:space-between;al
 <header><div class="wrap"><div class="wordmark">NC Games <span style="color:#bbd78b">/</span> On Shelves</div><nav><a href="#catalog">Explore games</a><a href="#how-to-order">For retailers</a><a href="https://github.com/udeudeude/NC-games-on-shelves">Research</a></nav></div></header>
 <section class="hero" aria-labelledby="hero-title"><div class="wrap">
 <div><div class="eyebrow">Designed closer than you think</div><h1 id="hero-title">Great games.<br><em>North Carolina roots.</em></h1><p class="lead">Discover games by North Carolina designers and publishers, see which suppliers list them for retailers, and build a shelf worth exploring.</p><a href="#catalog" class="cta">Explore the catalog &rarr;</a></div>
-<aside><strong>For store owners and buyers</strong><p>Already ordering through Allplay or Faire? Filter by purchasing channel rather than hunting through publisher catalogs.</p><p>Every listed route links to its source. A wholesale listing is not a guarantee of stock.</p><a href="#how-to-order" style="color:#d8e99b;font-size:13px">How to use this research &rarr;</a></aside>
+<aside><strong>For store owners and buyers</strong><p>Already ordering through ACD, Allplay or Faire? Filter by purchasing channel rather than hunting through publisher catalogs.</p><p>Every listed route links to its source. A wholesale listing is not a guarantee of stock.</p><a href="#how-to-order" style="color:#d8e99b;font-size:13px">How to use this research &rarr;</a></aside>
 </div></section>
 <main class="wrap" id="catalog">
 <div class="intro"><div><h2>Find the right game for your shelf.</h2><p>Prioritizing Western North Carolina designers, with additional connections from across the state. Designed for real purchasing decisions, not just discovery.</p></div><div id="count" class="stat" aria-live="polite">Loading verified research…</div></div>
@@ -36,7 +36,7 @@ main{padding:40px 24px 76px}.intro{display:flex;justify-content:space-between;al
 <div class="field"><label for="query">Search titles, designers, publishers</label><input id="query" type="search" placeholder="Try Asheville, Tsuro, dice…"></div>
 <div class="field"><label for="region">NC connection</label><select id="region"><option value="all">All research</option><option value="asheville">Asheville-area designer</option><option value="nc">Other NC designers / publishers</option><option value="postal">Publisher NC address (unresolved)</option></select></div>
 <div class="field"><label for="age">Suitable for age</label><select id="age"><option value="all">Any / age not checked</option><option value="7">Age 7</option><option value="8">Age 8</option><option value="10">Age 10</option><option value="12">Age 12</option><option value="14">Age 14</option></select></div>
-<div class="field"><label for="route">Ordering channel</label><select id="route"><option value="all">Any (including unverified)</option><option value="allplay">Allplay wholesale</option><option value="faire">Faire</option><option value="publisher">Publisher inquiry</option><option value="anyroute">Any documented route</option><option value="none">No verified current route</option></select></div>
+<div class="field"><label for="route">Ordering channel</label><select id="route"><option value="all">Any (including unverified)</option><option value="acd">ACD Distribution</option><option value="allplay">Allplay wholesale</option><option value="faire">Faire</option><option value="publisher">Publisher inquiry</option><option value="anyroute">Any documented route</option><option value="none">No verified current route</option></select></div>
 </div>
 <div class="filter-bottom"><div class="field" style="flex-direction:row;align-items:center;gap:9px"><input style="width:auto;min-height:auto" type="checkbox" id="includeUnavailable"><label style="text-transform:none;font-size:13px;letter-spacing:normal" for="includeUnavailable">Show upcoming and publisher-sold-out titles</label></div><button class="plain" type="button" id="reset">Reset filters</button></div>
 </div>
@@ -44,7 +44,7 @@ main{padding:40px 24px 76px}.intro{display:flex;justify-content:space-between;al
 <div class="grid" id="results" aria-live="polite"></div>
 <p class="footnote">Research checked December 16, 2026. Ordering links are documented channels, not live inventory confirmations. Age is the published recommended minimum, not a clinical or developmental assessment. Some regional memberships are verified only to a GDofNC chapter. Calliope Games has a North Carolina postal address but conflicting location evidence from Faire.</p>
 <div class="info" id="how-to-order">
-<section><h2>Ordering without guesswork</h2><p>Choose a supplier you already use. Listings show documented retailer-facing routes, including wholesale marketplaces and direct publisher inquiries. Retailers must verify current stock, terms, and account eligibility before ordering.</p><p>Not all games from a publisher are necessarily offered through that publisher's wholesale partner. We don't silently infer a route from a brand relationship.</p></section>
+<section><h2>Ordering without guesswork</h2><p>Choose a supplier you already use. Listings show documented retailer-facing routes, including distributors, wholesale marketplaces and direct publisher inquiries. Retailers must verify current stock, terms, and account eligibility before ordering.</p><p>Not all games from a publisher are necessarily offered through that publisher's wholesale partner. We don't silently infer a route from a brand relationship.</p></section>
 <section><h2>Meet a local designer</h2><p>One of this initiative's goals is to connect willing North Carolina game designers with shops for demonstrations and events. No designer's private contact information is shared here without consent.</p><p>To explore an introduction, begin with <a href="https://gdofnc.herokuapp.com/about.html">Game Designers of North Carolina</a>. A formal opt-in request system is planned.</p></section>
 </div>
 </main>
@@ -67,6 +67,7 @@ function routeMatch(g,choice){
  if(choice==="all")return true;
  if(choice==="anyroute")return g.routes.length>0;
  if(choice==="none")return !g.routes.some(r=>r.certainty==="listed");
+ if(choice==="acd")return g.routes.some(r=>r.name==="ACD Distribution");
  if(choice==="allplay")return g.routes.some(r=>r.name==="Allplay Wholesale");
  if(choice==="faire")return g.routes.some(r=>r.name.toLowerCase().includes("faire"));
  if(choice==="publisher")return g.routes.some(r=>r.type.toLowerCase().includes("publisher"));
