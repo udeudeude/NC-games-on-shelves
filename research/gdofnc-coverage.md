@@ -183,4 +183,3 @@ Art Society: Friends in High Places, Blazing Thru the Appalachian Trail, Boxtop 
 - Primary index: https://gdofnc.herokuapp.com/games (captured December 16, 2026).
 - The retailer catalog deliberately excludes unverified purchasing leads.
 - Revisit the index for additions and status changes. Do not infer live availability from the historical stage recorded in this ledger.
-
