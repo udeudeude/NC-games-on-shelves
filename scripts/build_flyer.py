@@ -18,6 +18,14 @@ IDS = [
     "smug-owls", "sky-5", "dont-botch-broccoli",
     "mountain-goats-legacy", "off-with-their-heads", "tsuro",
 ]
+HOOKS = {
+    "smug-owls": "Answer improbable riddles together.",
+    "sky-5": "Pocket-size push-your-luck cards.",
+    "dont-botch-broccoli": "A five-minute simultaneous card game.",
+    "mountain-goats-legacy": "Accessible evolving dice adventure.",
+    "off-with-their-heads": "Interactive reveal-and-write strategy.",
+    "tsuro": "A modern, easy-to-teach family classic.",
+}
 DARK = HexColor("#16382E")
 GREEN = HexColor("#D8E6A4")
 CREAM = HexColor("#F7F7F0")
@@ -122,6 +130,13 @@ def main():
         c.drawString(x+11, ntop-2, desc)
         c.setFillColor(BLACK)
         pub = print_lines(c, "Publisher: "+g["publisher"], x+11, ntop-16, cw-22, regular, 8.0, 10, 1)
+        c.setFillColor(MUTED)
+        c.setFont(regular, 7.4)
+        price = f"MSRP ${g['msrp']}" if g["msrp"] is not None else "MSRP not yet verified"
+        sku = g.get("sku") or "SKU pending"
+        c.drawString(x+11, y+47, price + "  |  " + sku)
+        c.setFillColor(BLACK)
+        c.drawString(x+11, y+33, HOOKS[id_])
         route = g["routes"][0] if g["routes"] else None
         route_text = ("Order: "+route["name"]) if route else "Order: route still being verified"
         c.setFillColor(HexColor("#226246"))
@@ -151,8 +166,8 @@ def main():
     c.line(37, 49, 575, 49)
     c.setFillColor(MUTED)
     c.setFont(regular, 7.4)
-    c.drawString(37, 35, "Full sources and evolving catalog: github.com/udeudeude/NC-games-on-shelves")
-    c.drawString(37, 24, "Wholesale listing does not confirm current stock. Edition details and regional claims are source-checked.")
+    c.drawString(37, 35, "Order: allplay.com/wholesale  |  runawayparade.com/retailers  |  faire.com")
+    c.drawString(37, 24, "Research & catalog: github.com/udeudeude/NC-games-on-shelves")
     c.linkURL("https://github.com/udeudeude/NC-games-on-shelves", (37,30,520,45), relative=0)
     c.save()
     print(dest)
