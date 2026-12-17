@@ -338,6 +338,24 @@ class CatalogTests(unittest.TestCase):
         self.assertIn("$19.95", by_id["sandcastles"]["warning"])
         self.assertEqual(by_id["beasts"]["status"], "publisher sold out")
 
+    def test_dulce_historical_wholesale_is_not_active(self):
+        by_id = {g["id"]: g for g in GAMES}
+        dulce = by_id["dulce"]
+        self.assertEqual(dulce["sku"], "SGDLC1")
+        self.assertEqual(dulce["routes"], [],
+                         "A 2022 PHD preorder does not establish 2026 US supply")
+        self.assertIn("August 16, 2022", dulce["warning"])
+        self.assertIn("September 7, 2022", dulce["warning"])
+        self.assertIn("NOT current inventory", dulce["warning"])
+        self.assertIn("https://www.phdgames.com/2022/08/16/psi-september-7-releases/",
+                      dulce["sources"])
+        html = (ROOT / "index.html").read_text(encoding="utf-8")
+        for marker in ('id="inquiry"', 'id="inquirySupplier"',
+                       'id="inquiryText"', 'id="copyInquiry"',
+                       'function inquiryMessage(supplier)', 'inquiryLeads(supplier)',
+                       'Draft only.', 'NOT a purchase order'):
+            self.assertIn(marker, html)
+
     def test_flyer_ids_exist(self):
         source = (ROOT / "scripts/build_flyer.py").read_text(encoding="utf-8")
         for ident in ("smug-owls", "sky-5", "dont-botch-broccoli",

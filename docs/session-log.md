@@ -355,3 +355,19 @@ Enable and verify GitHub Pages, test a shared shortlist on actual mobile Safari,
 
 ### Next highest-value task
 Confirm real US account-specific stock and pricing for CA05-GAMS-EN, PANSANDCORE and PANBEASTCORE and for previously matched Boxtop/Wolves; separately identify an authenticated US path for Asheville-based Julio E. Nazario's `Ctrl`, `Freehand` or `Dulce`. Public GitHub Pages remains unverified. Use a real retail buyer/Safari pilot after hosting is established. Do not conflate catalog visibility with an order.
+
+## 2026-12-17 — Supplier-specific buyer inquiries; historical Dulce verification
+
+### Delivered
+- Found [PHD Games' official August 16, 2022 release notice](https://www.phdgames.com/2022/08/16/psi-september-7-releases/) documenting **Dulce** (code **SGDLC1**, MSRP **$39.99**, September 7, 2022) offered for preorder through a PHD account manager. This authenticates a **historical** US wholesale lead, not current 2026 supply. Corrected the catalog's unsupported claim that the code lacked US distributor corroboration, but left active wholesale routes empty.
+- Rechecked authenticated Pandasaurus Direct pages on December 17: **Sandcastles** is still simultaneously **in stock (500+)** on its CSV order-form export and **sold out** on its named wholesale page. No claim of live checkout or stock was made.
+- Built a buyer-facing **Draft supplier inquiry** tool. For chosen games, buyers select a documented supplier and get a ready-to-copy message requesting exact title/edition, verified supplier codes, current US stock, unit cost, case/minimum, shipping, lead times and restock. Unrelated supplier entries never leak into that inquiry. It does not send email or constitute an order, and has a manual clipboard fallback.
+- Added executable website interaction assertions and catalog regression checks, plus [source-by-source research](../research/2026-12-17-buyer-inquiry-and-phd-dulce.md). Catalog remains 31 products; 23/105 GDofNC roster leads matched.
+
+### Three reviews and repairs
+1. **Retail buyer:** A supplier filter alone does not resolve stock. Produced supplier-targeted draft requests for buyer follow-up instead of another generic directory.
+2. **Reader:** Buyers could mistake a copied list for a purchase order. Marked each message as an inquiry requiring explicit confirmation and manual sending.
+3. **Wholesale specialist:** A 2022 distributor preorder must not be treated as a verified 2026 product listing. Kept Dulce's active route list empty and labeled codes provisional.
+
+### Next priority
+Verify public hosting and actual Safari behavior, then pilot an authorized dealer inquiry. Pursue current US supply for Asheville-designed Dulce, Freehand and Ctrl; do not reuse historical listings as present-day stock.

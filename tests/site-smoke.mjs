@@ -124,6 +124,39 @@ assert.match(bullseyeCsv, /TFC50000/);
 assert.match(bullseyeCsv, /850037822331/);
 assert.match(bullseyeCsv, /Faire \(25th Century Games\)/);
 
+// Draft an inquiry for one supplier, never borrowing listings from another.
+// Selected games remain included even when hidden by active filters.
+handlers.get('inquiry:click')();
+assert.equal(getElement('inquiryResult').hidden, false);
+assert.match(getElement('inquirySupplier').innerHTML, /Faire \(25th Century Games\)/);
+getElement('inquirySupplier').value = 'Faire (25th Century Games)';
+handlers.get('inquirySupplier:change')();
+const fairDraft = getElement('inquiryText').value;
+assert.match(fairDraft, /Bullseye/);
+assert.match(fairDraft, /TFC50000/);
+assert.match(fairDraft, /850037822331/);
+assert.match(fairDraft, /please verify against your own SKU/);
+assert.doesNotMatch(fairDraft, /Tsuro:/, 'Do not send another vendor a game absent from its lead');
+assert.match(fairDraft, /NOT a purchase order/);
+getElement('inquirySupplier').value = 'Calliope retailer registration';
+handlers.get('inquirySupplier:change')();
+assert.match(getElement('inquiryText').value, /Tsuro: The Game of the Path/);
+assert.match(getElement('inquiryText').value, /program link/);
+assert.doesNotMatch(getElement('inquiryText').value, /Bullseye/);
+let copiedDraft = '';
+context.navigator.clipboard.writeText = async value => { copiedDraft = value; };
+await handlers.get('copyInquiry:click')();
+assert.equal(copiedDraft, getElement('inquiryText').value);
+assert.match(getElement('inquiryStatus').textContent, /Copied/);
+context.navigator.clipboard.writeText = async () => { throw Error('denied'); };
+await handlers.get('copyInquiry:click')();
+assert.match(getElement('inquiryStatus').textContent, /Select and copy/);
+assert.match(getElement('inquiryText').value, /Tsuro/);
+context.navigator.clipboard = undefined;
+await handlers.get('copyInquiry:click')();
+assert.match(getElement('inquiryStatus').textContent, /Clipboard unavailable/);
+context.navigator.clipboard = { writeText: async link => { sharedLink = link; } };
+
 // Share the exact shortlist with a colleague, then restore only valid, deduplicated IDs.
 // Other query parameters and fragments might contain private tokens; never forward them.
 context.window.location.href = 'https://example.org/NC-games-on-shelves/?private_token=never-share#old-private-fragment';
@@ -161,6 +194,7 @@ context.window.location.href = 'https://example.org/NC-games-on-shelves/';
 vm.runInNewContext('chosen.add("tsuro")', context);
 handlers.get('clear:click')();
 assert.equal(getElement('shareResult').hidden, true, 'Old links must be hidden after a change');
+assert.equal(getElement('inquiryResult').hidden, true, 'Stale supplier drafts must close after changing the selection');
 // A buyer can build a conservative supplier-listed shelf from actual filters.
 handlers.get('reset:click')();
 handlers.get('starterShelf:click')();
@@ -218,4 +252,4 @@ assert.equal(getElement('shortlist').hidden, true);
 handlers.get('reset:click')();
 assert.equal(getElement('route').value, 'all');
 assert.match(result.innerHTML, /data-id="tsuro"/);
-console.log('Retailer app smoke test (including shared shelf links): render, filter, select, print, export, CSV injection safety, supplier-aware starter shelf, restore and reset passed');
+console.log('Retailer app smoke test (including supplier inquiry drafts and shared shelf links): render, filter, select, print, export, CSV injection safety, supplier-aware starter shelf, restore and reset passed');
