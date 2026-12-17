@@ -46,9 +46,6 @@ Aldabas: Doors of Cartagena, Tír na nÓg, Tír na nÓg: Blessings and Burdens.
 ### Rock Manor Games (3)
 Merchants of Magick, Merchants of Magick: Dangerous Business, Merchants of Magick: Draught of the Dragons.
 
-### Runaway Parade Games (1)
-Smug Owls: Smut Owls.
-
 ### (no publisher listed) (2)
 Baby Party, Flotilla.
 
@@ -147,6 +144,9 @@ Widget’s Workshop.
 
 ### RoseArt Games (1)
 Ferris Wheel Rush.
+
+### Runaway Parade Games (1)
+Smug Owls: Smut Owls.
 
 ### Self-published (1)
 Ghost Peppers.
