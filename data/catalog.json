@@ -1341,13 +1341,19 @@
       "sku": "PANBTPHH",
       "upc": "850059057070",
       "category": "Tactile family dexterity / dice-flicking",
-      "status": "published",
+      "status": "publisher sold out",
       "product": "https://pandasaurusgames.com/products/boxtop-pinball-haunted-house",
       "routes": [
         {
           "name": "Asmodee USA",
-          "type": "US distributor active trade catalog, named Boxtop Pinball: Haunted House; 4 per case",
-          "url": "https://www.asmodeena.com/AUSA-Active-06012026.pdf#page=41",
+          "type": "US distributor August 5 2026 active trade catalog, named Boxtop Pinball: Haunted House; 4 per case",
+          "url": "https://www.asmodeena.com/ausa_active-08052026.pdf#page=41",
+          "certainty": "listed"
+        },
+        {
+          "name": "Pandasaurus Direct",
+          "type": "publisher wholesale named product page, currently marked sold out",
+          "url": "https://pandasaurusdirect.com/products/boxtop-pinball-haunted-house",
           "certainty": "listed"
         }
       ],
@@ -1364,11 +1370,20 @@
         "https://gdofnc.herokuapp.com/games",
         "https://gdofnc.herokuapp.com/users/alex-cutler",
         "https://pandasaurusgames.com/products/boxtop-pinball-haunted-house",
-        "https://www.asmodeena.com/AUSA-Active-06012026.pdf#page=41",
+        "https://www.asmodeena.com/ausa_active-08052026.pdf#page=41",
         "https://boardgamegeek.com/boardgame/417629/boxtop-pinball-haunted-house",
-        "https://www.boardgamequest.com/2024-board-game-award-nominees/"
+        "https://www.boardgamequest.com/2024-board-game-award-nominees/",
+        "https://pandasaurusdirect.com/products/boxtop-pinball-haunted-house"
       ],
-      "warning": "Asmodee USA's May 28, 2026 active trade catalog (p. 41) lists PANBTPHH, UPC 850059057070, 4 units per case, MSRP $29.95. Pandasaurus's consumer store currently advertises a $25 promotional price; that is not a trade price or revised MSRP. Publisher lists 2–4 players while other listings include solo play, so conservative family-facing range is 2–4. Catalog presence is not confirmed December dealer stock or terms."
+      "warning": "Asmodee USA's August 5, 2026 active trade catalog (p. 41) lists PANBTPHH, UPC 850059057070, 4 units per case, MSRP $29.95. Pandasaurus's consumer store currently advertises a $25 promotional price; that is not a trade price or revised MSRP. Publisher lists 2–4 players while other listings include solo play, so conservative family-facing range is 2–4. Catalog presence is not confirmed December dealer stock or terms. The publisher's direct wholesale product page says Sold out on December 17, 2026, despite its consumer page offering a copy; Asmodee dealer stock is unknown. This title is excluded from automatic starter shelves until actual supplier stock is confirmed.",
+      "stockEvidence": [
+        {
+          "checked": "2026-12-17",
+          "channel": "Pandasaurus Direct wholesale product page",
+          "url": "https://pandasaurusdirect.com/products/boxtop-pinball-haunted-house",
+          "status": "Sold out"
+        }
+      ]
     },
     {
       "id": "the-wolves",
@@ -1400,8 +1415,8 @@
       "routes": [
         {
           "name": "Asmodee USA",
-          "type": "US distributor active trade catalog, named The Wolves; 6 per case",
-          "url": "https://www.asmodeena.com/AUSA-Active-06012026.pdf#page=41",
+          "type": "US distributor August 5 2026 active trade catalog, named The Wolves; 6 per case",
+          "url": "https://www.asmodeena.com/ausa_active-08052026.pdf#page=41",
           "certainty": "listed"
         }
       ],
@@ -1409,11 +1424,11 @@
         "https://gdofnc.herokuapp.com/games/the-wolves",
         "https://gdofnc.herokuapp.com/users/clarence-simpson",
         "https://pandasaurusgames.com/products/the-wolves",
-        "https://www.asmodeena.com/AUSA-Active-06012026.pdf#page=41",
+        "https://www.asmodeena.com/ausa_active-08052026.pdf#page=41",
         "https://rolltoreview.com/clarence-simpson-interview/",
         "https://store.asmodee.com/collections/strategy/products/the-wolves"
       ],
-      "warning": "Asmodee USA's May 28, 2026 active trade catalog (p. 41) lists PAN202203, UPC 850029278658, 6 units per case, MSRP $49.95. Pandasaurus's consumer store currently says 'Out of stock', as does Asmodee's consumer shop; neither status proves Asmodee's wholesale warehouse is out. Marked publisher sold out to keep it off automatic starter shelves until a retailer confirms actual trade availability."
+      "warning": "Asmodee USA's August 5, 2026 active trade catalog (p. 41) lists PAN202203, UPC 850029278658, 6 units per case, MSRP $49.95. Pandasaurus's consumer store currently says 'Out of stock', as does Asmodee's consumer shop; neither status proves Asmodee's wholesale warehouse is out. Marked publisher sold out to keep it off automatic starter shelves until a retailer confirms actual trade availability."
     }
   ]
 }
