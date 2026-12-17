@@ -85,7 +85,7 @@ class CatalogTests(unittest.TestCase):
 
     def test_asheville_games_do_not_infer_us_wholesale(self):
         by_id = {g["id"]: g for g in GAMES}
-        self.assertEqual(len(GAMES), 26)
+        self.assertEqual(len(GAMES), 27)
         for slug in ("ctrl", "freehand", "dulce"):
             g = by_id[slug]
             self.assertEqual(g["region"], "Asheville")
@@ -100,6 +100,28 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(by_id["dulce"]["msrp"], 39.99)
         self.assertNotIn("championland", by_id,
                          "Digital-only listing must not become a US shelf-ordering claim")
+
+    def test_charlotte_publisher_and_wholesale_filter_integrity(self):
+        by_id = {g["id"]: g for g in GAMES}
+        dabble = by_id["dabble"]
+        self.assertEqual(dabble["publisher"], "INI, LLC")
+        self.assertEqual(dabble["age"], 8)
+        self.assertEqual(dabble["players"], [2, 4])
+        self.assertEqual(dabble["connection"], "nc-publisher")
+        self.assertTrue(any("Charlotte" in s for s in (dabble["region"], dabble["regionBasis"])))
+        self.assertTrue(dabble.get("warning"))
+        self.assertTrue(all(r["certainty"] != "listed" for r in dabble["routes"]),
+                        "A general wholesale signup is not a title-level listing")
+        ctrl = by_id["ctrl"]
+        self.assertEqual(ctrl["routes"], [], "Historical Alliance catalog is not current distribution")
+        self.assertIn("2021", ctrl["warning"])
+        html = (ROOT / "index.html").read_text(encoding="utf-8")
+        self.assertIn('value="listing"', html)
+        self.assertIn('const hasTitleListing=', html)
+        self.assertIn('if(choice==="listing")return hasTitleListing(g)', html)
+        self.assertIn('if(choice==="none")return !hasTitleListing(g)', html)
+        self.assertIn('!r.type.toLowerCase().includes("inquiry")', html)
+        self.assertIn("Any supplier lead, including inquiries", html)
 
     def test_shortlist_printing_not_limited_by_active_filters(self):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
