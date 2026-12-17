@@ -118,7 +118,7 @@ def main():
         c.roundRect(x, y, cw, ch, 7, stroke=1, fill=1)
         c.setFillColor(MUTED)
         c.setFont(bold, 7.4)
-        region = "ASHEVILLE DESIGNER" if "Asheville" in g["region"] else (
+        region = ("ASHEVILLE CHAPTER AFFILIATE" if "Asheville chapter" in g["region"] else "ASHEVILLE DESIGNER") if "Asheville" in g["region"] else (
             "NC ADDRESS ONLY - STATUS UNCLEAR" if g["connection"] == "publisher-postal" else "NC DESIGNER")
         c.drawString(x+11, y+ch-16, region)
         c.setFillColor(BLACK)
@@ -168,7 +168,7 @@ def main():
     c.drawString(37, 91, "Award-winning local creativity")
     c.setFillColor(MUTED)
     c.setFont(regular, 8.2)
-    c.drawString(37, 76, "Asheville-area Smug Owls: Origins Best Party/Social Game winner (2023 award cycle).")
+    c.drawString(37, 76, "Smug Owls (Asheville chapter designer): Origins Best Party/Social Game winner (2023).")
     c.drawString(37, 63, "A Place for All My Books: the standard edition is listed at ACD as SND1025.")
     c.setStrokeColor(BORDER)
     c.line(37, 49, 575, 49)
