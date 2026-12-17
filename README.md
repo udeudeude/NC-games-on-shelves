@@ -2,9 +2,9 @@
 
 A research-backed initiative to help stores stock tabletop games by North Carolina designers and publishers, prioritizing Asheville and Western North Carolina.
 
-## First working version (December 16, 2026)
+## Retailer catalog (updated December 17, 2026)
 
-- [Retailer catalog prototype](index.html) with title/designer/publisher search, geography, age, supplier filters including Pandasaurus Direct, a **supplier-listed six-game starter shelf**, awards, sourcing links, a print shortlist, and a **downloadable buyer CSV** of selected products and their documented supplier leads, plus **shareable shelf URLs** that restore product selections across devices. The CSV explicitly preserves uncertain availability, product codes, and inquiry-versus-listing distinctions. The static app reads [28 sourced products](data/catalog.json).
+- [Retailer catalog prototype](index.html) with title/designer/publisher search, geography, age, supplier filters including Pandasaurus Direct, a **supplier-listed six-game starter shelf**, awards, sourcing links, a print shortlist, and a **downloadable buyer CSV** of selected products and their documented supplier leads, plus **shareable shelf URLs** that restore product selections across devices. The CSV explicitly preserves uncertain availability, product codes, and inquiry-versus-listing distinctions. The static app reads [29 sourced products](data/catalog.json).
 - [One-page retailer handout generator](scripts/build_flyer.py), producing a six-game PDF from the same catalog.
 - [Public, directly viewable one-page retailer PDF](https://raw.githubusercontent.com/udeudeude/NC-games-on-shelves/main/flyer/NC-Games-On-Shelves.pdf). After successful verification on `main`, the workflow publishes the tested PDF into `flyer/`, independent of GitHub Pages. The run also retains a downloadable [Actions artifact](actions/workflows/verify.yml).
 - [Evidence notebook](research/2026-12-16-commercial-leads.md) and [research method](docs/research-method.md).
@@ -51,3 +51,8 @@ See [project plan](docs/plan.md), [session log](docs/session-log.md), and [resea
 
 - Export selected games as a spreadsheet-ready CSV with separate supplier leads and caveats, even if selected products are hidden under current filters; this is **not** a purchase order or a live inventory report.
 - [Current supplier research](research/2026-12-17-buyer-export-and-retailer-pilot.md) now authenticates Runaway Parade's Faire referral directly from its own retailer page and records the separate ACD preorder lead for the *Critter Kitchen: À La Cart* expansion without claiming base-game or current stock availability.
+
+## December 17 edition-level purchasing correction
+
+- [Calliope edition identity evidence](research/2026-12-17-calliope-edition-wholesale-identity.md): Red and Purple Roll For It! are **separate wholesale-listed boxes**, each 2–4 players; both together serve up to eight. Faire trade codes **CLP123** and **CLP125** differ from Calliope's consumer-page forms **CLP123Red** and **CLP125Purple**. The new Purple record and corrected Red route are buyer-research leads, **not verified current stock**, and Calliope remains postal-only for North Carolina geography.
+- The live review date shown in the website now comes from the catalog data. The tested PDF publication job is protected against concurrent updates to the main branch.
