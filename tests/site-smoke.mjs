@@ -86,7 +86,7 @@ handlers.get('export:click')();
 assert.equal(exportClicks, 1);
 assert.equal(exportedName, 'nc-games-buyer-research.csv');
 const csv = await exportedBlob.text();
-assert.ok(csv.startsWith('\uFEFF'), 'CSV should carry a UTF-8 BOM for spreadsheet apps');
+assert.deepEqual([...new Uint8Array(await exportedBlob.arrayBuffer()).slice(0, 3)], [0xEF, 0xBB, 0xBF], 'CSV bytes should carry a UTF-8 BOM');
 assert.match(csv, /Tsuro: The Game of the Path/);
 assert.match(csv, /Calliope retailer registration/);
 assert.doesNotMatch(csv, /Sky 5/, 'Unselected games must not leak into export');
