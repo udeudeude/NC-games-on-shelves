@@ -59,6 +59,8 @@ vm.runInNewContext(scripts[0][1], context, { filename: 'index.html' });
 await new Promise(resolve => setImmediate(resolve));
 const result = getElement('results');
 assert.match(result.innerHTML, /data-id="sky-5"/, 'Initial catalog should render actual games');
+assert.match(result.innerHTML, /Asheville chapter affiliate/, 'Chapter affiliation cannot imply city residence');
+assert.match(result.innerHTML, /Asheville designer/, 'Verified local designer should be distinguished');
 assert.match(getElement('count').textContent, /researched editions/);
 assert.equal(getElement('updated').textContent, catalog.researchedOn);
 
