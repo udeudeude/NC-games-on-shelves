@@ -99,6 +99,19 @@ assert.equal(vm.runInNewContext('csvCell("=HYPERLINK(1)")', context), '"\'=HYPER
 assert.equal(vm.runInNewContext('csvCell("+2")', context), '"\'+2"');
 assert.equal(vm.runInNewContext('csvCell("quoted \\"cell\\"")', context), '"quoted ""cell"""');
 
+// Source-verified Bullseye wholesale lookup must survive buyer export with its
+// case-level UPC, without borrowing the separate publisher registration program.
+handlers.get('results:click')({
+  target: { closest: () => ({ dataset: { select: 'bullseye' } }) }
+});
+handlers.get('export:click')();
+assert.equal(exportClicks, 2);
+const bullseyeCsv = await exportedBlob.text();
+assert.match(bullseyeCsv, /Bullseye/);
+assert.match(bullseyeCsv, /TFC50000/);
+assert.match(bullseyeCsv, /850037822331/);
+assert.match(bullseyeCsv, /Faire \(25th Century Games\)/);
+
 // A buyer can build a conservative supplier-listed shelf from actual filters.
 handlers.get('reset:click')();
 handlers.get('starterShelf:click')();

@@ -196,6 +196,25 @@ class CatalogTests(unittest.TestCase):
         self.assertNotIn('"tsuro"', ids_block)
         self.assertNotIn("Calliope publishes a Spindale mailing address", source)
 
+    def test_asheville_chapter_buyer_routes_and_identifiers(self):
+        by_id = {g["id"]: g for g in GAMES}
+        bull = by_id["bullseye"]
+        self.assertEqual(bull["sku"], "TFC50000")
+        self.assertEqual(bull["upc"], "850037822331")
+        self.assertEqual(bull["msrp"], 25)
+        self.assertEqual(bull["region"], "Asheville chapter")
+        self.assertTrue(any(r["name"] == "Faire (25th Century Games)" and r["certainty"] == "listed"
+                            and r["url"].endswith("/p_3yk8t299a9") for r in bull["routes"]))
+        self.assertTrue(all(r["certainty"] != "listed" for r in bull["routes"]
+                            if "Direct" in r["name"]))
+        smug = by_id["smug-owls"]
+        self.assertTrue(any(r["name"] == "Faire (Runaway Parade)" and r["certainty"] == "listed"
+                            for r in smug["routes"]))
+        self.assertNotIn("listed", [r["certainty"] for r in by_id["smug-owls-pompous"]["routes"]])
+        html = (ROOT / "index.html").read_text(encoding="utf-8")
+        self.assertIn("Barcode / UPC", html)
+        self.assertIn("g.upc??'Unverified'", html)
+
     def test_origins_award_uses_academy_primary_document(self):
         smug = next(g for g in GAMES if g["id"] == "smug-owls")
         origins = next(a for a in smug["awards"] if a["name"] == "Origins Awards")

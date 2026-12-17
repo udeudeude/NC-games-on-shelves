@@ -257,3 +257,13 @@ Verify the GitHub Actions result; publish the actual Pages site once repository 
 **Awards source improvement:** Re-verified the *Smug Owls* 2023 Origins Best Party/Social winner claim against the [Academy's own published winners document](https://static1.squarespace.com/static/5c9d19e5fd679331583528a6/t/6676ffb526bde82046e682cb/1719074742155/2023%2BORIGINS%2BAWARD%2BWINNERS.pdf), including visual inspection of its first page. The catalog now cites that primary source rather than relying solely on an aggregator for the award.
 
 **Next priority:** GitHub Pages configuration and live Safari retailer tests; then actionable, authenticated US wholesale routes for Asheville-designed games rather than additional historical leads.
+
+
+## 2026-12-17 — Two authenticated, named Western NC-chapter wholesale leads
+
+- Confirmed [Bullseye's specific Faire wholesale product](https://www.faire.com/product/p_3yk8t299a9) with code **TFC50000**, UPC **850037822331**, case **6**, and approximately $25 suggested retail. Independently matched the official 25th Century Games product and its continental-US direct retailer application; the latter remains classified as an **inquiry**, not a listing or confirmed stock.
+- Runaway Parade's first-party [retailer page](https://www.runawayparade.com/retailers) refers stores to Faire, and the [Faire brand page](https://external.faire.com/brand/b_eds28822xu) separately **names Smug Owls itself** among listed wholesale items. Upgraded only the base game to `listed`; individual family-friendly expansions remain unverified as separate wholesale packs.
+- Added Bullseye's structured barcode to the retailer card and buyer CSV. Preserved designer geography as **Asheville chapter affiliation**, not residence, and retailer availability as **listing rather than stock**.
+- Added product-specific regression tests, executed export assertions, and [dated commercial evidence](../research/2026-12-17-asheville-named-wholesale.md).
+
+**Next:** Inspect CI and public flyer freshness, then seek current authenticated US distribution for Asheville-resident designs *Ctrl*, *Freehand*, and *Dulce*; enable Pages and run real browser retailer checks.

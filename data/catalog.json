@@ -73,17 +73,34 @@
         25,
         25
       ],
-      "msrp": null,
-      "sku": null,
+      "msrp": 25,
+      "sku": "TFC50000",
       "category": "Cooperative word game",
       "status": "published",
       "product": "https://25thcenturygames.com/products/bullseye",
-      "routes": [],
+      "routes": [
+        {
+          "name": "Faire (25th Century Games)",
+          "type": "wholesale marketplace, individual Bullseye product listing",
+          "url": "https://www.faire.com/product/p_3yk8t299a9",
+          "certainty": "listed"
+        },
+        {
+          "name": "25th Century Games Direct",
+          "type": "publisher wholesale inquiry, US retailers",
+          "url": "https://25thcenturygames.com/pages/retailers",
+          "certainty": "program application; Bullseye stock not verified"
+        }
+      ],
       "sources": [
         "https://gdofnc.herokuapp.com/games",
         "https://gdofnc.herokuapp.com/users/michael-belsole-iii",
-        "https://25thcenturygames.com/products/bullseye"
-      ]
+        "https://25thcenturygames.com/products/bullseye",
+        "https://www.faire.com/product/p_3yk8t299a9",
+        "https://25thcenturygames.com/pages/retailers"
+      ],
+      "upc": "850037822331",
+      "warning": "Faire's individual 25th Century Games Bullseye listing names SKU TFC50000, UPC 850037822331 and six units per case, with an approximate $25 MSRP (product text also says $24.99). Wholesale pricing, current stock and seller terms require retailer confirmation. The publisher's direct application is a general trade program, not a title-level inventory promise."
     },
     {
       "id": "smug-owls",
@@ -120,9 +137,9 @@
         },
         {
           "name": "Faire (Runaway Parade)",
-          "type": "wholesale marketplace via publisher link",
+          "type": "wholesale marketplace, individual Smug Owls base game listed",
           "url": "https://runawayparadegames.faire.com/",
-          "certainty": "publisher-directed, title stock unverified"
+          "certainty": "listed"
         }
       ],
       "awards": [
@@ -146,9 +163,10 @@
         "https://gdofnc.herokuapp.com/users/michael-belsole-iii",
         "https://boardgamegeek.com/boardgame/393343/smug-owls",
         "https://www.runawayparade.com/retailers",
-        "https://runawayparadegames.faire.com/"
+        "https://runawayparadegames.faire.com/",
+        "https://external.faire.com/brand/b_eds28822xu"
       ],
-      "warning": "Runaway Parade's official retailer page links to its direct order form and Faire brand storefront. Buyer must confirm Smug Owls product terms and stock; the program link is not a title-level stock confirmation."
+      "warning": "Runaway Parade's own retailer page refers buyers to Faire; its Faire brand storefront lists the Smug Owls base game by name. Confirm current stock, wholesale price, account eligibility and case terms. The expansion range listing does not prove individual Pompous or Poser pack availability."
     },
     {
       "id": "holi",
