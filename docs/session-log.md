@@ -93,3 +93,22 @@ Research the eleven *published* Asheville-linked titles missing from the catalog
 - Verify actual **US** title-level distributor offerings for Ctrl (UPC **854382007597**), Freehand (publisher's game; retailer SKU **IBCFHD1**), and Dulce (retailer code **SGDLC1**), with stock and territory checked separately.
 - Prioritize regional designs that have current wholesale supply, not simply more as-listed published titles.
 - Confirm GitHub Pages hosting, then test printing the shortlist in actual mobile/desktop browsers and obtain retailer feedback.
+
+## 2026-12-16 — Independent Charlotte publisher and wholesale-quality classification
+
+### Committed
+- Added the first **INI, LLC** entry, **Dabble**, to the curated catalog (now **27 products**). INI's [first-party contact](https://inillc.com/contact/) labels its Charlotte address **corporate**; the original [Dabble rules](https://inillc.com/wp-content/uploads/2024/04/INI_DABBLE-GAME-RULES.pdf) credit George Weiss and Jay Vohra and establish ages 8+, 2–4 players, and 30–60 minutes. Older directory sources identify Maryland, so the corporate-location history remains explicitly qualified. Designers are **not** asserted to be North Carolina residents.
+- Distinguished [INI's general wholesale inquiry program](https://inillc.com/wholesale/) from a **Dabble-specific wholesale listing**. The app and catalog disclose that no current individual item/stock was located.
+- Found a **March 2021 Alliance retailer order form** showing Asheville-designed **Ctrl**, stock code **PAN 20007**, suggested retail $24.95. Historic US distributor distribution existed, but not proven in 2026. Noted potential mismatch with Asmodee Canada code PAN202007; did not add a present route.
+- Improved retailer app with a **title-specific wholesale listing filter**. Previous 'no confirmed listing' classification erroneously could treat a publisher inquiry page marked `listed` as a product listing. The new predicate excludes inquiries, distinguishes 'any supplier lead', and shows count of published products with title-level listings.
+- Added test coverage for INI attribution and wholesale taxonomy. Recorded expanded source analysis in [Charlotte/Alliance research](../research/2026-12-16-charlotte-publisher-and-historical-distribution.md).
+
+### Adversarial review
+1. **Buyer:** A general publisher wholesale signup cannot justify a product's listing. Now excluded from actionable wholesale filter.
+2. **Reader:** A geographic label could falsely imply creators live in Charlotte. Explicitly separated publisher corporate address from the designers' unknown residence, and noted earlier Maryland headquarters.
+3. **Wholesale specialist:** Alliance's 2021 item code is important but stale, and differs from Canada's PAN202007. Both preserved as dated evidence; neither used for a 2026 ordering route.
+
+### Next priority
+- Verify title-level current US wholesale entries for Dabble and Ctrl, using distributor stock numbers without assuming code equivalence.
+- Cross-check more independent NC publishers and accelerate actual retailer shelf assortment workflows.
+- Confirm site hosting, then test the published site and mobile shortlist printing with real browsers.
