@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import vm from 'node:vm';
 
 const html = fs.readFileSync('index.html', 'utf8');
-const scripts = [...html.matchAll(/<script>([\\s\\S]*?)<\\/script>/g)];
+const scripts = [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)];
 assert.equal(scripts.length, 1, 'Expected exactly one embedded application script');
 assert.ok(html.trimEnd().endsWith('</body></html>'), 'No content may trail </html>');
 const catalog = JSON.parse(fs.readFileSync('data/catalog.json', 'utf8'));
