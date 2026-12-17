@@ -91,7 +91,7 @@ class CatalogTests(unittest.TestCase):
             self.assertIn("smug-owls-card-game-", game["product"])
         html = (ROOT / "index.html").read_text(encoding="utf-8")
         for token in ('value="pandasaurus"', 'g.requiresBaseGame', 'g.stockEvidence',
-                      'Supplier status snapshots', 'Requires'):
+                      'Dated availability reports (consumer or wholesale; not live dealer stock)', 'Requires'):
             self.assertIn(token, html)
 
     def test_asheville_games_do_not_infer_us_wholesale(self):
@@ -332,6 +332,9 @@ class CatalogTests(unittest.TestCase):
         self.assertTrue(any("Sold out" in x["status"] and "consumer" in x["channel"]
                             for x in kitchen["stockEvidence"]))
         self.assertIn("PCBA", kitchen["warning"])
+        html = (ROOT / "index.html").read_text(encoding="utf-8")
+        self.assertIn("awardHtml+requires+warn+routeHtml", html,
+                      "Caveats should precede supplier links in retailer cards")
         self.assertIn("$19.95", by_id["sandcastles"]["warning"])
         self.assertEqual(by_id["beasts"]["status"], "publisher sold out")
 
