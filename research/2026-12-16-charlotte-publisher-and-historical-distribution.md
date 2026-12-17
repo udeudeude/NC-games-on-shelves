@@ -2,17 +2,18 @@
 
 Checked **2026-12-16**. Record original source claims separately from conclusions.
 
-## INI, LLC: independent North Carolina publisher lead
+## INI, LLC: independent publisher with unresolved North Carolina location
 
 - [INI official contact page](https://inillc.com/contact/) expressly calls **1411 Continental Blvd, Charlotte, NC 28273** its **corporate address**, not simply a post office box. Its [about page](https://inillc.com/about-us/) describes INI as the company behind *Dabble*, *Never Have I Ever*, and other games.
-- Location caveat: the [older BoardGameGeek publisher profile](https://boardgamegeek.com/boardgamepublisher/3855/ini-llc) says **Gaithersburg, Maryland**, and [Crunchbase](https://www.crunchbase.com/organization/ini) gives **Potomac, Maryland**. These may describe an earlier headquarters. Independent confirmation of current Charlotte operations is still needed; do not assert that the game's designers live in North Carolina.
+- **Geography is disputed, not merely outdated:** the current [Ideas Never Implemented Faire wholesale storefront](https://www.faire.com/brand/b_y8grumsynw) expressly identifies **Potomac, Maryland**, while the publisher's own current contact page calls Charlotte its corporate address. The [BoardGameGeek publisher profile](https://boardgamegeek.com/boardgamepublisher/3855/ini-llc) says Gaithersburg, Maryland, and [Crunchbase](https://www.crunchbase.com/organization/ini) also says Potomac. Treat INI as an **unresolved North Carolina publisher lead**, not a verified Charlotte-headquartered company. Do not infer the designers live in North Carolina.
 - [INI's Dabble product page](https://inillc.com/products/dabble/) lists **ages 8+, 2–4 players, 30–60 minutes**. The [official rulebook](https://inillc.com/wp-content/uploads/2024/04/INI_DABBLE-GAME-RULES.pdf) credits **George Weiss and Jay Vohra**, shows the same player and play-time range, and identifies INI as manufacturer/distributor.
-- The [INI wholesale page](https://inillc.com/wholesale/) provides a general retailer inquiry route. **No Dabble-specific wholesale product entry, live stock quantity, price, minimum order, or US distributor item was substantiated.** Accordingly the catalog includes Dabble as a publisher-linked discovery but does not treat that inquiry as a title-specific wholesale listing.
+- **Title-specific wholesale route found:** [Ideas Never Implemented on Faire](https://www.faire.com/brand/b_y8grumsynw) explicitly lists *Dabble, The Fast Thinking Word Game* among its separately named wholesale products. Individual wholesale prices require a retailer login; the page does **not** confirm live stock or account eligibility. This supports a named-product Faire listing, not an in-stock claim. The [INI wholesale page](https://inillc.com/wholesale/) is a **separate, general inquiry program** and does not independently substantiate an item listing.
+- **Additional distribution partnership:** [PlayMonster's February 26, 2025 announcement](https://playmonster.com/category/press-release/page/18/0/page/2/) states that it was adding *Dabble* from INI to its distribution portfolio. This indicates a manufacturer/distributor relationship at the time, **not a verified 2026 retailer product listing**. Investigate PlayMonster's present item identifiers and wholesale ordering.
 - The publisher also advertises an 8+ *Never Have I Ever: Family Edition* in its [product catalog](https://inillc.com/products/), but this is not yet a vetted catalog edition. Some similarly named products are offered through other brands and channels. Resolve exact edition/publisher before importing.
 
 ### Retail opportunity
 
-INI's assortment is closer to a conventional **toy/gift and mass-market game** portfolio than many GDofNC hobby designs. The family edition of *Never Have I Ever* and *Dabble* are candidates for independent bookstores, toy shops, and gift stores. The strongest next action is verifying an individual wholesale order path for Dabble, not adding its entire product family prematurely.
+INI's assortment is closer to a conventional **toy/gift and mass-market game** portfolio than many GDofNC hobby designs. The family edition of *Never Have I Ever* and *Dabble* are candidates for independent bookstores, toy shops, and gift stores. A **Dabble-specific Faire wholesale listing** is now verified, while individual inventory and prices are not. The next actionable investigation is whether PlayMonster currently sells the same edition into independent toy and gift stores.
 
 ## Ctrl: US distributor history is real, but old
 
@@ -28,4 +29,4 @@ INI's assortment is closer to a conventional **toy/gift and mass-market game** p
 
 - A wholesale **program** is not a specific game's **listing**; a listing is not live stock.
 - The app now offers a **title-specific wholesale listing** filter, distinct from **any supplier lead**, and counts only released products with title-specific listings in its research summary.
-- Retain INI's Maryland-location conflict explicitly until operational-location evidence resolves it. Do not convert historical Alliance 2021 evidence into a 2026 wholesale availability claim.
+- Preserve INI's **concurrent corporate-address contradiction**, and do not promote it as a verified North Carolina headquarters until operational-location evidence resolves it. Do not convert historical Alliance 2021 evidence into a 2026 wholesale availability claim.
