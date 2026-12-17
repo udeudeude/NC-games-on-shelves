@@ -130,6 +130,12 @@ class CatalogTests(unittest.TestCase):
         self.assertIn("otherRetailProducts", html)
         self.assertEqual(dabble["alternateRetailProducts"][0]["item"], "26120")
         self.assertEqual(dabble["alternateRetailProducts"][0]["msrp"], 29.99)
+        self.assertEqual(dabble["alternateRetailProducts"][0]["upc"], "093514261203")
+        self.assertEqual(dabble["alternateRetailProducts"][0]["casePack"], 6)
+        self.assertIn("2026", dabble["alternateRetailProducts"][0]["status"])
+        self.assertIn("const evidence=", html)
+        self.assertIn("otherRetailProducts+evidence", html)
+        self.assertIn("Manufacturer catalog evidence", html)
         self.assertFalse(any(r["name"] == "PlayMonster" for r in dabble["routes"]),
                          "A retail product entry does not establish wholesale inventory")
 
