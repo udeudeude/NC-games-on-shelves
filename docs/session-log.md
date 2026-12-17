@@ -152,3 +152,24 @@ Research the eleven *published* Asheville-linked titles missing from the catalog
 - Repaired an existing **Allplay supplier filter** omission: Tether's route was named `Allplay`, while the filter only matched `Allplay Wholesale`; the filter now recognizes both.
 - Checked the replacement flyer text with the production font measurements: its title, hook, and lower explanatory line fit their respective layout widths.
 - GitHub Actions identified an obsolete PDF acceptance assertion still requiring `Tsuro`, despite the PDF being successfully generated. Updated the workflow assertion to require `A Place for All My Books`.
+
+
+## 2026-12-16 — Web document integrity and behavioral test gate
+
+### Delivered
+- Inspected the **actual** current `index.html` and discovered that the markup contained an entire duplicated block of JavaScript and a second closing `</script>` **after** the first `</body></html>`. Browser parsing could expose source code as visible page text while the old JavaScript syntax check passed because it extracted only the first script.
+- Removed **4,195 bytes** of malformed trailing content and retained the functional app code. Clarified the supplier dropdown's publisher option to `Publisher-direct / inquiry`, distinguishing the two kinds of buyer routes.
+- Added a Python HTML-integrity regression that rejects duplicate scripts, duplicate closing tags, and content after the closing document; loosened the unrelated frozen 28-record cardinality test so legitimate catalog growth does not require editing that assertion.
+- Added a dependency-free `tests/site-smoke.mjs` execution test that actually loads the embedded JavaScript against a minimal document, resolves the real catalog, selects a game, filters it from view, prints the previously hidden selection, restores normal filtering, clears the selection, and resets filters. Added it to the mandatory GitHub Actions validation workflow.
+- Cross-checked *Ctrl* with an [ACD Distribution-branded May 25, 2020 preorder announcement](https://acddistribution.blogspot.com/2020/05/ctrl-godspeednew-from-pandasaurus-games.html) identifying historical SKU `PSU202007` and MSRP $24.95. Added this distinct source and SKU to the record's warning; **no present-day distributor route was added**. The Canadian `PAN202007` code and 2021 Alliance evidence remain qualified.
+- Rechecked first-party [Pandasaurus Direct export](https://pandasaurusdirect.com/pages/catalog) and [Sandcastles product page](https://pandasaurusdirect.com/products/sandcastles): the same-day contradiction persists (catalog says in stock 500+; product page says sold out). Existing user-facing caution remains accurate. The export still does not list `Ctrl`.
+- Did not trust apparent distributor inventory offered on `gtsdistribution.store`, whose relationship with the established GTS company is unverified and previously flagged as a lookalike.
+
+### Adversarial review
+1. **Product designer:** A shopper might see duplicated source text below the footer, destroying credibility. Removed the malformed suffix and made the page boundary testable.
+2. **Retailer/reader:** A syntax-only check gave false confidence about actual buyer interactions. Added end-to-end JavaScript execution checks for core selection and print behavior.
+3. **Wholesale specialist:** Historical supplier item codes can be useful for queries but cannot prove current stock. Preserved the 2020 first-party trade lead without inventing an active US route.
+
+### Verification and next action
+- The malformed suffix is removed and source-level script/document cardinality checked while committing. The new behavior test is now in the GitHub workflow; confirm the workflow's eventual result before claiming its successful execution.
+- Next: verify the new GitHub Actions run; then address any failures, and establish public hosting if Pages configuration is available. Continue searching authenticated, currently usable US wholesale channels and prioritize titles over indiscriminate catalog expansion.
