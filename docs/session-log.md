@@ -251,3 +251,9 @@ Verify the GitHub Actions result; publish the actual Pages site once repository 
 - Previous one-page PDF was rendered and visually inspected: all six cards, ordering channel labels, and caution text are legible. This change does not alter layout, only deterministic metadata.
 - **Pending first run:** Confirm the new workflow actually commits the PDF, then verify the public raw URL and the downloadable one-page file. This step can still be blocked if GitHub Actions contents write permission is disabled by repository policy.
 - Next priority after reliable public download: enable and verify GitHub Pages; test mobile Safari; seek verified title-level US wholesale purchasing paths for Asheville-designed games.
+
+**Verification outcome:** [GitHub Actions run 50002276097](https://github.com/udeudeude/NC-games-on-shelves/actions/runs/50002276097) passed catalog and browser behavior tests, one-page PDF generation, the byte-identical repeat-render check, and the publish job. The repository now contains a **70,156-byte PDF** at [flyer/NC-Games-On-Shelves.pdf](../flyer/NC-Games-On-Shelves.pdf), with a direct public raw-file URL. No GitHub Pages claim is made.
+
+**Awards source improvement:** Re-verified the *Smug Owls* 2023 Origins Best Party/Social winner claim against the [Academy's own published winners document](https://static1.squarespace.com/static/5c9d19e5fd679331583528a6/t/6676ffb526bde82046e682cb/1719074742155/2023%2BORIGINS%2BAWARD%2BWINNERS.pdf), including visual inspection of its first page. The catalog now cites that primary source rather than relying solely on an aggregator for the award.
+
+**Next priority:** GitHub Pages configuration and live Safari retailer tests; then actionable, authenticated US wholesale routes for Asheville-designed games rather than additional historical leads.

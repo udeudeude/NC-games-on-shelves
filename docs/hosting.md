@@ -14,7 +14,7 @@ This repository's connected GitHub actions can edit code and verify commits, but
 
 ## Public flyer without Pages
 
-The [one-page retailer PDF](https://raw.githubusercontent.com/udeudeude/NC-games-on-shelves/main/flyer/NC-Games-On-Shelves.pdf) has its own public raw-file address, independent of the website. After successful validation of a push to `main`, the verification workflow commits the tested binary to `flyer/` **only if the bytes changed**. The browser's PDF link points to that file even before Pages is enabled. Publication uses a token scoped to repository contents on the default branch, not pull requests. Check the PDF URL after the first publishing workflow run before distributing it.
+The [one-page retailer PDF](https://raw.githubusercontent.com/udeudeude/NC-games-on-shelves/main/flyer/NC-Games-On-Shelves.pdf) has its own public raw-file address, independent of the website. After successful validation of a push to `main`, the verification workflow commits the tested binary to `flyer/` **only if the bytes changed**. The browser's PDF link points to that file even before Pages is enabled. Publication uses a token scoped to repository contents on the default branch, not pull requests. The first publishing workflow passed [run 50002276097](https://github.com/udeudeude/NC-games-on-shelves/actions/runs/50002276097) on December 17, 2026 and the PDF is present in the public repository. Still test the raw-file link on the target retailer device before mass distribution.
 
 ## Acceptance checks on the actual site
 

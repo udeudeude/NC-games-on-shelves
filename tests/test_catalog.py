@@ -196,6 +196,12 @@ class CatalogTests(unittest.TestCase):
         self.assertNotIn('"tsuro"', ids_block)
         self.assertNotIn("Calliope publishes a Spindale mailing address", source)
 
+    def test_origins_award_uses_academy_primary_document(self):
+        smug = next(g for g in GAMES if g["id"] == "smug-owls")
+        origins = next(a for a in smug["awards"] if a["name"] == "Origins Awards")
+        self.assertEqual((origins["year"], origins["result"]), (2023, "Winner"))
+        self.assertIn("2023%2BORIGINS%2BAWARD%2BWINNERS.pdf", origins["source"])
+
     def test_public_pdf_and_safe_publish_workflow(self):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
         workflow = (ROOT / ".github/workflows/verify.yml").read_text(encoding="utf-8")

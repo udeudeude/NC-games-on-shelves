@@ -34,7 +34,7 @@ Verified games and editions; confirmed North Carolina connections; current whole
 ## Current state (December 17, 2026)
 - Catalog: **28 product records**; GDofNC as-listed roster: **105 title leads**, 21 matched, 84 uncurated.
 - Retail app: source prototype with filters, print shortlist, and product/route-qualified buyer CSV export; public hosting still unconfirmed.
-- One-page flyer: a six-title commercial starter shelf with documented North Carolina designer connections and supplier leads; generated in GitHub Actions, not released as a permanent binary.
+- One-page flyer: a six-title starter shelf with supplier leads, generated and verified in GitHub Actions and now **published as a public binary** in `flyer/NC-Games-On-Shelves.pdf` after successful main-branch checks.
 - Verified US catalog/product listings now include ACD (Sky 5, Off With Their Heads!, A Place for All My Books) and Asmodee USA (Chomp, A Message From the Stars), plus multiple publisher and marketplace routes.
 - **Buyer security:** A recently appeared GTS-lookalike domain remains unauthenticated. Only use wholesale domains verified against established company contacts and publisher referrals.
 
@@ -42,4 +42,4 @@ Verified games and editions; confirmed North Carolina connections; current whole
 1. Verify a live US ordering path from an authenticated domain for additional **Asheville** games: Ctrl, Freehand, Dulce, Smug Owls expansion packs. Do not mistake 2021 Alliance history or Asmodee Canada for current US stock.
 2. Follow the **official** GTS distributor website only and independently validate manufacturer/location. Never use or send buyers to an unverified lookalike site for accounts, identification, payment, or stock claims.
 3. Check title-specific sources for Art Society, Critter Kitchen, and Dabble, with product identity, case quantity, and real store procurement in mind.
-4. Confirm GitHub Pages deployment and review the actual public interface and printed PDF with retailer tasks; prioritize verified shelf assortment over adding unsourced titles.
+4. Enable GitHub Pages and check the live website on Safari; the PDF is already independently downloadable from the repository. Pilot actual retailer buying tasks.
