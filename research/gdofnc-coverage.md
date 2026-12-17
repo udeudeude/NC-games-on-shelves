@@ -5,8 +5,8 @@ Generated from [the as-listed GDofNC roster](gdofnc-published-upcoming.tsv) and 
 **Important:** GDofNC's published/upcoming classifications are not current-stock or distributor confirmations. Rows may be expansions or editions rather than standalone retail products. The roster lists only designers shown on GDofNC's index and is not exhaustive of all co-designers.
 
 - Discovery entries from GDofNC: **105** (81 published, 24 upcoming as listed).
-- Direct title matches already in curated catalog: **13**.
-- Uncurated leads: **92** (69 published, 23 upcoming as listed).
+- Direct title matches already in curated catalog: **17**.
+- Uncurated leads: **88** (65 published, 23 upcoming as listed).
 
 A title match is **not** equivalent to commercial verification; the curated catalog can also contain independent North Carolina publishers and multiple editions of one work.
 
@@ -23,8 +23,6 @@ Based on GDofNC profiles for [Mike Belsole](https://gdofnc.herokuapp.com/users/m
 | Freehand | published | Julio E. Nazario | Indie Boards & Cards |
 | Ghost Peppers | published | Mike Belsole | Self-published |
 | Peanut Butter Belly Time | published | Julio E. Nazario | Nerdy Nuts, LLC |
-| Smug Owls: Pompous Owls | published | Mike Belsole | Runaway Parade Games |
-| Smug Owls: Poser Owls | published | Mike Belsole | Runaway Parade Games |
 | Smug Owls: Smut Owls | published | Mike Belsole | Runaway Parade Games |
 | Trick or Treat: The Aftermath | published | Mike Belsole | Self-Published |
 | Coral Gardens | upcoming | Julio E. Nazario | 3WS |
@@ -33,8 +31,8 @@ Based on GDofNC profiles for [Mike Belsole](https://gdofnc.herokuapp.com/users/m
 
 Publisher names are **as listed**, not verified current contractual relationships. Follow each title to the original publisher and a distributor's specific item listing before adding a purchasing route.
 
-### Pandasaurus Games (6)
-Beasts, Boxtop Pinball: Haunted House, Ctrl, Don't Skip Leg Day, Sandcastles, The Wolves.
+### Pandasaurus Games (4)
+Boxtop Pinball: Haunted House, Ctrl, Don't Skip Leg Day, The Wolves.
 
 ### Button Shy (3)
 Championland: Track & Field, Kintsugi, Pickpockets.
@@ -48,8 +46,8 @@ Aldabas: Doors of Cartagena, Tír na nÓg, Tír na nÓg: Blessings and Burdens.
 ### Rock Manor Games (3)
 Merchants of Magick, Merchants of Magick: Dangerous Business, Merchants of Magick: Draught of the Dragons.
 
-### Runaway Parade Games (3)
-Smug Owls: Pompous Owls, Smug Owls: Poser Owls, Smug Owls: Smut Owls.
+### Runaway Parade Games (1)
+Smug Owls: Smut Owls.
 
 ### (no publisher listed) (2)
 Baby Party, Flotilla.
