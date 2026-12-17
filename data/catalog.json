@@ -857,7 +857,8 @@
         "https://pandasaurusgames.com/products/sandcastles",
         "https://pandasaurusdirect.com/pages/catalog",
         "https://pandasaurusdirect.com/products/sandcastles",
-        "https://boardgamegeek.com/boardgame/469599/sandcastles"
+        "https://boardgamegeek.com/boardgame/469599/sandcastles",
+        "https://pandasaurusgames.com/pages/retailers"
       ],
       "warning": "Wholesale catalog showed stock, but its own linked product page said sold out when checked 2026-12-16. Immediate ordering status is uncertain; contact supplier before promising availability."
     },
@@ -913,7 +914,8 @@
         "https://gdofnc.herokuapp.com/games/beasts",
         "https://pandasaurusdirect.com/pages/catalog",
         "https://pandasaurusdirect.com/products/beasts",
-        "https://pandasaurusgames.com/products/beasts"
+        "https://pandasaurusgames.com/products/beasts",
+        "https://pandasaurusgames.com/pages/retailers"
       ],
       "warning": "Not immediately orderable from Pandasaurus Direct (backordered 2026-12-16). Conflicting specifications: wholesale says 12+ / 2–6 players, consumer publisher says 8+ / 2–5; GDofNC says 12+ / 2–5. Display uses more conservative limits pending box verification."
     },
