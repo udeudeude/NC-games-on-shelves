@@ -66,6 +66,15 @@ assert.match(result.innerHTML, /Asheville chapter affiliate/, 'Chapter affiliati
 assert.match(result.innerHTML, /Asheville designer/, 'Verified local designer should be distinguished');
 assert.match(getElement('count').textContent, /researched editions/);
 assert.equal(getElement('updated').textContent, catalog.researchedOn);
+assert.equal(getElement('inline-updated').textContent, catalog.researchedOn);
+getElement('route').value = 'faire';
+handlers.get('route:input')();
+assert.match(result.innerHTML, /data-id="roll-for-it-red"/);
+assert.match(result.innerHTML, /data-id="roll-for-it-purple"/);
+assert.match(result.innerHTML, /CLP123/);
+assert.match(result.innerHTML, /CLP125/);
+handlers.get('reset:click')();
+
 
 handlers.get('results:click')({
   target: { closest: () => ({ dataset: { select: 'tsuro' } }) }
