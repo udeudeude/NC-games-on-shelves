@@ -83,6 +83,31 @@ class CatalogTests(unittest.TestCase):
                       'Supplier status snapshots', 'Requires'):
             self.assertIn(token, html)
 
+    def test_asheville_games_do_not_infer_us_wholesale(self):
+        by_id = {g["id"]: g for g in GAMES}
+        self.assertEqual(len(GAMES), 26)
+        for slug in ("ctrl", "freehand", "dulce"):
+            g = by_id[slug]
+            self.assertEqual(g["region"], "Asheville")
+            self.assertEqual(g["designers"], ["Julio E. Nazario"])
+            self.assertEqual(g["routes"], [])
+            self.assertTrue(g.get("warning"))
+        ctrl = by_id["ctrl"]
+        self.assertEqual(ctrl["sku"], "PAN202007")
+        self.assertIn("CANADIAN", ctrl["warning"])
+        self.assertFalse(any(r["name"].startswith("Asmodee") for r in ctrl["routes"]))
+        self.assertEqual(by_id["freehand"]["msrp"], 24.99)
+        self.assertEqual(by_id["dulce"]["msrp"], 39.99)
+        self.assertNotIn("championland", by_id,
+                         "Digital-only listing must not become a US shelf-ordering claim")
+
+    def test_shortlist_printing_not_limited_by_active_filters(self):
+        html = (ROOT / "index.html").read_text(encoding="utf-8")
+        self.assertIn('printing?games.filter(g=>chosen.has(g.id))', html)
+        self.assertIn("window.addEventListener('afterprint',restoreAfterPrint)", html)
+        self.assertIn('requestAnimationFrame(()=>window.print())', html)
+        self.assertNotIn('Some selected games are hidden by current filters', html)
+
     def test_flyer_ids_exist(self):
         source = (ROOT / "scripts/build_flyer.py").read_text(encoding="utf-8")
         for ident in ("smug-owls", "sky-5", "dont-botch-broccoli",
