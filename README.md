@@ -4,7 +4,7 @@ A research-backed initiative to help stores stock tabletop games by North Caroli
 
 ## First working version (December 16, 2026)
 
-- [Retailer catalog prototype](index.html) with title/designer/publisher search, geography, age, supplier filters, awards, sourcing links, and print shortlist. The static app reads [19 researched game editions](data/catalog.json).
+- [Retailer catalog prototype](index.html) with title/designer/publisher search, geography, age, supplier filters including Pandasaurus Direct, awards, sourcing links, and print shortlist. The static app reads [19 researched game editions](data/catalog.json).
 - [One-page retailer handout generator](scripts/build_flyer.py), producing a six-game PDF from the same catalog.
 - [PDF download from the latest GitHub Actions run](actions/workflows/verify.yml). The successful workflow builds the PDF as a downloadable artifact; it is not yet checked into the repository as a binary.
 - [Evidence notebook](research/2026-12-16-commercial-leads.md) and [research method](docs/research-method.md).
@@ -16,6 +16,11 @@ A research-backed initiative to help stores stock tabletop games by North Caroli
 **Build PDF:** Install `reportlab`, then run `python scripts/build_flyer.py`. The output is `flyer/NC-Games-On-Shelves.pdf`. GitHub Actions also builds and validates a one-page PDF on every push.
 
 **Public hosting:** The app's source is ready for a static host, but GitHub Pages is not yet confirmed enabled. In GitHub repository Settings > Pages, choose deploy from branch `main`, folder `/(root)` to host it if authorized.
+
+## Latest research corrections
+
+- [Pandasaurus Direct research](research/2026-12-16-wholesale-stock-conflicts.md): stock records for *Sandcastles* contradict between the publisher's first-party wholesale export and individual product page. The app shows both dated sources instead of asserting in-stock availability.
+- New GDofNC entries: *Sandcastles* and backordered *Beasts*. Also added the separately listed family-friendly *Smug Owls* expansions *Pompous Owls* and *Poser Owls*, prominently marked as requiring the base game. Individual expansion-pack wholesale availability is not established.
 
 ## Important scope and qualifications
 
