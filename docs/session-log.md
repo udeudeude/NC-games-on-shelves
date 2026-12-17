@@ -307,3 +307,5 @@ Enable and verify GitHub Pages, test a shared shortlist on actual mobile Safari,
 - Confirm the latest GitHub Actions verification, published PDF freshness, and whether the Pages site is live. If Pages is still unconfigured, do not keep retrying unsupported API settings; focus on practical buyer work.
 - Pursue authenticated **current US wholesale availability** for Asheville-based Julio E. Nazario's `Ctrl`, `Freehand` and `Dulce`, or improve a supplier-consolidated buyer workflow with real purchase-order evidence.
 - A retailer still needs to test actual account-specific stock and minimums; iPhone Safari has not been validated against the publicly hosted app.
+
+**Verification:** [GitHub Actions run 50021230339](https://github.com/udeudeude/NC-games-on-shelves/actions/runs/50021230339) completed **successfully** on December 17, 2026: catalog tests, edition-specific browser interaction smoke test, research coverage, JavaScript syntax, one-page PDF, deterministic render and public PDF publish all passed. Earlier transient red runs exposed a case-sensitive test assertion (fixed) and a simultaneous push race (fixed).
