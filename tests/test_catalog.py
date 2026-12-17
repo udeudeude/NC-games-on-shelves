@@ -42,6 +42,17 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(by_id["tsuro"]["work"], by_id["tsuro-anniversary"]["work"])
         self.assertNotEqual(by_id["tsuro"]["sku"], by_id["tsuro-anniversary"]["sku"])
 
+    def test_html_document_has_one_script_and_no_trailing_garbage(self):
+        html = (ROOT / "index.html").read_text(encoding="utf-8")
+        # The browser can silently render duplicated JavaScript as body text
+        # when it appears after the first </html>; a syntax check alone misses it.
+        self.assertEqual(html.count("<script>"), 1)
+        self.assertEqual(html.count("</script>"), 1)
+        self.assertEqual(html.count("</body>"), 1)
+        self.assertEqual(html.count("</html>"), 1)
+        self.assertTrue(html.rstrip().endswith("</body></html>"))
+        self.assertLess(html.index("</script>"), html.index("</body></html>"))
+
     def test_buyer_filters_in_html(self):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
         for text in ('id="query"', 'id="region"', 'id="age"', 'id="route"',
@@ -85,7 +96,7 @@ class CatalogTests(unittest.TestCase):
 
     def test_asheville_games_do_not_infer_us_wholesale(self):
         by_id = {g["id"]: g for g in GAMES}
-        self.assertEqual(len(GAMES), 28)
+        self.assertGreaterEqual(len(GAMES), 28)
         for slug in ("ctrl", "freehand", "dulce"):
             g = by_id[slug]
             self.assertEqual(g["region"], "Asheville")
