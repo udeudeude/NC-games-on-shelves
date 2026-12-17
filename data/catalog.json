@@ -1029,9 +1029,10 @@
         "https://gdofnc.herokuapp.com/users/julio-nazario",
         "https://shop.asmodee.ca/en/pandasaurus-games-canadian-exclusive/pan202007",
         "https://pandasaurusdirect.com/pages/catalog",
-        "https://pandasaurusgames.com/pages/media-kits"
+        "https://pandasaurusgames.com/pages/media-kits",
+        "https://device.report/m/26e6e78be1ab2975ea35fc1afbe190fc7f01b97a43bfe93e1b7dfa15da9e6c8b.pdf"
       ],
-      "warning": "Asmodee Canada lists Ctrl (PAN202007, case pack 6), but this is explicitly a CANADIAN catalog, not a verified US ordering route. Ctrl does not appear on the Pandasaurus Direct US wholesale export checked 2026-12-16. Verify an eligible US wholesale channel before recommending orders."
+      "warning": "Asmodee Canada lists Ctrl (PAN202007, case pack 6), but this is explicitly a CANADIAN catalog, not a verified US ordering route. Ctrl does not appear on the Pandasaurus Direct US wholesale export checked 2026-12-16. Verify an eligible US wholesale channel before recommending orders. Alliance's March 2021 retailer order form also listed CTRL as PAN 20007, MSRP $24.95; that historical US listing is NOT evidence of present distribution."
     },
     {
       "id": "freehand",
@@ -1100,6 +1101,50 @@
         "https://www.boardgamebliss.com/collections/non-pre-order-products/products/dulce"
       ],
       "warning": "Publisher confirms release and suggested retail price, but no title-specific US wholesale listing was established. SKU SGDLC1 appears at an independent Canadian retailer and is not a confirmed US distributor code."
+    },
+    {
+      "id": "dabble",
+      "work": "dabble",
+      "name": "Dabble: The Fast Thinking Word Game",
+      "designers": [
+        "George Weiss",
+        "Jay Vohra"
+      ],
+      "publisher": "INI, LLC",
+      "connection": "nc-publisher",
+      "region": "Charlotte (publisher corporate address)",
+      "regionBasis": "INI's first-party contact page labels 1411 Continental Blvd, Charlotte, NC 28273 its corporate address, checked 2026-12-16. An older BoardGameGeek publisher profile and Crunchbase list a Maryland location; current operations and designers' residence have not been independently confirmed.",
+      "age": 8,
+      "players": [
+        2,
+        4
+      ],
+      "minutes": [
+        30,
+        60
+      ],
+      "msrp": null,
+      "sku": null,
+      "category": "Family word and tile game",
+      "status": "published",
+      "product": "https://inillc.com/products/dabble/",
+      "routes": [
+        {
+          "name": "INI Wholesale",
+          "type": "publisher wholesale inquiry",
+          "url": "https://inillc.com/wholesale/",
+          "certainty": "program link; title-level wholesale listing and inventory unverified"
+        }
+      ],
+      "sources": [
+        "https://inillc.com/products/dabble/",
+        "https://inillc.com/contact/",
+        "https://inillc.com/about-us/",
+        "https://inillc.com/wholesale/",
+        "https://inillc.com/wp-content/uploads/2024/04/INI_DABBLE-GAME-RULES.pdf",
+        "https://boardgamegeek.com/boardgamepublisher/3855/ini-llc"
+      ],
+      "warning": "Publisher reports a Charlotte corporate address; older records say Maryland. No proof of current distributor stock or an individually orderable Dabble wholesale product. Creator names are credited in INI's rulebook, not verified as North Carolina residents."
     }
   ]
 }
