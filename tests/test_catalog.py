@@ -231,7 +231,7 @@ class CatalogTests(unittest.TestCase):
             self.assertTrue(any(r["certainty"] == "listed" and r["url"].endswith(suffix)
                                 for r in game["routes"]))
             self.assertIn(publisher_code, game["warning"])
-            self.assertIn("Faire", game["sources"][1])
+            self.assertIn("https://www.faire.com/brand/", game["sources"][1])
         self.assertEqual(by_id["tsuro-anniversary"]["work"], by_id["tsuro"]["work"])
 
     def test_catalog_review_date_not_hard_coded(self):
