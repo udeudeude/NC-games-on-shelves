@@ -31,5 +31,15 @@ Foundation -> discovery coverage -> commercial verification -> functional end-to
 ## Metrics
 Verified games and editions; confirmed North Carolina connections; current wholesale routes; distributor matches; documented awards; successful buyer tasks. Do not treat raw research volume as progress.
 
+## Current state (December 16, 2026)
+- Catalog: **28 product records**; GDofNC as-listed roster: **105 title leads**, 21 matched, 84 uncurated.
+- Retail app: functioning source prototype and filters; public hosting still unconfirmed.
+- One-page flyer: a six-title commercial starter shelf with documented North Carolina designer connections and supplier leads; generated in GitHub Actions, not released as a permanent binary.
+- Verified US catalog/product listings now include ACD (Sky 5, Off With Their Heads!, A Place for All My Books) and Asmodee USA (Chomp, A Message From the Stars), plus multiple publisher and marketplace routes.
+- **Buyer security:** A recently appeared GTS-lookalike domain remains unauthenticated. Only use wholesale domains verified against established company contacts and publisher referrals.
+
 ## Immediate next tasks
-Systematic GDofNC roster extraction; Western North Carolina prioritization; How to Steam Broccoli and Calliope product verification; Allplay and other wholesale channel cross-reference.
+1. Verify a live US ordering path from an authenticated domain for additional **Asheville** games: Ctrl, Freehand, Dulce, Smug Owls expansion packs. Do not mistake 2021 Alliance history or Asmodee Canada for current US stock.
+2. Follow the **official** GTS distributor website only and independently validate manufacturer/location. Never use or send buyers to an unverified lookalike site for accounts, identification, payment, or stock claims.
+3. Check title-specific sources for Art Society, Critter Kitchen, and Dabble, with product identity, case quantity, and real store procurement in mind.
+4. Confirm GitHub Pages deployment and review the actual public interface and printed PDF with retailer tasks; prioritize verified shelf assortment over adding unsourced titles.
