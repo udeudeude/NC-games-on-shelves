@@ -4,11 +4,11 @@ A research-backed initiative to help stores stock tabletop games by North Caroli
 
 ## First working version (December 16, 2026)
 
-- [Retailer catalog prototype](index.html) with title/designer/publisher search, geography, age, supplier filters including Pandasaurus Direct, awards, sourcing links, and print shortlist. The static app reads [27 sourced products](data/catalog.json).
+- [Retailer catalog prototype](index.html) with title/designer/publisher search, geography, age, supplier filters including Pandasaurus Direct, awards, sourcing links, and print shortlist. The static app reads [28 sourced products](data/catalog.json).
 - [One-page retailer handout generator](scripts/build_flyer.py), producing a six-game PDF from the same catalog.
 - [PDF download from the latest GitHub Actions run](actions/workflows/verify.yml). The successful workflow builds the PDF as a downloadable artifact; it is not yet checked into the repository as a binary.
 - [Evidence notebook](research/2026-12-16-commercial-leads.md) and [research method](docs/research-method.md).
-- [GDofNC as-listed discovery roster](research/gdofnc-published-upcoming.tsv): 105 published/upcoming entries recorded from the group's public game index (81 published, 24 upcoming). [Coverage report](research/gdofnc-coverage.md): 20 titles currently represented in the curated catalog and 85 not yet individually vetted. Generate or verify with `python scripts/report_coverage.py [--check]`. These are **leads**, not available-to-order claims.
+- [GDofNC as-listed discovery roster](research/gdofnc-published-upcoming.tsv): 105 published/upcoming entries recorded from the group's public game index (81 published, 24 upcoming). [Coverage report](research/gdofnc-coverage.md): 21 titles currently represented in the curated catalog and 84 not yet individually vetted. Generate or verify with `python scripts/report_coverage.py [--check]`. These are **leads**, not available-to-order claims.
 - [Automated catalog tests](tests/test_catalog.py), run with every commit.
 
 **Run locally:** From the repository root, run `python -m http.server 8000` and open `http://localhost:8000`. Opening `index.html` directly from the file system may fail to load JSON.
@@ -16,6 +16,12 @@ A research-backed initiative to help stores stock tabletop games by North Caroli
 **Build PDF:** Install `reportlab`, then run `python scripts/build_flyer.py`. The output is `flyer/NC-Games-On-Shelves.pdf`. GitHub Actions also builds and validates a one-page PDF on every push.
 
 **Public hosting:** The app's source is ready for a static host, but GitHub Pages is not yet confirmed enabled. In GitHub repository Settings > Pages, choose deploy from branch `main`, folder `/(root)` to host it if authorized.
+
+## Most recent research: 2026 US distributor routes and buyer safety
+
+- Added **A Place for All My Books** by GDofNC Triangle designers Alex Cutler and Mike Mihealsick, with **ACD Distribution title-level product SKU SND1025**, standard edition, suggested retail $44.99. Added **Asmodee USA trade catalog routes for Chomp and A Message From the Stars**, with dated June 2026 codes and case quantities. **No December stock confirmation** is implied.
+- The catalog and website now support an **Asmodee USA** supplier filter alongside ACD. [Full source review](research/2026-12-16-us-distribution-verification-and-domain-safety.md).
+- **Important retailer safety warning:** During investigation, an unverified lookalike website using `gtsdistribution[.]store` represented itself as GTS Distribution and requested sensitive signup/payment information. Its affiliation could not be authenticated. Do not order or provide documents through that domain on the strength of this project. The established GTS website is [gtsdistribution.com](https://www.gtsdistribution.com/); see the [source comparison and corrected research](research/2026-12-16-us-distribution-verification-and-domain-safety.md). No listing or price from the lookalike is treated as reliable.
 
 ## Most recent research and buyer-facing change
 
