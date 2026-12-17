@@ -19,7 +19,7 @@ A research-backed initiative to help stores stock tabletop games by North Caroli
 
 ## Most recent research and buyer-facing change
 
-- [Charlotte independent-publisher investigation](research/2026-12-16-charlotte-publisher-and-historical-distribution.md): added *Dabble* from **INI, LLC**, whose first-party page gives a Charlotte corporate address, while historic directories give Maryland locations. Its wholesale inquiry program is **not** a proven Dabble product listing.
+- [Charlotte/Potomac publisher investigation](research/2026-12-16-charlotte-publisher-and-historical-distribution.md): added *Dabble* from **INI, LLC**. Its own page identifies a Charlotte corporate address while its **current Faire storefront says Potomac, Maryland**, so its North Carolina operations are **unresolved**. Faire **does** name Dabble in a title-level wholesale listing; the separate INI wholesale registration page is only a general inquiry program. PlayMonster announced a distribution partnership in 2025, not yet independently confirmed in a 2026 ordering catalog.
 - Located a **March 2021 Alliance retailer order sheet** naming Asheville-designed *Ctrl* (PAN 20007). This is valuable distributor history, **not evidence of present US inventory**.
 - Added a **title-specific wholesale listing** filter and corrected the existing 'no listing' filter to exclude generic publisher inquiry programs and old partnerships. Released titles with listings are counted separately from all published titles. All counts explicitly disclaim live stock.
 
