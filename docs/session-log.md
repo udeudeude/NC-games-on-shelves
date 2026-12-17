@@ -71,3 +71,25 @@ Research the eleven *published* Asheville-linked titles missing from the catalog
 - Investigate **Championland: Track & Field**, **Freehand**, and **Dulce** for Asheville-designed family-friendly products, and verify retail age and current production.
 - Test with an actual retailer's wholesaler accounts, then improve targeted shelf assortments.
 - Confirm GitHub Pages hosting and add a visitor-visible print/PDF entry point when enabled.
+
+## 2026-12-16 — Asheville commercial gaps and print-shortlist reliability
+
+### Committed
+- Added three **Asheville-based Julio E. Nazario designs** to the curated catalog: **Ctrl**, **Freehand**, and **Dulce**. Designer locality is verified from his self-description in the [GDofNC profile](https://gdofnc.herokuapp.com/users/julio-nazario), not inferred from chapter alone.
+- Documented publisher-supported retail metadata: Ctrl **7+, 2–4, 15–30 minutes**, code **PAN202007** from [Asmodee Canada](https://shop.asmodee.ca/en/pandasaurus-games-canadian-exclusive/pan202007); Freehand **14+, 3–6, 25 minutes, $24.99** from [Indie Boards & Cards](https://indieboardsandcards.com/our-games/freehand/); Dulce **14+, 1–4, 30 minutes, $39.99** from [Stronghold](https://strongholdgames.com/our-games/dulce/).
+- **Crucial territorial restriction:** Ctrl appears in Asmodee **Canada's** distributor catalog, not a proven US ordering program. Moreover the [Pandasaurus Direct US retailer export](https://pandasaurusdirect.com/pages/catalog) checked today does not list Ctrl. All three new catalog records therefore explicitly leave their US wholesale `routes` empty rather than inventing coverage. Consumer retail listings do not establish wholesale.
+- Examined **Championland: Track & Field**. Button Shy sells a [print-and-play download](https://buttonshygames.itch.io/championland-track-field), not a shelf-ready game. A [historical physical product](https://www.nobleknight.com/P/2148103430/Championland---Track-and-Field) is listed out of print. Button Shy's [current hand-assembled game policy](https://buttonshygames.com/) says packaged products are labeled **14+**, whereas the downloadable game's game-age recommendation says **8+**. Kept it in the discovery roster rather than misrepresenting it as a readily purchasable retail SKU.
+- Recorded all these source distinctions in [Asheville wholesale research](../research/2026-12-16-asheville-title-wholesale-gaps.md).
+- Fixed the web catalog's **print selected games** behavior: selections hidden by active filters are now included in the print view, and the interactive view restores after printing. Also fixed an ID-specific `display:flex` rule that could override the shortlist's HTML `hidden` attribute.
+- Added regression tests for the territorial distinction and print behavior.
+- Catalog count **26 products**, with **20 of 105** GDofNC discovery titles represented and **85 not yet curated** (62 GDofNC-listed published; 23 upcoming).
+
+### Adversarial review
+1. **Buyer:** An Asmodee **Canada** item code should not become a US purchasing promise. Recorded it as source evidence only, with no wholesale route.
+2. **Reader and interaction:** Printing a saved shortlist failed whenever a previously selected title was hidden by filters. Printing now uses saved IDs and restores the full interactive list afterward; corrected hidden-bar CSS too.
+3. **Retail specialist:** Physical packaging age versus downloadable-play recommendation is material in toy stores. Flagged Button Shy's cross-edition 14+ / 8+ discrepancy and deferred Championland until a physical supply channel is verified.
+
+### Next highest-value work
+- Verify actual **US** title-level distributor offerings for Ctrl (UPC **854382007597**), Freehand (publisher's game; retailer SKU **IBCFHD1**), and Dulce (retailer code **SGDLC1**), with stock and territory checked separately.
+- Prioritize regional designs that have current wholesale supply, not simply more as-listed published titles.
+- Confirm GitHub Pages hosting, then test printing the shortlist in actual mobile/desktop browsers and obtain retailer feedback.
