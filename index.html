@@ -37,7 +37,7 @@ main{padding:40px 24px 76px}.intro{display:flex;justify-content:space-between;al
 <div class="field"><label for="query">Search titles, designers, publishers</label><input id="query" type="search" placeholder="Try Asheville, Tsuro, dice…"></div>
 <div class="field"><label for="region">NC connection</label><select id="region"><option value="all">All research</option><option value="asheville">Asheville-area designer</option><option value="nc">Other NC designers / publishers</option><option value="postal">Publisher NC address (location unresolved)</option></select></div>
 <div class="field"><label for="age">Suitable for age</label><select id="age"><option value="all">Any / age not checked</option><option value="7">Age 7</option><option value="8">Age 8</option><option value="10">Age 10</option><option value="12">Age 12</option><option value="14">Age 14</option></select></div>
-<div class="field"><label for="route">Ordering channel</label><select id="route"><option value="all">Any (including unverified)</option><option value="acd">ACD Distribution</option><option value="allplay">Allplay wholesale</option><option value="pandasaurus">Pandasaurus Direct</option><option value="faire">Faire</option><option value="publisher">Publisher inquiry</option><option value="listing">Title-specific wholesale listing (stock unverified)</option><option value="anyroute">Any supplier lead, including inquiries</option><option value="none">No title-specific wholesale listing</option></select></div>
+<div class="field"><label for="route">Ordering channel</label><select id="route"><option value="all">Any (including unverified)</option><option value="acd">ACD Distribution</option><option value="asmodee">Asmodee USA trade catalog</option><option value="allplay">Allplay wholesale</option><option value="pandasaurus">Pandasaurus Direct</option><option value="faire">Faire</option><option value="publisher">Publisher inquiry</option><option value="listing">Title-specific wholesale listing (stock unverified)</option><option value="anyroute">Any supplier lead, including inquiries</option><option value="none">No title-specific wholesale listing</option></select></div>
 </div>
 <div class="filter-bottom"><div class="field" style="flex-direction:row;align-items:center;gap:9px"><input style="width:auto;min-height:auto" type="checkbox" id="includeUnavailable"><label style="text-transform:none;font-size:13px;letter-spacing:normal" for="includeUnavailable">Include upcoming, backordered and publisher-sold-out titles</label></div><button class="plain" type="button" id="reset">Reset filters</button></div>
 </div>
@@ -73,6 +73,7 @@ function routeMatch(g,choice){
  if(choice==="listing")return hasTitleListing(g);
  if(choice==="none")return !hasTitleListing(g);
  if(choice==="acd")return g.routes.some(r=>r.name==="ACD Distribution");
+ if(choice==="asmodee")return g.routes.some(r=>r.name==="Asmodee USA");
  if(choice==="allplay")return g.routes.some(r=>r.name==="Allplay Wholesale");
  if(choice==="pandasaurus")return g.routes.some(r=>r.name==="Pandasaurus Direct");
  if(choice==="faire")return g.routes.some(r=>r.name.toLowerCase().includes("faire"));
