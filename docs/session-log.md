@@ -173,3 +173,5 @@ Research the eleven *published* Asheville-linked titles missing from the catalog
 ### Verification and next action
 - The malformed suffix is removed and source-level script/document cardinality checked while committing. The new behavior test is now in the GitHub workflow; confirm the workflow's eventual result before claiming its successful execution.
 - Next: verify the new GitHub Actions run; then address any failures, and establish public hosting if Pages configuration is available. Continue searching authenticated, currently usable US wholesale channels and prioritize titles over indiscriminate catalog expansion.
+
+**Verification outcome:** [GitHub Actions run 49976285836](https://github.com/udeudeude/NC-games-on-shelves/actions/runs/49976285836) completed successfully. Specifically confirmed the new **Execute retailer app interaction smoke test** step passed, along with catalog tests, coverage checks, JavaScript syntax, PDF generation and one-page assertion. A later log-only commit may trigger an additional check; this result covers the implemented code and tests.
