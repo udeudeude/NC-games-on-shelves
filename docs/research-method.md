@@ -16,4 +16,10 @@ For awards, distinguish winner, nominee, and recommendation, with year, category
 
 Only publish designer demo contact information with consent.
 
+## Distributor domain authentication
+
+Before adding a wholesale route, authenticate the supplier's actual domain through the manufacturer's site, the distributor's established website, or confirmed official contact details. A search result, attractive catalog, or claims to be the distributor are not sufficient. Verify vendor domains independently; do not refer retailers to unverified lookalike sites, particularly those requesting identity documents, wires, or cryptocurrency.
+
+Catalog presence establishes **listing**, not account eligibility or stock. Dated trade catalogs must retain their effective dates. A product or warehouse stock counter on an unauthenticated website is not evidence of distributable inventory.
+
 Acceptance tasks: a toy store can find five age-appropriate games; a buyer can match existing distributors; every ordering claim is inspectable; printed flyer is legible; app works on mobile.
