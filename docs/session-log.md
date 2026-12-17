@@ -371,3 +371,25 @@ Confirm real US account-specific stock and pricing for CA05-GAMS-EN, PANSANDCORE
 
 ### Next priority
 Verify public hosting and actual Safari behavior, then pilot an authorized dealer inquiry. Pursue current US supply for Asheville-designed Dulce, Freehand and Ctrl; do not reuse historical listings as present-day stock.
+
+
+## 2026-12-17 — Downloadable standalone retailer catalog
+
+### Built and committed
+- Delivered a fully self-contained, 31-record [offline retailer catalog](../dist/NC-Games-On-Shelves-Offline.html) that works without GitHub Pages, a local server, or a remote JSON fetch. The generator embeds exactly the current catalog with HTML-safe escaping. The existing online catalog is unchanged.
+- Retained search, geographic/age/wholesale filters, six-game shelf building, shortlist printing, buyer CSV, and supplier-specific availability inquiry drafting. Added a visible snapshot-date warning: stock and trade terms are **not live**.
+- Disabled and guarded cross-device share links when opened as a local file. Such links would be both unopenable for colleagues and potentially reveal local directory names. Public supplier, game and PDF links still require internet.
+- Added deterministic generator tests, a real executed offline JavaScript smoke test with network calls forbidden, and GitHub Actions publication for the verified HTML and PDF together. Fixed the smoke test's initially hidden share-panel fixture during the adversarial review. [Code implementation](https://github.com/udeudeude/NC-games-on-shelves/commit/6f03f7a120f2c6268443f9c9b30e120e109f41c6); [publication wiring and instructions](https://github.com/udeudeude/NC-games-on-shelves/commit/0b2b6111578996ef5935f5cbe1951bc4c8cdb3b4).
+
+### Checked primary/secondary research boundaries
+- [Indie Boards & Cards' Freehand page](https://indieboardsandcards.com/our-games/freehand/) confirms the Asheville designer and game specifications but offers no authenticated live United States wholesale order entry. [Asmodee UK's Art Society listing](https://www.asmodee.co.uk/products/mbas001-art-society) gives a British trade SKU, not evidence of current United States availability. The previously verified 2022 US PHD notice for Dulce remains historical rather than live stock. No new wholesale route was inferred.
+- The previously flagged GTS lookalike remains unauthenticated; its apparently live inventory was **not** used.
+
+### Hostile review
+1. **Retail buyer:** The site's inability to launch without Pages is a decisive adoption barrier. A downloadable, executable single-file catalog now provides a working desktop alternative and immediate CSV export.
+2. **Reader:** A copied HTML file could misrepresent old stock and generate invalid local share links. Added the prominent dated warning, supplier verification reminder and disabled local link sharing.
+3. **Wholesale specialist:** An official but foreign supplier code, historical U.S. preorders, and unverified distributor inventory are insufficient as orderability evidence. Preserved the distinction in both the data and the generated app.
+
+### Acceptance and next task
+- Source-only checks passed on the initial commit in [Actions run 50065582947](https://github.com/udeudeude/NC-games-on-shelves/actions/runs/50065582947). The subsequent workflow revision adds the *actual* offline runtime validation and published asset; its independent result must be confirmed rather than inferred from the earlier check.
+- Next priority remains enabling and validating public GitHub Pages, then physical Safari checkout/CSV tests and authenticated account-specific United States wholesale routes for Asheville-designed Ctrl, Freehand and Dulce. Do not count offline availability as a hosted public catalog or as verification of supplier stock.
