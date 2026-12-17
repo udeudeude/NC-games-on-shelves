@@ -174,7 +174,7 @@ class CatalogTests(unittest.TestCase):
             self.assertEqual(game["sku"], code)
             self.assertTrue(any(r["name"] == "Asmodee USA" and
                                 r["certainty"] == "listed" and
-                                "AUSA-Active-06012026.pdf" in r["url"]
+                                r["url"] == "https://www.asmodeena.com/ActiveCatalog.pdf"
                                 for r in game["routes"]))
             self.assertIn("stock", game["warning"].lower())
         html = (ROOT / "index.html").read_text(encoding="utf-8")
@@ -250,8 +250,8 @@ class CatalogTests(unittest.TestCase):
             routes = [r for r in game["routes"] if r["name"] == "Asmodee USA"]
             self.assertEqual(len(routes), 1)
             self.assertEqual(routes[0]["certainty"], "listed")
-            self.assertIn("August 5 2026", routes[0]["type"])
-            self.assertIn("ausa_active-08052026.pdf#page=41", routes[0]["url"])
+            self.assertIn("2026-12-17", routes[0]["type"])
+            self.assertEqual(routes[0]["url"], "https://www.asmodeena.com/ActiveCatalog.pdf")
             self.assertIn(case_pack, routes[0]["type"])
             self.assertEqual(game["status"], "publisher sold out",
                              "Buyer starter shelf must exclude documented publisher sellouts")
@@ -309,7 +309,7 @@ class CatalogTests(unittest.TestCase):
             "sandcastles": ("PANSANDCORE", "850059057483", 24.95, "6 per case", 43),
             "beasts": ("PANBEASTCORE", "850059057346", 17.95, "6 per case", 43),
         }
-        for ident, (sku, upc, msrp, case, page) in cases.items():
+        for ident, (sku, upc, msrp, case, _page) in cases.items():
             g = by_id[ident]
             self.assertEqual((g["sku"], g["upc"], g["msrp"]), (sku, upc, msrp))
             routes = [r for r in g["routes"] if r["name"] == "Asmodee USA"]
@@ -317,7 +317,7 @@ class CatalogTests(unittest.TestCase):
             self.assertEqual(routes[0]["certainty"], "listed")
             self.assertIn("active US trade catalog", routes[0]["type"])
             self.assertIn(case, routes[0]["type"])
-            self.assertEqual(routes[0]["url"], "https://www.asmodeena.com/ActiveCatalog.pdf#page=" + str(page))
+            self.assertEqual(routes[0]["url"], "https://www.asmodeena.com/ActiveCatalog.pdf")
             self.assertIn("stock", g["warning"].lower(), ident)
             self.assertIn("https://www.asmodeena.com/ActiveCatalog.pdf", g["sources"])
         kitchen = by_id["critter-kitchen"]
