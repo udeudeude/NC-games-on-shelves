@@ -1111,9 +1111,9 @@
         "Jay Vohra"
       ],
       "publisher": "INI, LLC",
-      "connection": "nc-publisher",
-      "region": "Charlotte (publisher corporate address)",
-      "regionBasis": "INI's first-party contact page labels 1411 Continental Blvd, Charlotte, NC 28273 its corporate address, checked 2026-12-16. An older BoardGameGeek publisher profile and Crunchbase list a Maryland location; current operations and designers' residence have not been independently confirmed.",
+      "connection": "publisher-location-unresolved",
+      "region": "Charlotte corporate address (business location unresolved)",
+      "regionBasis": "INI first-party contact page gives corporate address at 1411 Continental Blvd, Charlotte, NC; INI's Faire brand page separately identifies Potomac, MD, matching older Maryland company listings. Current operating headquarters not independently resolved. Designers' location unverified.",
       "age": 8,
       "players": [
         2,
@@ -1130,10 +1130,16 @@
       "product": "https://inillc.com/products/dabble/",
       "routes": [
         {
+          "name": "Faire (Ideas Never Implemented)",
+          "type": "wholesale marketplace, individual Dabble title shown on brand catalog",
+          "url": "https://www.faire.com/brand/b_y8grumsynw",
+          "certainty": "listed"
+        },
+        {
           "name": "INI Wholesale",
           "type": "publisher wholesale inquiry",
           "url": "https://inillc.com/wholesale/",
-          "certainty": "program link; title-level wholesale listing and inventory unverified"
+          "certainty": "program link; live title availability unverified"
         }
       ],
       "sources": [
@@ -1142,9 +1148,11 @@
         "https://inillc.com/about-us/",
         "https://inillc.com/wholesale/",
         "https://inillc.com/wp-content/uploads/2024/04/INI_DABBLE-GAME-RULES.pdf",
-        "https://boardgamegeek.com/boardgamepublisher/3855/ini-llc"
+        "https://boardgamegeek.com/boardgamepublisher/3855/ini-llc",
+        "https://www.faire.com/brand/b_y8grumsynw",
+        "https://playmonster.com/category/press-release/page/18/0/page/2/"
       ],
-      "warning": "Publisher reports a Charlotte corporate address; older records say Maryland. No proof of current distributor stock or an individually orderable Dabble wholesale product. Creator names are credited in INI's rulebook, not verified as North Carolina residents."
+      "warning": "INI self-reports a Charlotte corporate address, but its Faire supplier storefront identifies Potomac, Maryland; NC business operations are unresolved. Faire lists Dabble by name for wholesale but does not expose live stock or account prices here. PlayMonster announced a Dabble distribution partnership in February 2025; it is not yet a verified 2026 item-level ordering route."
     }
   ]
 }
