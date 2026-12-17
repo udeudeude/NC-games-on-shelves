@@ -17,9 +17,10 @@ This repository's connected GitHub actions can edit code and verify commits, but
 1. Load on phone and desktop. The page should show game cards, not raw JavaScript text after the footer.
 2. Search for *Sky 5* and select it. Filter to ACD Distribution; it should remain.
 3. Select *Tsuro* using the unfiltered view, then filter to ACD. *Tsuro* should disappear from the catalog view but remain in the saved shortlist; **Print selected games** must include it.
-4. Cancel/finish printing and confirm the original filter view returns.
-5. Verify that supplier links go to authentic domains and open the expected product or supplier page. Never enter dealer credentials via a domain that has not been independently authenticated.
-6. Do not mistake a successful app smoke test or a title-specific wholesale listing for validated live distributor inventory.
+4. While *Tsuro* is selected but hidden by the ACD filter, choose **Download buyer list (CSV)**. Open the file in a spreadsheet and verify it contains *Tsuro*, each of its documented supplier leads, and the caveat about Calliope's unresolved North Carolina location, but not the unselected ACD games. Treat it as a research sheet, not an order.
+5. Cancel/finish printing and confirm the original filter view returns.
+6. Verify that supplier links go to authentic domains and open the expected product or supplier page. Never enter dealer credentials via a domain that has not been independently authenticated.
+7. Do not mistake a successful app smoke test or a title-specific wholesale listing for validated live distributor inventory.
 
 ## Automated checks
 
