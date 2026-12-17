@@ -398,8 +398,8 @@
       "routes": [
         {
           "name": "Asmodee USA",
-          "type": "distributor trade catalog listing",
-          "url": "https://www.asmodeena.com/AUSA-Active-06012026.pdf",
+          "type": "US distributor active trade catalog, accessed 2026-12-17; SKU GME-MFS; 12 per case; listing only, stock unverified",
+          "url": "https://www.asmodeena.com/ActiveCatalog.pdf",
           "certainty": "listed"
         }
       ],
@@ -407,10 +407,11 @@
         "https://gdofnc.herokuapp.com/games",
         "https://gdofnc.herokuapp.com/users/clarence-simpson",
         "https://www.allplay.com/board-games/a-message-from-the-stars",
-        "https://www.asmodeena.com/AUSA-Active-06012026.pdf"
+        "https://www.asmodeena.com/AUSA-Active-06012026.pdf",
+        "https://www.asmodeena.com/ActiveCatalog.pdf"
       ],
       "upc": "618149323586",
-      "warning": "Listed in Asmodee USA's dated June 2026 active trade catalog (GME-MFS; case 12); live distributor stock and account eligibility are unverified."
+      "warning": "Listed in Asmodee USA's dated June 2026 active trade catalog (GME-MFS; case 12); live distributor stock and account eligibility are unverified. The source route now points to Asmodee's official live Active Catalog rather than an older dated file; search the PDF for SKU GME-MFS."
     },
     {
       "id": "chomp",
@@ -440,8 +441,8 @@
       "routes": [
         {
           "name": "Asmodee USA",
-          "type": "distributor trade catalog listing",
-          "url": "https://www.asmodeena.com/AUSA-Active-06012026.pdf",
+          "type": "US distributor active trade catalog, accessed 2026-12-17; SKU GMECH; 24 per case; listing only, stock unverified",
+          "url": "https://www.asmodeena.com/ActiveCatalog.pdf",
           "certainty": "listed"
         }
       ],
@@ -449,10 +450,11 @@
         "https://gdofnc.herokuapp.com/games",
         "https://gdofnc.herokuapp.com/users/clarence-simpson",
         "https://allplay.com/board-games/chomp",
-        "https://www.asmodeena.com/AUSA-Active-06012026.pdf"
+        "https://www.asmodeena.com/AUSA-Active-06012026.pdf",
+        "https://www.asmodeena.com/ActiveCatalog.pdf"
       ],
       "upc": "618149323333",
-      "warning": "Asmodee USA's June 2026 active trade catalog lists Chomp (GMECH; case 24). This does not confirm December stock. Allplay's consumer page also says 'Not currently available' for the contiguous US; ask the distributor about current supply."
+      "warning": "Asmodee USA's June 2026 active trade catalog lists Chomp (GMECH; case 24). This does not confirm December stock. Allplay's consumer page also says 'Not currently available' for the contiguous US; ask the distributor about current supply. The source route now points to Asmodee's official live Active Catalog rather than an older dated file; search the PDF for SKU GMECH."
     },
     {
       "id": "critter-kitchen",
@@ -483,8 +485,8 @@
       "routes": [
         {
           "name": "Asmodee USA",
-          "type": "Asmodee USA active US trade catalog (retrieved 2026-12-17); Lucky Duck Games trade studio, standard base game, 5 per case; listing only, stock unknown",
-          "url": "https://www.asmodeena.com/ActiveCatalog.pdf#page=40",
+          "type": "US distributor active trade catalog, accessed 2026-12-17; SKU CA05-GAMS-EN; 5 per case; listing only, stock unverified",
+          "url": "https://www.asmodeena.com/ActiveCatalog.pdf",
           "certainty": "listed"
         }
       ],
@@ -941,8 +943,8 @@
         },
         {
           "name": "Asmodee USA",
-          "type": "Asmodee USA active US trade catalog (retrieved 2026-12-17); PANSANDCORE, 6 per case, MSRP $24.95; no confirmed dealer stock",
-          "url": "https://www.asmodeena.com/ActiveCatalog.pdf#page=43",
+          "type": "US distributor active trade catalog, accessed 2026-12-17; SKU PANSANDCORE; 6 per case; listing only, stock unverified",
+          "url": "https://www.asmodeena.com/ActiveCatalog.pdf",
           "certainty": "listed"
         }
       ],
@@ -1008,8 +1010,8 @@
         },
         {
           "name": "Asmodee USA",
-          "type": "Asmodee USA active US trade catalog (retrieved 2026-12-17); PANBEASTCORE, 6 per case, MSRP $17.95; no confirmed dealer stock",
-          "url": "https://www.asmodeena.com/ActiveCatalog.pdf#page=43",
+          "type": "US distributor active trade catalog, accessed 2026-12-17; SKU PANBEASTCORE; 6 per case; listing only, stock unverified",
+          "url": "https://www.asmodeena.com/ActiveCatalog.pdf",
           "certainty": "listed"
         }
       ],
@@ -1391,8 +1393,8 @@
       "routes": [
         {
           "name": "Asmodee USA",
-          "type": "US distributor August 5 2026 active trade catalog, named Boxtop Pinball: Haunted House; 4 per case",
-          "url": "https://www.asmodeena.com/ausa_active-08052026.pdf#page=41",
+          "type": "US distributor active trade catalog, accessed 2026-12-17; SKU PANBTPHH; 4 per case; listing only, stock unverified",
+          "url": "https://www.asmodeena.com/ActiveCatalog.pdf",
           "certainty": "listed"
         },
         {
@@ -1418,9 +1420,10 @@
         "https://www.asmodeena.com/ausa_active-08052026.pdf#page=41",
         "https://boardgamegeek.com/boardgame/417629/boxtop-pinball-haunted-house",
         "https://www.boardgamequest.com/2024-board-game-award-nominees/",
-        "https://pandasaurusdirect.com/products/boxtop-pinball-haunted-house"
+        "https://pandasaurusdirect.com/products/boxtop-pinball-haunted-house",
+        "https://www.asmodeena.com/ActiveCatalog.pdf"
       ],
-      "warning": "Asmodee USA's August 5, 2026 active trade catalog (p. 41) lists PANBTPHH, UPC 850059057070, 4 units per case, MSRP $29.95. Pandasaurus's consumer store currently advertises a $25 promotional price; that is not a trade price or revised MSRP. Publisher lists 2–4 players while other listings include solo play, so conservative family-facing range is 2–4. Catalog presence is not confirmed December dealer stock or terms. The publisher's direct wholesale product page says Sold out on December 17, 2026, despite its consumer page offering a copy; Asmodee dealer stock is unknown. This title is excluded from automatic starter shelves until actual supplier stock is confirmed.",
+      "warning": "Asmodee USA's August 5, 2026 active trade catalog (p. 41) lists PANBTPHH, UPC 850059057070, 4 units per case, MSRP $29.95. Pandasaurus's consumer store currently advertises a $25 promotional price; that is not a trade price or revised MSRP. Publisher lists 2–4 players while other listings include solo play, so conservative family-facing range is 2–4. Catalog presence is not confirmed December dealer stock or terms. The publisher's direct wholesale product page says Sold out on December 17, 2026, despite its consumer page offering a copy; Asmodee dealer stock is unknown. This title is excluded from automatic starter shelves until actual supplier stock is confirmed. The source route now points to Asmodee's official live Active Catalog rather than an older dated file; search the PDF for SKU PANBTPHH.",
       "stockEvidence": [
         {
           "checked": "2026-12-17",
@@ -1460,8 +1463,8 @@
       "routes": [
         {
           "name": "Asmodee USA",
-          "type": "US distributor August 5 2026 active trade catalog, named The Wolves; 6 per case",
-          "url": "https://www.asmodeena.com/ausa_active-08052026.pdf#page=41",
+          "type": "US distributor active trade catalog, accessed 2026-12-17; SKU PAN202203; 6 per case; listing only, stock unverified",
+          "url": "https://www.asmodeena.com/ActiveCatalog.pdf",
           "certainty": "listed"
         }
       ],
@@ -1471,9 +1474,10 @@
         "https://pandasaurusgames.com/products/the-wolves",
         "https://www.asmodeena.com/ausa_active-08052026.pdf#page=41",
         "https://rolltoreview.com/clarence-simpson-interview/",
-        "https://store.asmodee.com/collections/strategy/products/the-wolves"
+        "https://store.asmodee.com/collections/strategy/products/the-wolves",
+        "https://www.asmodeena.com/ActiveCatalog.pdf"
       ],
-      "warning": "Asmodee USA's August 5, 2026 active trade catalog (p. 41) lists PAN202203, UPC 850029278658, 6 units per case, MSRP $49.95. Pandasaurus's consumer store currently says 'Out of stock', as does Asmodee's consumer shop; neither status proves Asmodee's wholesale warehouse is out. Marked publisher sold out to keep it off automatic starter shelves until a retailer confirms actual trade availability."
+      "warning": "Asmodee USA's August 5, 2026 active trade catalog (p. 41) lists PAN202203, UPC 850029278658, 6 units per case, MSRP $49.95. Pandasaurus's consumer store currently says 'Out of stock', as does Asmodee's consumer shop; neither status proves Asmodee's wholesale warehouse is out. Marked publisher sold out to keep it off automatic starter shelves until a retailer confirms actual trade availability. The source route now points to Asmodee's official live Active Catalog rather than an older dated file; search the PDF for SKU PAN202203."
     }
   ]
 }
