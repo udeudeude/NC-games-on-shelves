@@ -175,3 +175,11 @@ Research the eleven *published* Asheville-linked titles missing from the catalog
 - Next: verify the new GitHub Actions run; then address any failures, and establish public hosting if Pages configuration is available. Continue searching authenticated, currently usable US wholesale channels and prioritize titles over indiscriminate catalog expansion.
 
 **Verification outcome:** [GitHub Actions run 49976285836](https://github.com/udeudeude/NC-games-on-shelves/actions/runs/49976285836) completed successfully. Specifically confirmed the new **Execute retailer app interaction smoke test** step passed, along with catalog tests, coverage checks, JavaScript syntax, PDF generation and one-page assertion. A later log-only commit may trigger an additional check; this result covers the implemented code and tests.
+
+### Supplier authentication and hosting follow-through
+
+- Independently authenticated `pandasaurusdirect.com` against the [Pandasaurus Games official retailer page](https://pandasaurusgames.com/pages/retailers), which explicitly links its ordering/account portal there. Added this upstream manufacturer confirmation to the *Sandcastles* and *Beasts* source records. This does not resolve the contradictory Sandcastles stock display.
+- Added [one-time GitHub Pages publication instructions and live-site acceptance checks](../docs/hosting.md), linked from the README. GitHub's official documentation confirms that branch publishing can serve the root site without a build. The Pages setting remains outside available repository actions, and public deployment has **not been verified**.
+- [Verification run 49976394127](https://github.com/udeudeude/NC-games-on-shelves/actions/runs/49976394127) also passed after the catalog-source update. The final documentation commits may trigger further checks.
+
+**Next task:** Public hosting configuration and verification on an actual browser, then independently authenticated title-level US retailer ordering for Asheville games. Do not add repeated speculative distributor searches or trust `gtsdistribution.store` without verification from the established distributor's official organization.
