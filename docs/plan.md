@@ -32,14 +32,14 @@ Foundation -> discovery coverage -> commercial verification -> functional end-to
 Verified games and editions; confirmed North Carolina connections; current wholesale routes; distributor matches; documented awards; successful buyer tasks. Do not treat raw research volume as progress.
 
 ## Current state (December 17, 2026)
-- Catalog: **29 product records**; GDofNC as-listed roster: **105 title leads**, 21 matched, 84 uncurated.
+- Catalog: **31 product records**; GDofNC as-listed roster: **105 title leads**, 23 matched, 82 uncurated.
 - Retail app: source prototype with filters, print shortlist, and product/route-qualified buyer CSV export; public hosting still unconfirmed.
 - One-page flyer: a six-title starter shelf with supplier leads, generated and verified in GitHub Actions and now **published as a public binary** in `flyer/NC-Games-On-Shelves.pdf` after successful main-branch checks.
-- Verified US catalog/product listings now include ACD (Sky 5, Off With Their Heads!, A Place for All My Books) and Asmodee USA (Chomp, A Message From the Stars), plus multiple publisher and marketplace routes.
+- Verified US catalog/product listings now include ACD (Sky 5, Off With Their Heads!, A Place for All My Books) and Asmodee USA (Chomp, A Message From the Stars, Boxtop Pinball: Haunted House, The Wolves), plus multiple publisher and marketplace routes. Asmodee's newest publicly linked active trade catalog was dated August 5, 2026; newer stock is unknown.
 - **Buyer security:** A recently appeared GTS-lookalike domain remains unauthenticated. Only use wholesale domains verified against established company contacts and publisher referrals.
 
 ## Immediate next tasks
 1. Verify a live US ordering path from an authenticated domain for additional **Asheville** games: Ctrl, Freehand, Dulce, Smug Owls expansion packs. Do not mistake 2021 Alliance history or Asmodee Canada for current US stock.
 2. Follow the **official** GTS distributor website only and independently validate manufacturer/location. Never use or send buyers to an unverified lookalike site for accounts, identification, payment, or stock claims.
-3. Check title-specific sources for Art Society, Critter Kitchen, and Dabble, with product identity, case quantity, and real store procurement in mind.
+3. Verify dealer-account stock for recently found Asmodee catalog titles Boxtop Pinball: Haunted House (PANBTPHH) and The Wolves (PAN202203); both have publisher sellout warnings and must stay out of automatic starter shelves. Check Art Society, Critter Kitchen and Dabble next.
 4. Enable GitHub Pages and check the live website on Safari; the PDF is already independently downloadable from the repository. Pilot actual retailer buying tasks.
