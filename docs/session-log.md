@@ -330,3 +330,5 @@ Enable and verify GitHub Pages, test a shared shortlist on actual mobile Safari,
 - Verify this commit series through the GitHub Actions catalog, browser-interaction, coverage and PDF checks. Resolve any actual failures instead of stopping at test configuration.
 - Get current account-specific Asmodee or publisher wholesale stock for the two new trade codes, then pursue US wholesale paths for Asheville-resident Julio E. Nazario's *Ctrl*, *Freehand* and *Dulce*.
 - Confirm GitHub Pages actual publication and test the hosted site on Safari. Public PDF is already available without Pages.
+
+**Verification outcome:** [GitHub Actions run 50033086575](https://github.com/udeudeude/NC-games-on-shelves/actions/runs/50033086575) completed successfully after the final research/log updates. Both the `validate` job (catalog unit tests, live JavaScript interaction smoke test, coverage regeneration check, JavaScript syntax and reproducible single-page PDF build) and the `publish-flyer` job passed. All 31 catalog records and the 23/105 discovery coverage are committed. GitHub Pages and account-specific trade stock are **not** validated by these tests.
