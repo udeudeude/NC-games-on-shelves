@@ -286,3 +286,24 @@ Verify the GitHub Actions result; publish the actual Pages site once repository 
 Enable and verify GitHub Pages, test a shared shortlist on actual mobile Safari, and pursue an authenticated live US purchase route for Asheville-resident designer Julio E. Nazario's *Ctrl*, *Freehand*, or *Dulce*, emphasizing case and trade identifiers.
 
 **Privacy hardening after review:** Stripped all pre-existing query parameters and URL fragments from generated shortlist links before adding the public `shelf` IDs. Added an executed regression case demonstrating that an unrelated `private_token` query parameter and private URL fragment cannot leak into a copied buyer link.
+
+
+## 2026-12-17 — Calliope edition-specific trade codes and publication-race fix
+
+### Delivered
+- Rechecked first-party Calliope Games product pages against individually named Faire wholesale listings. **Roll For It! Red Edition** now has a verified named [Faire wholesale listing](https://www.faire.com/product/p_5awfundstr) rather than merely a generic publisher registration lead. The supplier code is **CLP123**, whereas Calliope's direct consumer product code is **CLP123Red**; both forms are preserved with a warning rather than silently merged.
+- Added a separate **Purple Edition** catalog product, using confirmed Faire listing [CLP125](https://www.faire.com/product/p_6b8kdywpkf), versus Calliope's direct-site code **CLP125Purple**. The publisher verifies **ages 8+, 2–4 players, 20–30 minutes, $20** for each standard box; combining Red + Purple supports eight. Neither should individually be advertised as an eight-player edition. Deluxe is a distinct 2–8-player $40 SKU **CLP127**, researched but not included in this small geographic starter catalog.
+- Geographic status unchanged: Calliope publishes a **Spindale, North Carolina postal address**, while its Faire store says **Redmond, Washington**. This does not establish North Carolina headquarters or the designer's residence; postal-only records remain excluded from the automated local six-game shelf. Source-by-source analysis: [edition and wholesale evidence](../research/2026-12-17-calliope-edition-wholesale-identity.md).
+- Catalog now has **29 product/edition records**; GDofNC title coverage remains **21/105** because Purple represents the already-covered `Roll For It!` work. Changed the site to display the catalog-supplied review date everywhere, rather than leaving a misleading hard-coded December 16 sentence. Updated project README and plan.
+- An earlier concurrent commit caused an otherwise validated PDF publication job to reject an outdated `main` push ([run 50020920315](https://github.com/udeudeude/NC-games-on-shelves/actions/runs/50020920315)). Fixed the publishing workflow to check the **current remote head**, skip obsoleted publish attempts and retain true permissions/network failures. Added static and executed edition-filter regression checks.
+
+### Adversarial review and repairs
+1. **Retail buyer:** A generic publisher signup is much less useful than an actual supplier SKU. Added named product-level trade links, with direct order-code discrepancy warnings.
+2. **Reader:** Red, Purple and Deluxe editions should not be conflated. Made pairing and individual player limits explicit.
+3. **Wholesale specialist:** Brand presence, supplier SKU, marketplace MSRP, account eligibility, case pack and inventory are different claims. Updated only documented listed routes; did not extrapolate ACD presence, stock, or an operational NC location.
+4. **Release engineering:** Multiple quick commits can race against the published PDF push. Fixed the actual remote-state check, not merely the explanatory documentation.
+
+### Next priority
+- Confirm the latest GitHub Actions verification, published PDF freshness, and whether the Pages site is live. If Pages is still unconfigured, do not keep retrying unsupported API settings; focus on practical buyer work.
+- Pursue authenticated **current US wholesale availability** for Asheville-based Julio E. Nazario's `Ctrl`, `Freehand` and `Dulce`, or improve a supplier-consolidated buyer workflow with real purchase-order evidence.
+- A retailer still needs to test actual account-specific stock and minimums; iPhone Safari has not been validated against the publicly hosted app.
