@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "researchedOn": "2026-12-16",
+  "researchedOn": "2026-12-17",
   "availabilityDisclaimer": "A wholesale listing does not confirm live inventory, account eligibility, or terms. Verify directly before ordering.",
   "calliopeDisclaimer": "Calliope Games publishes a Spindale, NC postal address, while its Faire storefront identifies Redmond, WA. Do not treat its corporate headquarters as verified in North Carolina.",
   "games": [
@@ -687,11 +687,17 @@
         30
       ],
       "msrp": 20,
-      "sku": "CLP123Red",
+      "sku": "CLP123",
       "category": "Portable family dice",
       "status": "published",
       "product": "https://calliopegames.com/shop/roll-for-it-red-edition/",
       "routes": [
+        {
+          "name": "Faire (Calliope Games)",
+          "type": "wholesale marketplace, individual Red Edition listing",
+          "url": "https://www.faire.com/product/p_5awfundstr",
+          "certainty": "listed"
+        },
         {
           "name": "Calliope retailer registration",
           "type": "publisher retailer inquiry",
@@ -703,8 +709,58 @@
         "https://calliopegames.com/contact-us/",
         "https://www.faire.com/brand/b_b953ec1x4r",
         "https://calliopegames.com/shop/roll-for-it-red-edition/",
+        "https://calliopegames.com/wholesale-registration/",
+        "https://www.faire.com/product/p_5awfundstr"
+      ],
+      "warning": "Trade identity matters: Faire lists Red Edition as CLP123, while the publisher's consumer page uses CLP123Red. Quote both identifiers when contacting a supplier. Red and Purple are separate standalone games for 2–4 players each; combining both supports up to eight, not either single box. Calliope's only verified NC link is a Spindale postal address; its Faire storefront identifies Redmond, WA. Named listing does not confirm stock, dealer eligibility or terms."
+    },
+    {
+      "id": "roll-for-it-purple",
+      "work": "roll-for-it",
+      "name": "Roll For It! Purple Edition",
+      "designers": [
+        "Chris Leder"
+      ],
+      "publisher": "Calliope Games",
+      "connection": "publisher-postal",
+      "region": "Spindale mailing address (business location unresolved)",
+      "regionBasis": "Calliope official contact has Spindale NC PO box; Faire brand storefront identifies Redmond WA. No verified NC headquarters or designer residence.",
+      "age": 8,
+      "players": [
+        2,
+        4
+      ],
+      "minutes": [
+        20,
+        30
+      ],
+      "msrp": 20,
+      "sku": "CLP125",
+      "category": "Portable family dice",
+      "status": "published",
+      "product": "https://calliopegames.com/shop/roll-for-it-purple-edition/",
+      "routes": [
+        {
+          "name": "Faire (Calliope Games)",
+          "type": "wholesale marketplace, individual Purple Edition listing",
+          "url": "https://www.faire.com/product/p_6b8kdywpkf",
+          "certainty": "listed"
+        },
+        {
+          "name": "Calliope retailer registration",
+          "type": "publisher retailer inquiry",
+          "url": "https://calliopegames.com/wholesale-registration/",
+          "certainty": "program link"
+        }
+      ],
+      "sources": [
+        "https://calliopegames.com/contact-us/",
+        "https://www.faire.com/brand/b_b953ec1x4r",
+        "https://calliopegames.com/shop/roll-for-it-purple-edition/",
+        "https://www.faire.com/product/p_6b8kdywpkf",
         "https://calliopegames.com/wholesale-registration/"
-      ]
+      ],
+      "warning": "Faire names Purple Edition as CLP125, while the publisher's direct consumer page uses CLP125Purple. Its pearl dice differ from Red Edition's translucent dice. The boxes are individually playable by 2–4, or can be combined for up to eight. Calliope's North Carolina connection is postal only; retailer terms and stock unverified."
     },
     {
       "id": "alpha-team",
