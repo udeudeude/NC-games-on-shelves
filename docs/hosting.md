@@ -1,0 +1,26 @@
+# Publish the retailer catalog with GitHub Pages
+
+The application is a static site: `index.html` fetches `data/catalog.json` relative to its own URL. No server code, database, build command or paid hosting is required.
+
+## One-time publication setting
+
+In the GitHub repository, open **Settings → Pages → Build and deployment**. Select **Deploy from a branch** as the source, choose **main** and **/(root)**, then save. This publishes the repository's root files and updates the site when subsequent commits reach `main`.
+
+Expected address: **https://udeudeude.github.io/NC-games-on-shelves/**
+
+[GitHub's official documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
+
+This repository's connected GitHub actions can edit code and verify commits, but currently do not expose the repository Pages enablement setting. The site's actual public availability must be checked after configuration; do not state that it is live based only on committing source files.
+
+## Acceptance checks on the actual site
+
+1. Load on phone and desktop. The page should show game cards, not raw JavaScript text after the footer.
+2. Search for *Sky 5* and select it. Filter to ACD Distribution; it should remain.
+3. Select *Tsuro* using the unfiltered view, then filter to ACD. *Tsuro* should disappear from the catalog view but remain in the saved shortlist; **Print selected games** must include it.
+4. Cancel/finish printing and confirm the original filter view returns.
+5. Verify that supplier links go to authentic domains and open the expected product or supplier page. Never enter dealer credentials via a domain that has not been independently authenticated.
+6. Do not mistake a successful app smoke test or a title-specific wholesale listing for validated live distributor inventory.
+
+## Automated checks
+
+The `Verify catalog and PDF` workflow runs unit and discovery tests, validates browser JavaScript syntax, executes a JavaScript interaction smoke test, builds a one-page PDF, and confirms that it is one page. A successful workflow tests committed code; it does not activate hosting or provide proof of the hosted site's performance.
