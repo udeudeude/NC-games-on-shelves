@@ -7,9 +7,9 @@ Asmodee's [official US specialty-retailer site](https://www.asmodeena.com/) link
 
 | Game (catalog record) | Asmodee US SKU | UPC | Catalog MSRP | Case quantity | PDF page (1-based) |
 | --- | --- | --- | ---: | ---: | ---: |
-| [Critter Kitchen](https://www.asmodeena.com/ActiveCatalog.pdf#page=40) | CA05-GAMS-EN | 5905965251168 | $44.99 | 5 | 40 |
-| [Sandcastles](https://www.asmodeena.com/ActiveCatalog.pdf#page=43) | PANSANDCORE | 850059057483 | $24.95 | 6 | 43 |
-| [Beasts](https://www.asmodeena.com/ActiveCatalog.pdf#page=43) | PANBEASTCORE | 850059057346 | $17.95 | 6 | 43 |
+| [Critter Kitchen](https://www.asmodeena.com/ActiveCatalog.pdf) | CA05-GAMS-EN | 5905965251168 | $44.99 | 5 | 40 |
+| [Sandcastles](https://www.asmodeena.com/ActiveCatalog.pdf) | PANSANDCORE | 850059057483 | $24.95 | 6 | 43 |
+| [Beasts](https://www.asmodeena.com/ActiveCatalog.pdf) | PANBEASTCORE | 850059057346 | $17.95 | 6 | 43 |
 
 **Corroboration independent of this catalog snapshot:**
 - [Asmodee consumer store, Critter Kitchen](https://store.asmodee.com/products/critter-kitchen) names SKU CA05-GAMS-EN and $44.99. [Lucky Duck Games' US product reference](https://luckyduckgames.com/usa/game/974-2065-critter-kitchen) also identifies CA05-GAMS-EN. A [dated May 1, 2026 Asmodee trade catalog](https://www.asmodeena.com/AUSA-Active-05012026.pdf#page=37) independently records the same SKU, UPC, MSRP and five-unit case. None of these establishes dealer stock.
@@ -29,6 +29,11 @@ Asmodee's [official US specialty-retailer site](https://www.asmodeena.com/) link
 ## Evidence caution
 
 The PDF's searchable text presented a December 7, 2026 date, but image screenshots from the same mutable `ActiveCatalog.pdf` URL exposed older dated pages and inconsistent pagination. Treat the link as an **access-dated live catalog**, not an immutable December 7 archive. The same SKU, UPC and case facts are independently supported by dated Asmodee catalogs and the named first-party product pages above. Future comparisons should prefer immutable dated product files or an independently downloaded snapshot and should never claim that a change in a web tool's cached representation proves an actual listing change.
+
+
+## Existing Asmodee listing links also repaired
+
+Followed the same current official catalog in reverse for **Chomp (GMECH, case 24)**, **A Message From the Stars (GME-MFS, case 12)**, **Boxtop Pinball: Haunted House (PANBTPHH, case 4)** and **The Wolves (PAN202203, case 6)**. All four named listings are present in the current-linked catalog. Their prior application links used older dated Asmodee PDF file paths; an August 2026 dated link now redirects to the distributor homepage in the public web checker, making its page fragment a poor buyer-facing route. Replaced **all seven** Asmodee route links with the verified official live [Active Catalog](https://www.asmodeena.com/ActiveCatalog.pdf). A buyer can search the catalog for the game SKU. Preserve access dates and product identifiers, **not hard-coded page positions**, because catalog pagination and linked file contents can change. Retained older URL evidence only as historical research sources. No revised stock claims were made for any title.
 
 ## Adversarial review and repairs
 
