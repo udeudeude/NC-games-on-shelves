@@ -265,6 +265,9 @@ class CatalogTests(unittest.TestCase):
         self.assertIn("github.event_name == 'push'", workflow)
         self.assertIn('contents: write', workflow)
         self.assertIn('git diff --cached --quiet', workflow)
+        self.assertIn('git fetch -q origin main', workflow)
+        self.assertIn('git rev-parse origin/main', workflow)
+        self.assertIn('if ! git push origin HEAD:main; then', workflow)
 
     def test_flyer_ids_exist(self):
         source = (ROOT / "scripts/build_flyer.py").read_text(encoding="utf-8")
