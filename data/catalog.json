@@ -1315,6 +1315,105 @@
         "https://rules.dized.com/game/yXCjgmokT0ajcRZhTFOAEw/undefined"
       ],
       "warning": "ACD lists standard-edition SKU SND1025; MSRP $44.99, 1–4 players, 10+. The game also has distinct deluxe editions. No current ACD stock check is available. Use the publisher MSRP, not prices from unverified reseller domains."
+    },
+    {
+      "id": "boxtop-pinball-haunted-house",
+      "work": "boxtop-pinball-haunted-house",
+      "name": "Boxtop Pinball: Haunted House",
+      "designers": [
+        "Zachary Connelly",
+        "Alex Cutler"
+      ],
+      "publisher": "Pandasaurus Games",
+      "connection": "designer",
+      "region": "Wake Forest / Triangle region",
+      "regionBasis": "GDofNC's published-game list credits Alex Cutler. His GDofNC profile identifies Wake Forest, NC; Zachary Connelly's location not verified. Do not attribute both designers to NC.",
+      "age": 8,
+      "players": [
+        2,
+        4
+      ],
+      "minutes": [
+        15,
+        30
+      ],
+      "msrp": 29.95,
+      "sku": "PANBTPHH",
+      "upc": "850059057070",
+      "category": "Tactile family dexterity / dice-flicking",
+      "status": "published",
+      "product": "https://pandasaurusgames.com/products/boxtop-pinball-haunted-house",
+      "routes": [
+        {
+          "name": "Asmodee USA",
+          "type": "US distributor active trade catalog, named Boxtop Pinball: Haunted House; 4 per case",
+          "url": "https://www.asmodeena.com/AUSA-Active-06012026.pdf#page=41",
+          "certainty": "listed"
+        }
+      ],
+      "awards": [
+        {
+          "name": "Board Game Quest Awards",
+          "year": 2024,
+          "result": "Nominee",
+          "category": "Most Innovative Game",
+          "source": "https://www.boardgamequest.com/2024-board-game-award-nominees/"
+        }
+      ],
+      "sources": [
+        "https://gdofnc.herokuapp.com/games",
+        "https://gdofnc.herokuapp.com/users/alex-cutler",
+        "https://pandasaurusgames.com/products/boxtop-pinball-haunted-house",
+        "https://www.asmodeena.com/AUSA-Active-06012026.pdf#page=41",
+        "https://boardgamegeek.com/boardgame/417629/boxtop-pinball-haunted-house",
+        "https://www.boardgamequest.com/2024-board-game-award-nominees/"
+      ],
+      "warning": "Asmodee USA's May 28, 2026 active trade catalog (p. 41) lists PANBTPHH, UPC 850059057070, 4 units per case, MSRP $29.95. Pandasaurus's consumer store currently advertises a $25 promotional price; that is not a trade price or revised MSRP. Publisher lists 2–4 players while other listings include solo play, so conservative family-facing range is 2–4. Catalog presence is not confirmed December dealer stock or terms."
+    },
+    {
+      "id": "the-wolves",
+      "work": "the-wolves",
+      "name": "The Wolves",
+      "designers": [
+        "Clarence Simpson",
+        "Ashwin Kamath"
+      ],
+      "publisher": "Pandasaurus Games",
+      "connection": "designer",
+      "region": "Triangle chapter",
+      "regionBasis": "GDofNC credits Clarence Simpson and lists his chapter as Triangle; no current residence is inferred. Ashwin Kamath's residence not independently verified.",
+      "age": 14,
+      "players": [
+        2,
+        5
+      ],
+      "minutes": [
+        75,
+        75
+      ],
+      "msrp": 49.95,
+      "sku": "PAN202203",
+      "upc": "850029278658",
+      "category": "Strategic wolf-pack area control",
+      "status": "publisher sold out",
+      "product": "https://pandasaurusgames.com/products/the-wolves",
+      "routes": [
+        {
+          "name": "Asmodee USA",
+          "type": "US distributor active trade catalog, named The Wolves; 6 per case",
+          "url": "https://www.asmodeena.com/AUSA-Active-06012026.pdf#page=41",
+          "certainty": "listed"
+        }
+      ],
+      "sources": [
+        "https://gdofnc.herokuapp.com/games/the-wolves",
+        "https://gdofnc.herokuapp.com/users/clarence-simpson",
+        "https://pandasaurusgames.com/products/the-wolves",
+        "https://www.asmodeena.com/AUSA-Active-06012026.pdf#page=41",
+        "https://rolltoreview.com/clarence-simpson-interview/",
+        "https://store.asmodee.com/collections/strategy/products/the-wolves"
+      ],
+      "warning": "Asmodee USA's May 28, 2026 active trade catalog (p. 41) lists PAN202203, UPC 850029278658, 6 units per case, MSRP $49.95. Pandasaurus's consumer store currently says 'Out of stock', as does Asmodee's consumer shop; neither status proves Asmodee's wholesale warehouse is out. Marked publisher sold out to keep it off automatic starter shelves until a retailer confirms actual trade availability."
     }
   ]
 }
