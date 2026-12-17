@@ -112,3 +112,10 @@ Research the eleven *published* Asheville-linked titles missing from the catalog
 - Verify title-level current US wholesale entries for Dabble and Ctrl, using distributor stock numbers without assuming code equivalence.
 - Cross-check more independent NC publishers and accelerate actual retailer shelf assortment workflows.
 - Confirm site hosting, then test the published site and mobile shortlist printing with real browsers.
+
+### Subsequent source check: corrected two initial Dabble claims
+
+- The public [Ideas Never Implemented wholesale storefront on Faire](https://www.faire.com/brand/b_y8grumsynw) **does list Dabble by name**, disproving the initial conclusion that no title-specific wholesale route was established. Added a named Faire route (stock and dealer pricing remain unverified); retained the generic INI inquiry link with non-listing certainty.
+- The same current Faire storefront states **Potomac, Maryland**, while INI's current corporate-contact page states **Charlotte, North Carolina**. Therefore INI's North Carolina **business location remains unresolved**, not a verified NC-based publishing operation. Updated the catalog geography category, UI regional labels/filter, warning, and tests. This is a substantive qualification, not evidence of North Carolina designer residence.
+- [PlayMonster's February 2025 company announcement](https://playmonster.com/category/press-release/page/18/0/page/2/) described distribution of Dabble from INI. This is a promising lead for toy stores but not a verified 2026 item listing; no PlayMonster purchase route was invented.
+- Retained the corrected [research note](../research/2026-12-16-charlotte-publisher-and-historical-distribution.md). Next: check PlayMonster product and dealer routes for Dabble, seek an independent confirmation of INI's current operating location, and research additional NC publishers with unambiguous headquarters.
