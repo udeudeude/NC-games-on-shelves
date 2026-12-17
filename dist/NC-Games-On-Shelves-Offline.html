@@ -1,0 +1,1810 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#122c27">
+<title>NC Games on Shelves | Discover games with North Carolina roots</title>
+<meta name="description" content="Research-backed games with North Carolina designer or publisher connections, their retail fit, and documented purchasing routes.">
+<style>
+:root{--ink:#17342c;--muted:#597068;--line:#d7e2dc;--paper:#f6f7f2;--white:#fff;--accent:#d5e795;--dark:#122c27;--warm:#fff5de;--focus:#1369c4}
+*{box-sizing:border-box}
+[hidden]{display:none!important}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--paper);color:var(--ink);line-height:1.48}a{color:#145c48;text-underline-offset:3px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit}button,select{cursor:pointer}
+.skip{position:absolute;top:-100px;left:10px;z-index:12;background:#fff;padding:8px}.skip:focus{top:10px}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+header{background:var(--dark);color:white}header .wrap{padding:16px 24px;display:flex;justify-content:space-between;gap:20px;align-items:center}.wordmark{font-weight:850;letter-spacing:.055em;font-size:14px;text-transform:uppercase}.tiny{font-size:12px}header a{color:#f5f9ed;text-decoration:none}nav{display:flex;gap:22px;font-size:14px}.wrap{max-width:1200px;margin:auto}
+.hero{background:var(--dark);color:#f7faeb;border-top:1px solid #315047}.hero .wrap{padding:65px 24px 72px;display:grid;grid-template-columns:minmax(0,1.7fr) minmax(250px,.8fr);gap:60px;align-items:center}.eyebrow{text-transform:uppercase;font-size:12px;font-weight:800;letter-spacing:.17em;color:#d5e795}h1{font-family:Georgia,serif;font-size:clamp(40px,5.7vw,77px);letter-spacing:-.04em;line-height:1.03;font-weight:600;margin:14px 0 22px}h1 em{color:var(--accent);font-style:normal}.lead{font-size:19px;max-width:650px;color:#d4e1da}.hero aside{border:1px solid #6b8379;padding:27px;border-radius:8px;background:#193d32}.hero aside strong{display:block;font-size:17px;margin-bottom:12px}.hero aside p{font-size:14px;color:#d1e3db;margin:0 0 12px}.hero-actions{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:16px}.hero a.cta{color:var(--ink);background:var(--accent);text-decoration:none;padding:11px 18px;display:inline-block;font-weight:800;border-radius:5px}.hero a.cta.secondary{background:transparent;color:#f1f7e9;border:1px solid #89a096}
+main{padding:40px 24px 76px}.intro{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:26px}h2{font-family:Georgia,serif;font-size:clamp(29px,3.5vw,43px);line-height:1.1;font-weight:600;margin:0 0 10px}.intro p{margin:0;color:var(--muted);max-width:700px}.stat{font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
+.filters{border:1px solid var(--line);background:#fff;padding:22px;border-radius:10px;margin:22px 0 18px}.filter-grid{display:grid;grid-template-columns:1.5fr repeat(3,minmax(135px,1fr));gap:14px}.field{display:flex;flex-direction:column;gap:7px}.field label{font-size:12px;text-transform:uppercase;letter-spacing:.055em;font-weight:800;color:#345347}.field input,.field select{width:100%;border:1px solid #b8c8bf;background:#fff;border-radius:5px;padding:10px 12px;color:#132d24;min-height:44px}.filter-bottom{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:16px}.filter-bottom small{color:var(--muted)}.plain{border:0;background:none;text-decoration:underline;color:var(--ink);padding:8px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.game{background:#fff;border:1px solid var(--line);border-radius:9px;padding:22px;display:flex;flex-direction:column;gap:10px;min-width:0}.game h3{font-family:Georgia,serif;font-size:27px;font-weight:600;letter-spacing:-.02em;line-height:1.13;margin:2px 0}.tags{display:flex;gap:6px;flex-wrap:wrap}.tag{font-size:11px;line-height:1.3;background:#edf2ed;color:#304e41;padding:5px 8px;border-radius:30px;font-weight:700}.tag.local{background:#dfeabb}.tag.warning{background:#fff0d6;color:#7a4a09}.kind{font-size:13px;color:#48695b;font-weight:700;margin-top:1px}.meta{font-size:13px;color:var(--muted);margin:0}.meta b{color:#2b493e}.route{font-size:13px;background:#edf5ee;border-left:3px solid #7caa87;padding:9px 11px}.route a{font-weight:700}.route-empty{background:#f3f3ee;border-left-color:#b7bbb3}.award{background:#f4f1e7;font-size:13px;padding:9px 11px;border-left:3px solid #b8a36b}.warningline{font-size:13px;color:#664917;background:#fff5e6;border-left:3px solid #c58b35;padding:9px 11px;margin:0;line-height:1.45}.links{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:auto;padding-top:11px;border-top:1px solid var(--line);font-size:13px}.links a{font-weight:700}.select-btn{background:#fff;border:1px solid #8eaa98;color:var(--ink);padding:7px 10px;border-radius:5px}.select-btn[aria-pressed="true"]{background:var(--ink);color:white}.empty{padding:48px;text-align:center;border:1px dashed #a6b5ab;border-radius:9px;background:#fff}.footnote{font-size:12px;color:#64756d;line-height:1.5;margin-top:16px}
+.info{padding:35px 0;border-top:1px solid var(--line);margin-top:50px;display:grid;grid-template-columns:1fr 1fr;gap:45px}.info h2{font-size:28px}.info p,.info li{font-size:15px;color:#425e51}.info ul{padding-left:22px}footer{background:var(--dark);padding:28px 24px;color:#c5d8ce;font-size:13px}footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}footer a{color:#edf6d3}
+#shortlist{background:#e9efdc;border:1px solid #ced9bf;border-radius:7px;padding:12px 16px;display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:0 0 18px}#shortlist button{background:var(--ink);color:#fff;border:0;padding:8px 12px;border-radius:4px;font-weight:700}.shelf-builder{border-top:1px solid var(--line);margin-top:17px;padding-top:16px;display:flex;gap:16px;justify-content:space-between;align-items:center;flex-wrap:wrap}.shelf-builder div{flex:1;min-width:230px;font-size:13px;color:#496156}.shelf-builder strong{display:block;font-size:14px;color:var(--ink)}#starterShelf{border:1px solid var(--ink);background:var(--ink);color:white;border-radius:5px;font-weight:750;padding:10px 14px;min-height:44px}.shelf-message{font-size:13px;color:#365549;margin:8px 0 0;min-height:0}.shelf-message:empty{display:none}.share-result{background:white;border:1px solid var(--line);border-radius:7px;padding:15px;margin:-7px 0 18px}.share-result label{display:block;font-size:13px;font-weight:750;margin-bottom:7px}.share-result input{width:100%;min-height:44px;padding:9px 11px;border:1px solid #879e8d;border-radius:5px;color:var(--ink)}.share-result p{margin:7px 0 0;font-size:12px;color:var(--muted)}.inquiry-result{background:#fff;border:1px solid var(--line);border-radius:7px;padding:16px;margin:-7px 0 18px}.inquiry-grid{display:flex;flex-wrap:wrap;gap:14px;align-items:flex-end}.inquiry-grid .field{flex:1;min-width:230px}.inquiry-result select,.inquiry-result textarea{border:1px solid #8ea398;border-radius:5px;padding:10px 12px;background:#fff;color:var(--ink);width:100%}.inquiry-result select{min-height:44px}.inquiry-result textarea{display:block;min-height:190px;line-height:1.5;resize:vertical;margin:10px 0}.inquiry-result button{background:var(--ink);color:#fff;border:0;border-radius:5px;min-height:44px;padding:9px 13px;font-weight:700}.inquiry-result .field-label{font-size:13px;font-weight:750}.inquiry-result p{font-size:13px;color:var(--muted);margin:8px 0}.print-note{display:none}
+@media(max-width:950px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.filter-grid{grid-template-columns:repeat(2,1fr)}.hero .wrap{gap:30px}}
+@media(max-width:650px){header .wrap{padding:15px 17px}nav{gap:12px;font-size:12px}.hero .wrap{grid-template-columns:1fr;padding:40px 18px 48px}.hero aside{padding:18px}.lead{font-size:16px}main{padding:31px 16px 55px}.intro{display:block}.stat{margin-top:12px}.filter-grid{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.filters{padding:16px}.info{grid-template-columns:1fr;gap:10px}}
+@media print{header,nav,.hero-actions,.hero aside,.filters,.filter-bottom,.links,.select-btn,footer,.info,.footnote,#shortlist button,.shelf-builder,.shelf-message,.share-result,.inquiry-result{display:none!important}body{background:white;color:#111}main{padding:0}.hero{background:white;color:#111;border:0}.hero .wrap{padding:0 0 12px;display:block}.hero .eyebrow,.hero .lead{display:none}.hero h1{font-size:30px;margin:0}h1 em{color:#111}.intro{margin:0 0 12px}.intro h2{font-size:20px}.intro p{display:none}.grid{display:block}.game{break-inside:avoid;border:1px solid #999;margin-bottom:7px;padding:9px}.game h3{font-size:18px}.game .tags{display:none}.route,.award{background:white;padding:4px 0;border:0}.print-note{display:block;font-size:10px}#shortlist{border:0;padding:0}#shortlist-info{font-size:12px}}
+
+.offline-note{padding:13px 18px;border:1px solid #e0c58f;border-radius:7px;background:#fff7df;margin:0 0 24px;font-size:14px;color:#543d17}
+@media print{.offline-note{display:none}}
+</style>
+</head>
+<body data-catalog-mode="offline">
+<a href="#catalog" class="skip">Skip to catalog</a>
+<header><div class="wrap"><div class="wordmark">NC Games <span style="color:#bbd78b">/</span> On Shelves</div><nav><a href="#catalog">Explore games</a><a href="#how-to-order">For retailers</a><a href="https://github.com/udeudeude/NC-games-on-shelves">Research</a></nav></div></header>
+<section class="hero" aria-labelledby="hero-title"><div class="wrap">
+<div><div class="eyebrow">Designed closer than you think</div><h1 id="hero-title">Great games.<br><em>North Carolina roots.</em></h1><p class="lead">Discover games by North Carolina designers and publishers, see which suppliers list them for retailers, and build a shelf worth exploring.</p><div class="hero-actions"><a href="#catalog" class="cta">Explore the catalog &rarr;</a><a href="https://raw.githubusercontent.com/udeudeude/NC-games-on-shelves/main/flyer/NC-Games-On-Shelves.pdf" class="cta secondary" target="_blank" rel="noopener noreferrer">View one-page retailer PDF &rarr;</a></div></div>
+<aside><strong>For store owners and buyers</strong><p>Already ordering through ACD, Allplay or Faire? Filter by purchasing channel rather than hunting through publisher catalogs.</p><p>Every listed route links to its source. A wholesale listing is not a guarantee of stock.</p><a href="#how-to-order" style="color:#d8e99b;font-size:13px">How to use this research &rarr;</a></aside>
+</div></section>
+<main class="wrap" id="catalog">
+<div class="offline-note" role="note"><strong>Offline research copy.</strong> This catalog is a snapshot dated 2026-12-17. Game details, supplier links and the separate PDF require internet access. Verify every current price, edition and stock claim with an authenticated distributor before ordering.</div>
+<div class="intro"><div><h2>Find the right game for your shelf.</h2><p>Prioritizing Western North Carolina designers, with additional connections from across the state. Designed for real purchasing decisions, not just discovery.</p></div><div id="count" class="stat" aria-live="polite">Loading verified research…</div></div>
+<div class="filters" aria-label="Game catalog filters">
+<div class="filter-grid">
+<div class="field"><label for="query">Search titles, designers, publishers</label><input id="query" type="search" placeholder="Try Asheville, Tsuro, dice…"></div>
+<div class="field"><label for="region">NC connection</label><select id="region"><option value="all">All research</option><option value="asheville">Asheville designer or chapter affiliate</option><option value="nc">Other NC designers / publishers</option><option value="postal">Publisher NC address (location unresolved)</option></select></div>
+<div class="field"><label for="age">Suitable for age</label><select id="age"><option value="all">Any / age not checked</option><option value="7">Age 7</option><option value="8">Age 8</option><option value="10">Age 10</option><option value="12">Age 12</option><option value="14">Age 14</option></select></div>
+<div class="field"><label for="route">Ordering channel</label><select id="route"><option value="all">Any (including unverified)</option><option value="acd">ACD Distribution</option><option value="asmodee">Asmodee USA trade catalog</option><option value="allplay">Allplay wholesale</option><option value="pandasaurus">Pandasaurus Direct</option><option value="faire">Faire</option><option value="publisher">Publisher-direct / inquiry</option><option value="listing">Title-specific wholesale listing (stock unverified)</option><option value="anyroute">Any supplier lead, including inquiries</option><option value="none">No title-specific wholesale listing</option></select></div>
+</div>
+<div class="filter-bottom"><div class="field" style="flex-direction:row;align-items:center;gap:9px"><input style="width:auto;min-height:auto" type="checkbox" id="includeUnavailable"><label style="text-transform:none;font-size:13px;letter-spacing:normal" for="includeUnavailable">Include upcoming, backordered and publisher-sold-out titles</label></div><button class="plain" type="button" id="reset">Reset filters</button></div>
+<div class="shelf-builder"><div><strong>A starting shelf in one click</strong><span> Create up to six published, stand-alone games with title-specific wholesale listings. Uses your filters and replaces your current shortlist; supplier stock is not confirmed.</span></div><button id="starterShelf" type="button">Build supplier-listed shelf</button></div><p id="shelf-message" class="shelf-message" role="status" aria-live="polite"></p>
+</div>
+<div id="shortlist" hidden><span id="shortlist-info"></span><div><button id="print" type="button">Print selected games</button> <button id="export" type="button">Download buyer list (CSV)</button> <button id="inquiry" type="button">Draft supplier inquiry</button> <button id="share" type="button">Copy shelf link</button> <button id="clear" type="button">Clear selection</button></div></div>
+<div id="shareResult" class="share-result" hidden><label for="shareLink">Your shareable shelf link</label><input id="shareLink" type="text" readonly aria-label="Shareable shelf link"><p id="shareStatus" role="status" aria-live="polite"></p></div>
+<section id="inquiryResult" class="inquiry-result" hidden aria-label="Supplier inquiry draft">
+<div class="inquiry-grid"><div class="field"><label for="inquirySupplier">Supplier to contact</label><select id="inquirySupplier"></select></div><button id="copyInquiry" type="button">Copy draft text</button></div>
+<p>Only games with a documented lead for this supplier appear below. Product codes are reference clues, not confirmed orderable supplier codes; the message asks for edition, stock and account verification. Nothing is sent automatically.</p>
+<label class="field-label" for="inquiryText">Editable after copying into your email</label><textarea id="inquiryText" readonly rows="11" spellcheck="false"></textarea>
+<p id="inquiryStatus" role="status" aria-live="polite"></p>
+</section>
+<div class="grid" id="results" aria-live="polite"></div>
+<p class="footnote">Select games to print a shelf shortlist, draft a supplier-specific stock and terms inquiry, share a link to a saved selection, or download a buyer research sheet. Shared links contain only public catalog identifiers, not private retailer data. The CSV has one row per documented purchasing lead (or an explicitly unverified placeholder), with item codes, supplier links, and caveats. It is <strong>not a purchase order or confirmation of stock</strong>.</p>
+<p class="footnote">Catalog last reviewed <span id="inline-updated">loading…</span>. Source snapshots have their own dates; ordering links are not checked live. The “title-specific wholesale listing” filter excludes generic retailer-registration pages and publisher inquiries. “Published” means released, not necessarily in stock. Ordering links are documented channels, not live inventory confirmations. Some supplier stock pages contradict one another; warnings identify these cases. Age is the published recommended minimum, not a clinical or developmental assessment. Some regional memberships are verified only to a GDofNC chapter. Calliope Games has a North Carolina postal address but conflicting location evidence from Faire. INI, LLC self-reports a Charlotte corporate address, while its Faire storefront identifies Potomac, Maryland. Neither unresolved publisher should be described as headquartered in North Carolina.</p>
+<div class="info" id="how-to-order">
+<section><h2>Ordering without guesswork</h2><p>Choose a supplier you already use. Listings show documented retailer-facing routes, including distributors, wholesale marketplaces and direct publisher inquiries. Retailers must verify current stock, terms, and account eligibility before ordering.</p><p>Not all games from a publisher are necessarily offered through that publisher's wholesale partner. We don't silently infer a route from a brand relationship.</p></section>
+<section><h2>Meet a local designer</h2><p>One of this initiative's goals is to connect willing North Carolina game designers with shops for demonstrations and events. No designer's private contact information is shared here without consent.</p><p>To explore an introduction, begin with <a href="https://gdofnc.herokuapp.com/about.html">Game Designers of North Carolina</a>. A formal opt-in request system is planned.</p></section>
+</div>
+</main>
+<footer><div class="wrap"><div>NC Games on Shelves · Independent research project · Updated <span id="updated">loading…</span></div><div><a href="https://github.com/udeudeude/NC-games-on-shelves/blob/main/docs/research-method.md">Verification standards</a> · <a href="https://github.com/udeudeude/NC-games-on-shelves/issues">Suggest a correction</a></div></div></footer>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+let games=[];
+const chosen=new Set();
+let printing=false;
+// Links carry public product identifiers only, never availability or store data.
+function restoreSharedShelf(){
+ const ids=new URL(window.location.href).searchParams.get('shelf');
+ if(!ids)return 0;
+ const allowed=new Set(games.map(g=>g.id));
+ const incoming=[...new Set(ids.split(',').slice(0,50))].filter(id=>allowed.has(id));
+ incoming.forEach(id=>chosen.add(id));
+ $('shelf-message').textContent=incoming.length
+  ?'Restored '+incoming.length+' game'+(incoming.length===1?'':'s')+' from a shared shelf. Recheck supplier routes, stock and terms before ordering.'
+  :'No catalog titles matched this shared shelf link.';
+ return incoming.length;
+}
+function clearShareResult(){
+ $('shareResult').hidden=true;
+ $('shareLink').value='';
+ $('shareStatus').textContent='';
+ clearInquiryResult();
+}
+function shelfLink(){
+ const url=new URL(window.location.href);
+ // Do not leak tracking, access, or other query parameters into shared URLs.
+ url.search='';
+ url.searchParams.set('shelf',[...chosen].sort().join(','));
+ url.hash='catalog';
+ return url.toString();
+}
+const safe=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const statusAvailable=g=>g.status==="published";
+// Each selected edition has one CSV row per documented supplier lead; never treat a
+// publisher registration program as a confirmed title listing or stock observation.
+function csvCell(value){
+  let s=String(value??"").replace(/[\r\n]+/g," ");
+  // Spreadsheet applications may evaluate cells beginning with formula triggers.
+  if (/^\s*[=+\-@\t]/.test(s))s="'"+s;
+  return '"'+s.replace(/"/g,'""')+'"';
+}
+function buyerCsv(selected){
+  const headings=['Game / edition','Designer(s)','Publisher','NC connection','Region','Age minimum','Players','Minutes','MSRP USD','Product code','Barcode / UPC','Release status','Supplier','Route description','Route evidence','Supplier URL','Requires base game','Important caveats','Source URL'];
+  const rows=selected.flatMap(g=>(g.routes.length?g.routes:[null]).map(r=>[
+    g.name,g.designers.join('; '),g.publisher,g.connection,g.region,
+    g.age??'Unverified',g.players.join('-'),g.minutes[0]===null?'Unverified':g.minutes.join('-'),
+    g.msrp??'Unverified',g.sku??'Unverified',g.upc??'Unverified',g.status,
+    r?r.name:'No verified wholesale route',r?r.type:'Supplier research needed',
+    r?r.certainty:'Not established',r?r.url:'',
+    g.requiresBaseGame||'',g.warning||'',g.product
+  ]));
+  return '\uFEFF'+[headings,...rows].map(row=>row.map(csvCell).join(',')).join('\r\n')+'\r\n';
+}
+
+
+// Buyer-controlled supplier-specific inquiry. No title's wholesale eligibility or
+// current stock is inferred from a different supplier's listing.
+function clearInquiryResult(){
+ $('inquiryResult').hidden=true;
+ $('inquirySupplier').innerHTML='';
+ $('inquirySupplier').value='';
+ $('inquiryText').value='';
+ $('inquiryStatus').textContent='';
+}
+function inquiryLeads(supplier){
+ return games.filter(g=>chosen.has(g.id)).flatMap(g=>
+  g.routes.filter(r=>r.name===supplier).map(r=>({g,r}))
+ ).sort((a,b)=>(b.r.certainty==='listed')-(a.r.certainty==='listed')
+     ||a.g.name.localeCompare(b.g.name));
+}
+function inquiryMessage(supplier){
+ const leads=inquiryLeads(supplier);
+ if(!leads.length)return '';
+ const lines=[
+  'Subject: North Carolina games — US wholesale availability and terms — '+supplier,
+  '',
+  'Hello,',
+  '',
+  'Our store is considering these North Carolina-connected editions. Could you confirm whether the EXACT titles below are currently available through a United States retailer account? Please quote dealer unit cost, minimum/case quantity, shipping threshold and cost, lead time, and expected restock date where relevant.',
+  ''
+ ];
+ for(const {g,r} of leads){
+  lines.push('- '+g.name+' ('+g.publisher+')');
+  lines.push('  Catalog reference (please verify against your own SKU): '+(g.sku||'not established')+(g.upc?'; UPC '+g.upc:''));
+  lines.push('  Evidence: '+r.certainty+'; '+r.type+'.');
+  lines.push('  Lead source: '+r.url);
+  if(g.requiresBaseGame)lines.push('  Expansion requires: '+g.requiresBaseGame+'.');
+  if(g.warning)lines.push('  Research caveat: '+g.warning);
+  lines.push('');
+ }
+ lines.push('Please identify any replacement edition or different supplier code rather than assuming the references match. This is an availability inquiry, NOT a purchase order. We will confirm quantities and place an order only after reviewing your reply.');
+ lines.push('');
+ lines.push('Thank you.');
+ return lines.join('\n');
+}
+function updateInquiry(){
+ $('inquiryText').value=inquiryMessage($('inquirySupplier').value);
+ $('inquiryStatus').textContent='Draft only. Review and send through your authenticated supplier contact.';
+}
+$('inquiry').addEventListener('click',()=>{
+ if(!chosen.size)return;
+ const suppliers=[...new Set(games.filter(g=>chosen.has(g.id)).flatMap(g=>g.routes.map(r=>r.name)))].sort();
+ if(!suppliers.length){
+  clearInquiryResult();
+  $('shelf-message').textContent='Selected games have no documented supplier leads. Do not assume a wholesaler offers them.';
+  return;
+ }
+ const current=$('inquirySupplier').value;
+ $('inquirySupplier').innerHTML=suppliers.map(name=>'<option value="'+safe(name)+'">'+safe(name)+'</option>').join('');
+ $('inquirySupplier').value=suppliers.includes(current)?current:suppliers[0];
+ $('inquiryResult').hidden=false;
+ updateInquiry();
+});
+$('inquirySupplier').addEventListener('change',updateInquiry);
+$('copyInquiry').addEventListener('click',async()=>{
+ const draft=$('inquiryText').value;
+ if(!draft)return;
+ try{
+  if(typeof navigator==='undefined'||!navigator.clipboard||!navigator.clipboard.writeText)throw Error('Clipboard unavailable');
+  await navigator.clipboard.writeText(draft);
+  $('inquiryStatus').textContent='Copied. Review and send through your authenticated supplier contact.';
+ }catch(error){
+  $('inquiryStatus').textContent='Clipboard unavailable. Select and copy the visible draft manually.';
+  if(typeof $('inquiryText').select==='function')$('inquiryText').select();
+ }
+});
+
+// A wholesale program or retailer-inquiry page is not proof that an individual game is listed.
+const hasTitleListing=g=>g.routes.some(r=>r.certainty==="listed" && !r.type.toLowerCase().includes("inquiry") && /wholesale|distributor/i.test(r.type));
+function regionMatch(g,choice){
+ if(choice==="all")return true;
+ if(choice==="asheville")return g.region.toLowerCase().includes("asheville");
+ if(choice==="postal")return ["publisher-postal","publisher-location-unresolved"].includes(g.connection);
+ if(choice==="nc")return !["publisher-postal","publisher-location-unresolved"].includes(g.connection)&&!g.region.toLowerCase().includes("asheville");
+ return true;
+}
+function routeMatch(g,choice){
+ if(choice==="all")return true;
+ if(choice==="anyroute")return g.routes.length>0;
+ if(choice==="listing")return hasTitleListing(g);
+ if(choice==="none")return !hasTitleListing(g);
+ if(choice==="acd")return g.routes.some(r=>r.name==="ACD Distribution");
+ if(choice==="asmodee")return g.routes.some(r=>r.name==="Asmodee USA");
+ if(choice==="allplay")return g.routes.some(r=>r.name==="Allplay Wholesale" || r.name==="Allplay");
+ if(choice==="pandasaurus")return g.routes.some(r=>r.name==="Pandasaurus Direct");
+ if(choice==="faire")return g.routes.some(r=>r.name.toLowerCase().includes("faire"));
+ if(choice==="publisher")return g.routes.some(r=>r.type.toLowerCase().includes("publisher"));
+ return true;
+}
+function rank(g){
+ const place=g.region.toLowerCase();
+ const localityScore=place.includes("asheville")?(place.includes("chapter")?60:100):0;
+ return localityScore+(g.awards?.length?12:0)+(hasTitleListing(g)?10:0)+(["publisher-postal","publisher-location-unresolved"].includes(g.connection)?-20:0);
+}
+function renderCard(g){
+ const local=g.region.toLowerCase().includes("asheville");
+ const chapterOnly=g.region.toLowerCase().includes("asheville chapter");
+ const routeHtml=g.routes.length?g.routes.map(r=>'<div class="route"><a target="_blank" rel="noopener noreferrer" href="'+safe(r.url)+'">'+safe(r.name)+'</a> · '+safe(r.type)+'<br><span style="color:#596e5f">'+safe(r.certainty)+'</span></div>').join(''):'<div class="route route-empty">No current wholesale route independently established.</div>';
+ const awardHtml=(g.awards||[]).map(a=>'<div class="award"><strong>'+safe(a.name)+' · '+safe(a.year)+'</strong><br>'+safe(a.result)+(a.category?' · '+safe(a.category):'')+'</div>').join('');
+ const age=g.age===null?'age unverified':'ages '+g.age+'+';
+ const duration=g.minutes[0]===null?'time unverified':g.minutes[0]===g.minutes[1]?g.minutes[0]+' min':g.minutes.join('–')+' min';
+ const players=g.players[0]===g.players[1]?g.players[0]:g.players.join('–');
+ const price=g.msrp===null?'price unverified':'MSRP $'+g.msrp;
+ const warn=g.warning?'<p class="warningline">'+safe(g.warning)+'</p>':'';
+ const requires=g.requiresBaseGame?'<p class="warningline"><strong>Expansion only.</strong> Requires '+safe(g.requiresBaseGame)+' base game.</p>':'';
+ const otherRetailProducts=(g.alternateRetailProducts||[]).map(v=>'<div class="route route-empty"><strong>Related retailer product (not verified wholesale)</strong><br><a target="_blank" rel="noopener noreferrer" href="'+safe(v.url)+'">'+safe(v.name)+'</a> · item '+safe(v.item)+' · MSRP $'+safe(v.msrp)+(v.upc?' · UPC '+safe(v.upc):'')+(v.casePack?' · case '+safe(v.casePack):'')+'<br>'+safe(v.status)+(v.catalogSource?'<br><a target="_blank" rel="noopener noreferrer" href="'+safe(v.catalogSource)+'">Manufacturer catalog evidence ↗</a>':'')+'</div>').join('');
+ const evidence=(g.stockEvidence||[]).length?'<div class="route"><strong>Dated availability reports (consumer or wholesale; not live dealer stock)</strong> '+g.stockEvidence.map(s=>'<br>'+safe(s.checked)+': <a target="_blank" rel="noopener noreferrer" href="'+safe(s.url)+'">'+safe(s.channel)+'</a> reported '+safe(s.status)).join('')+'</div>':'';
+ return '<article class="game" data-id="'+safe(g.id)+'"><div class="tags"><span class="tag '+(local?'local':'')+'">'+safe(local?(chapterOnly?'Asheville chapter affiliate':'Asheville designer'):g.connection==="publisher-postal"?'NC mailing address only':g.connection==="publisher-location-unresolved"?'NC corporate address; location disputed':g.connection==="nc-publisher"?'NC publisher':g.connection==="nc-designer-publisher"?'NC designer & publisher':'NC designer')+'</span><span class="tag">'+safe(g.status)+'</span></div><div class="kind">'+safe(g.category)+'</div><h3>'+safe(g.name)+'</h3><p class="meta">Design: <b>'+safe(g.designers.join(', '))+'</b><br>Published by '+safe(g.publisher)+'</p><p class="meta">'+safe(age)+' · '+safe(players)+' players · '+safe(duration)+'<br>'+safe(price)+' · '+safe(g.sku||'SKU unverified')+(g.upc?'<br>UPC '+safe(g.upc):'')+'</p>'+awardHtml+requires+warn+routeHtml+otherRetailProducts+evidence+'<div class="links"><a target="_blank" rel="noopener noreferrer" href="'+safe(g.product)+'">Game details ↗</a><a target="_blank" rel="noopener noreferrer" href="'+safe(g.sources[0])+'">Source ↗</a><button class="select-btn" type="button" data-select="'+safe(g.id)+'" aria-pressed="'+chosen.has(g.id)+'">'+(chosen.has(g.id)?'✓ Selected':'+ Shortlist')+'</button></div></article>';
+}
+// A game listed at one supplier is not automatically listed at a different one.
+function titleListedForSelectedSupplier(g){
+ const listed=g.routes.filter(r=>r.certainty==="listed"
+  &&!r.type.toLowerCase().includes("inquiry")
+  &&/wholesale|distributor/i.test(r.type));
+ return listed.length>0 && routeMatch({...g,routes:listed},$('route').value);
+}
+function matchingGames(){
+ const q=$('query').value.trim().toLowerCase(),region=$('region').value,age=$('age').value,route=$('route').value,more=$('includeUnavailable').checked;
+ return games.filter(g=>(more||statusAvailable(g))&&regionMatch(g,region)&&(age==="all"||(g.age!==null&&g.age<=Number(age)))&&routeMatch(g,route)&&(!q||[g.name,...g.designers,g.publisher,g.category,g.region].join(" ").toLowerCase().includes(q)));
+}
+function render(){
+ let filtered=printing?games.filter(g=>chosen.has(g.id)):matchingGames();
+ filtered.sort((a,b)=>rank(b)-rank(a)||a.name.localeCompare(b.name));
+ $('count').textContent=filtered.length+' of '+games.length+' researched editions · '+games.filter(g=>statusAvailable(g)&&hasTitleListing(g)).length+' published products have title-specific wholesale listings (not live stock)';
+ $('results').innerHTML=filtered.length?filtered.map(renderCard).join(''):'<div class="empty"><h3>No matches</h3><p>Try widening the age, area, or ordering filters. An unverified route is not proof that the game cannot be ordered.</p></div>';
+ $('shortlist').hidden=printing||chosen.size===0;
+ $('shortlist-info').textContent=chosen.size+' game'+(chosen.size===1?'':'s')+' selected for your shelf';
+}
+// A conservative procurement starting point, never a live-stock recommendation.
+$('starterShelf').addEventListener('click',()=>{
+ const eligible=matchingGames().filter(g=>statusAvailable(g)&&!g.requiresBaseGame
+  &&!['publisher-postal','publisher-location-unresolved'].includes(g.connection)
+  &&titleListedForSelectedSupplier(g)
+  &&!(g.stockEvidence||[]).some(s=>/sold out|backorder/i.test(s.status)));
+ eligible.sort((a,b)=>rank(b)-rank(a)||(a.age??99)-(b.age??99)||a.name.localeCompare(b.name));
+ if(!eligible.length){
+  $('shelf-message').textContent='No eligible standalone, supplier-listed titles match these filters. Try a different age, region or supplier. Your selection was not changed.';
+  return;
+ }
+ chosen.clear();
+ clearShareResult();
+ eligible.slice(0,6).forEach(g=>chosen.add(g.id));
+ const count=chosen.size;
+ $('shelf-message').textContent=count+' published, stand-alone game'+(count===1?'':'s')+' selected from documented title-level wholesale listings. '+(count<6?'Fewer than six match these filters. ':'')+'Confirm current stock and terms directly with each supplier.';
+ render();
+});
+for(const id of ['query','region','age','route','includeUnavailable'])$(id).addEventListener('input',()=>{$('shelf-message').textContent='';render()});
+$('reset').addEventListener('click',()=>{$('shelf-message').textContent='';$('query').value='';$('region').value='all';$('age').value='all';$('route').value='all';$('includeUnavailable').checked=false;render()});
+$('results').addEventListener('click',e=>{const b=e.target.closest('button[data-select]');if(!b)return;$('shelf-message').textContent='';const id=b.dataset.select;chosen.has(id)?chosen.delete(id):chosen.add(id);clearShareResult();render()});
+$('clear').addEventListener('click',()=>{chosen.clear();clearShareResult();$('shelf-message').textContent='';render()});
+$('export').addEventListener('click',()=>{
+  const selected=games.filter(g=>chosen.has(g.id));
+  if(!selected.length)return;
+  const file=new Blob([buyerCsv(selected)],{type:'text/csv;charset=utf-8'});
+  const url=URL.createObjectURL(file);
+  const link=document.createElement('a');
+  link.href=url;
+  link.download='nc-games-buyer-research.csv';
+  document.body.appendChild(link);
+  link.click();
+  link.remove();
+  // Deferred cleanup avoids cancelling a just-started Safari download.
+  setTimeout(()=>URL.revokeObjectURL(url),60000);
+});
+// Always show a selectable fallback when Safari or clipboard permissions block copying.
+$('share').disabled = true;
+$('share').title = 'Sharing links requires a publicly hosted catalog.';
+$('share').textContent = 'Share requires hosted catalog';
+$('share').addEventListener('click',async()=>{
+ if(new URL(window.location.href).protocol==='file:'){
+  $('shelf-message').textContent='Shelf links require a hosted catalog. Export your buyer list instead.';
+  return;
+ }
+ if(!chosen.size)return;
+ const link=shelfLink();
+ $('shareLink').value=link;
+ $('shareResult').hidden=false;
+ $('shareStatus').textContent='Select and copy this link. It preserves product choices, not current supplier inventory.';
+ try{
+  if(typeof navigator!=='undefined' && navigator.clipboard && navigator.clipboard.writeText){
+   await navigator.clipboard.writeText(link);
+   $('shareStatus').textContent='Shelf link copied. It preserves product choices, not current supplier inventory.';
+  }
+ }catch(error){
+  $('shareStatus').textContent='Automatic copying was blocked. Select and copy the link above.';
+ }
+});
+$('shareLink').addEventListener('focus',e=>e.target.select());
+// The print view comes from the chosen IDs, not the currently visible filter results.
+// Restore the interactive view only after the browser finishes printing/cancelling.
+function restoreAfterPrint(){if(!printing)return;printing=false;render();}
+window.addEventListener('afterprint',restoreAfterPrint);
+$('print').addEventListener('click',()=>{
+ if(!chosen.size)return;
+ printing=true;
+ render();
+ requestAnimationFrame(()=>window.print());
+});
+Promise.resolve({ok:true,json:async()=>({
+  "schemaVersion": 1,
+  "researchedOn": "2026-12-17",
+  "availabilityDisclaimer": "A wholesale listing does not confirm live inventory, account eligibility, or terms. Verify directly before ordering.",
+  "calliopeDisclaimer": "Calliope Games publishes a Spindale, NC postal address, while its Faire storefront identifies Redmond, WA. Do not treat its corporate headquarters as verified in North Carolina.",
+  "games": [
+    {
+      "id": "sky-5",
+      "work": "sky-5",
+      "name": "Sky 5",
+      "designers": [
+        "Mike Belsole",
+        "Grace Kendall"
+      ],
+      "publisher": "Druid City Games",
+      "connection": "designer",
+      "region": "Asheville chapter",
+      "regionBasis": "Mike Belsole's GDofNC profile identifies Asheville chapter; Grace Kendall location not independently checked.",
+      "age": 8,
+      "players": [
+        2,
+        6
+      ],
+      "minutes": [
+        15,
+        30
+      ],
+      "msrp": 15,
+      "sku": "DCG-DCGSKY01000",
+      "category": "Push-your-luck cards",
+      "status": "published",
+      "product": "https://allplay.com/board-games/sky-5",
+      "routes": [
+        {
+          "name": "ACD Distribution",
+          "type": "distributor product listing",
+          "url": "https://www.acdd.com/manufacturers/druid-city-games/",
+          "certainty": "listed"
+        },
+        {
+          "name": "Allplay Wholesale",
+          "type": "wholesale catalog",
+          "url": "https://www.allplay.com/wholesale",
+          "certainty": "listed"
+        }
+      ],
+      "sources": [
+        "https://gdofnc.herokuapp.com/games",
+        "https://gdofnc.herokuapp.com/users/michael-belsole-iii",
+        "https://allplay.com/board-games/sky-5",
+        "https://www.allplay.com/wholesale",
+        "https://www.acdd.com/manufacturers/druid-city-games/"
+      ]
+    },
+    {
+      "id": "bullseye",
+      "work": "bullseye",
+      "name": "Bullseye",
+      "designers": [
+        "Mike Belsole",
+        "Grace Kendall"
+      ],
+      "publisher": "25th Century Games",
+      "connection": "designer",
+      "region": "Asheville chapter",
+      "regionBasis": "Mike Belsole GDofNC Asheville chapter; Grace Kendall location not verified.",
+      "age": 10,
+      "players": [
+        3,
+        8
+      ],
+      "minutes": [
+        25,
+        25
+      ],
+      "msrp": 25,
+      "sku": "TFC50000",
+      "category": "Cooperative word game",
+      "status": "published",
+      "product": "https://25thcenturygames.com/products/bullseye",
+      "routes": [
+        {
+          "name": "Faire (25th Century Games)",
+          "type": "wholesale marketplace, individual Bullseye product listing",
+          "url": "https://www.faire.com/product/p_3yk8t299a9",
+          "certainty": "listed"
+        },
+        {
+          "name": "25th Century Games Direct",
+          "type": "publisher wholesale inquiry, US retailers",
+          "url": "https://25thcenturygames.com/pages/retailers",
+          "certainty": "program application; Bullseye stock not verified"
+        }
+      ],
+      "sources": [
+        "https://gdofnc.herokuapp.com/games",
+        "https://gdofnc.herokuapp.com/users/michael-belsole-iii",
+        "https://25thcenturygames.com/products/bullseye",
+        "https://www.faire.com/product/p_3yk8t299a9",
+        "https://25thcenturygames.com/pages/retailers"
+      ],
+      "upc": "850037822331",
+      "warning": "Faire's individual 25th Century Games Bullseye listing names SKU TFC50000, UPC 850037822331 and six units per case, with an approximate $25 MSRP (product text also says $24.99). Wholesale pricing, current stock and seller terms require retailer confirmation. The publisher's direct application is a general trade program, not a title-level inventory promise."
+    },
+    {
+      "id": "smug-owls",
+      "work": "smug-owls",
+      "name": "Smug Owls",
+      "designers": [
+        "Mike Belsole",
+        "Grace Kendall"
+      ],
+      "publisher": "Runaway Parade Games",
+      "connection": "designer",
+      "region": "Asheville chapter",
+      "regionBasis": "Mike Belsole GDofNC Asheville chapter; Grace Kendall location not independently checked.",
+      "age": 8,
+      "players": [
+        3,
+        15
+      ],
+      "minutes": [
+        15,
+        20
+      ],
+      "msrp": null,
+      "sku": null,
+      "category": "Riddle party game",
+      "status": "published",
+      "product": "https://www.runawayparade.com/shop/p/smug-owls-card-game",
+      "routes": [
+        {
+          "name": "Runaway Parade Retailers",
+          "type": "publisher wholesale inquiry",
+          "url": "https://www.runawayparade.com/retailers",
+          "certainty": "publisher retailer inquiry; game-level stock unverified"
+        },
+        {
+          "name": "Faire (Runaway Parade)",
+          "type": "wholesale marketplace, individual Smug Owls base game listed",
+          "url": "https://runawayparadegames.faire.com/",
+          "certainty": "listed"
+        }
+      ],
+      "awards": [
+        {
+          "name": "Origins Awards",
+          "year": 2023,
+          "result": "Winner",
+          "category": "Best Party/Social Game",
+          "source": "https://static1.squarespace.com/static/5c9d19e5fd679331583528a6/t/6676ffb526bde82046e682cb/1719074742155/2023%2BORIGINS%2BAWARD%2BWINNERS.pdf",
+          "note": "2023 award cycle; presented in June 2024."
+        },
+        {
+          "name": "Mensa Recommended",
+          "year": 2024,
+          "result": "Recommended",
+          "source": "https://boardgamegeek.com/boardgame/393343/smug-owls"
+        }
+      ],
+      "sources": [
+        "https://gdofnc.herokuapp.com/games",
+        "https://gdofnc.herokuapp.com/users/michael-belsole-iii",
+        "https://boardgamegeek.com/boardgame/393343/smug-owls",
+        "https://www.runawayparade.com/retailers",
+        "https://runawayparadegames.faire.com/",
+        "https://external.faire.com/brand/b_eds28822xu"
+      ],
+      "warning": "Runaway Parade's own retailer page refers buyers to Faire; its Faire brand storefront lists the Smug Owls base game by name. Confirm current stock, wholesale price, account eligibility and case terms. The expansion range listing does not prove individual Pompous or Poser pack availability."
+    },
+    {
+      "id": "holi",
+      "work": "holi",
+      "name": "Holi: Festival of Colors",
+      "designers": [
+        "Julio E. Nazario"
+      ],
+      "publisher": "Floodgate Games",
+      "connection": "designer",
+      "region": "Asheville",
+      "regionBasis": "Designer explicitly identifies Asheville on GDofNC profile.",
+      "age": null,
+      "players": [
+        2,
+        4
+      ],
+      "minutes": [
+        20,
+        40
+      ],
+      "msrp": null,
+      "sku": "FGG-HFC",
+      "category": "Three-dimensional strategy",
+      "status": "publisher sold out",
+      "product": "https://floodgate.games/products/holi",
+      "routes": [],
+      "sources": [
+        "https://gdofnc.herokuapp.com/games",
+        "https://gdofnc.herokuapp.com/users/julio-nazario",
+        "https://floodgate.games/products/holi"
+      ],
+      "warning": "Publisher page currently says sold out; wholesale availability unknown. Age varies across translated rulebooks; verify US box."
+    },
+    {
+      "id": "tether",
+      "work": "tether",
+      "name": "Tether",
+      "designers": [
+        "Mark McGee"
+      ],
+      "publisher": "How to Steam Broccoli",
+      "connection": "nc-designer-publisher",
+      "region": "Triangle",
+      "regionBasis": "Mark McGee GDofNC Triangle profile; publisher identifies itself as North Carolina-based and 2026 Canadian trademark registry records Cary, NC.",
+      "age": null,
+      "players": [
+        2,
+        4
+      ],
+      "minutes": [
+        15,
+        15
+      ],
+      "msrp": 20,
+      "sku": "HSB-TE",
+      "category": "Two-sided number cards",
+      "status": "published",
+      "product": "https://allplay.com/board-games/tether",
+      "routes": [
+        {
+          "name": "Allplay",
+          "type": "publisher-reported retail wholesale partnership",
+          "url": "https://www.howtosteambroccoli.com/",
+          "certainty": "historical partnership, current stock unverified"
+        }
+      ],
+      "sources": [
+        "https://gdofnc.herokuapp.com/games",
+        "https://gdofnc.herokuapp.com/users/mark-mcgee",
+        "https://allplay.com/board-games/tether",
+        "https://www.howtosteambroccoli.com/",
+        "https://ised-isde.canada.ca/cipo/trademark-search/2365218"
+      ]
+    },
+    {
+      "id": "dont-botch-broccoli",
+      "work": "dont-botch-broccoli",
+      "name": "Don't Botch the Broccoli",
+      "designers": [
+        "Mark McGee"
+      ],
+      "publisher": "How to Steam Broccoli",
+      "connection": "nc-designer-publisher",
+      "region": "Triangle",
+      "regionBasis": "Designer Mark McGee lists Triangle chapter; publisher's North Carolina location independently confirmed through official trademark registry.",
+      "age": 14,
+      "players": [
+        3,
+        5
+      ],
+      "minutes": [
+        5,
+        5
+      ],
+      "msrp": 15,
+      "sku": "HSB-DBTB",
+      "category": "Fast simultaneous cards",
+      "status": "published",
+      "product": "https://www.allplay.com/board-games/dont-botch-the-broccoli",
+      "routes": [
+        {
+          "name": "Allplay Wholesale",
+          "type": "wholesale catalog",
+          "url": "https://www.allplay.com/wholesale",
+          "certainty": "listed"
+        }
+      ],
+      "sources": [
+        "https://gdofnc.herokuapp.com/games",
+        "https://gdofnc.herokuapp.com/users/mark-mcgee",
+        "https://www.allplay.com/board-games/dont-botch-the-broccoli",
+        "https://www.allplay.com/wholesale",
+        "https://ised-isde.canada.ca/cipo/trademark-search/2365218"
+      ]
+    },
+    {
+      "id": "mountain-goats-legacy",
+      "work": "mountain-goats-legacy",
+      "name": "Mountain Goats: Legacy",
+      "designers": [
+        "Alex Cutler",
+        "Mike Mihealsick"
+      ],
+      "publisher": "Allplay",
+      "connection": "designer",
+      "region": "Triangle / NC chapter not verified",
+      "regionBasis": "Alex Cutler GDofNC profile says Wake Forest, NC; second designer location unverified.",
+      "age": 7,
+      "players": [
+        2,
+        5
+      ],
+      "minutes": [
+        25,
+        25
+      ],
+      "msrp": 40,
+      "sku": "GME-MGL",
+      "category": "Family dice adventure",
+      "status": "published",
+      "product": "https://allplay.com/board-games/mountain-goats-legacy",
+      "routes": [
+        {
+          "name": "Allplay Wholesale",
+          "type": "wholesale catalog",
+          "url": "https://www.allplay.com/wholesale",
+          "certainty": "listed"
+        }
+      ],
+      "sources": [
+        "https://gdofnc.herokuapp.com/games",
+        "https://gdofnc.herokuapp.com/users/alex-cutler",
+        "https://allplay.com/board-games/mountain-goats-legacy",
+        "https://www.allplay.com/wholesale"
+      ]
+    },
+    {
+      "id": "off-with-their-heads",
+      "work": "off-with-their-heads",
+      "name": "Off With Their Heads!",
+      "designers": [
+        "Mike Mihealsick"
+      ],
+      "publisher": "Druid City Games",
+      "connection": "designer",
+      "region": "NC, subregion unverified",
+      "regionBasis": "GDofNC member; profile location not independently verified.",
+      "age": 14,
+      "players": [
+        2,
+        4
+      ],
+      "minutes": [
+        30,
+        30
+      ],
+      "msrp": 25,
+      "sku": "DCG-DCGOWTH01000",
+      "category": "Reveal-and-write strategy",
+      "status": "published",
+      "product": "https://allplay.com/board-games/off-with-their-heads",
+      "routes": [
+        {
+          "name": "ACD Distribution",
+          "type": "distributor product listing",
+          "url": "https://www.acdd.com/manufacturers/druid-city-games/",
+          "certainty": "listed"
+        },
+        {
+          "name": "Allplay Wholesale",
+          "type": "wholesale catalog",
+          "url": "https://www.allplay.com/wholesale",
+          "certainty": "listed"
+        }
+      ],
+      "sources": [
+        "https://gdofnc.herokuapp.com/games",
+        "https://allplay.com/board-games/off-with-their-heads",
+        "https://www.allplay.com/wholesale",
+        "https://www.acdd.com/manufacturers/druid-city-games/"
+      ]
+    },
+    {
+      "id": "message-from-stars",
+      "work": "message-from-stars",
+      "name": "A Message From the Stars",
+      "designers": [
+        "Clarence Simpson"
+      ],
+      "publisher": "Allplay",
+      "connection": "designer",
+      "region": "Triangle",
+      "regionBasis": "GDofNC member profile Triangle.",
+      "age": 11,
+      "players": [
+        2,
+        8
+      ],
+      "minutes": [
+        45,
+        45
+      ],
+      "msrp": 39.99,
+      "sku": "GME-MFS",
+      "category": "Deduction and words",
+      "status": "published",
+      "product": "https://www.allplay.com/board-games/a-message-from-the-stars",
+      "routes": [
+        {
+          "name": "Asmodee USA",
+          "type": "US distributor active trade catalog, accessed 2026-12-17; SKU GME-MFS; 12 per case; listing only, stock unverified",
+          "url": "https://www.asmodeena.com/ActiveCatalog.pdf",
+          "certainty": "listed"
+        }
+      ],
+      "sources": [
+        "https://gdofnc.herokuapp.com/games",
+        "https://gdofnc.herokuapp.com/users/clarence-simpson",
+        "https://www.allplay.com/board-games/a-message-from-the-stars",
+        "https://www.asmodeena.com/AUSA-Active-06012026.pdf",
+        "https://www.asmodeena.com/ActiveCatalog.pdf"
+      ],
+      "upc": "618149323586",
+      "warning": "Listed in Asmodee USA's dated June 2026 active trade catalog (GME-MFS; case 12); live distributor stock and account eligibility are unverified. The source route now points to Asmodee's official live Active Catalog rather than an older dated file; search the PDF for SKU GME-MFS."
+    },
+    {
+      "id": "chomp",
+      "work": "chomp",
+      "name": "Chomp",
+      "designers": [
+        "Clarence Simpson"
+      ],
+      "publisher": "Allplay",
+      "connection": "designer",
+      "region": "Triangle",
+      "regionBasis": "GDofNC member profile Triangle.",
+      "age": 10,
+      "players": [
+        1,
+        4
+      ],
+      "minutes": [
+        20,
+        20
+      ],
+      "msrp": 19.99,
+      "sku": "GMECH",
+      "category": "Dinosaur card drafting",
+      "status": "published",
+      "product": "https://allplay.com/board-games/chomp",
+      "routes": [
+        {
+          "name": "Asmodee USA",
+          "type": "US distributor active trade catalog, accessed 2026-12-17; SKU GMECH; 24 per case; listing only, stock unverified",
+          "url": "https://www.asmodeena.com/ActiveCatalog.pdf",
+          "certainty": "listed"
+        }
+      ],
+      "sources": [
+        "https://gdofnc.herokuapp.com/games",
+        "https://gdofnc.herokuapp.com/users/clarence-simpson",
+        "https://allplay.com/board-games/chomp",
+        "https://www.asmodeena.com/AUSA-Active-06012026.pdf",
+        "https://www.asmodeena.com/ActiveCatalog.pdf"
+      ],
+      "upc": "618149323333",
+      "warning": "Asmodee USA's June 2026 active trade catalog lists Chomp (GMECH; case 24). This does not confirm December stock. Allplay's consumer page also says 'Not currently available' for the contiguous US; ask the distributor about current supply. The source route now points to Asmodee's official live Active Catalog rather than an older dated file; search the PDF for SKU GMECH."
+    },
+    {
+      "id": "critter-kitchen",
+      "work": "critter-kitchen",
+      "name": "Critter Kitchen",
+      "designers": [
+        "Alex Cutler",
+        "Peter C. Hayward"
+      ],
+      "publisher": "Cardboard Alchemy",
+      "connection": "designer",
+      "region": "Triangle",
+      "regionBasis": "North Carolina connection is co-designer Alex Cutler, whose GDofNC profile specifies Wake Forest, NC. Cardboard Alchemy's official game page also credits Peter C. Hayward, whose NC residence has not been verified.",
+      "age": 12,
+      "players": [
+        1,
+        5
+      ],
+      "minutes": [
+        60,
+        60
+      ],
+      "msrp": 44.99,
+      "sku": "CA05-GAMS-EN",
+      "category": "Worker-placement family strategy",
+      "status": "published",
+      "product": "https://cardboardalchemy.com/critter-kitchen/",
+      "routes": [
+        {
+          "name": "Asmodee USA",
+          "type": "US distributor active trade catalog, accessed 2026-12-17; SKU CA05-GAMS-EN; 5 per case; listing only, stock unverified",
+          "url": "https://www.asmodeena.com/ActiveCatalog.pdf",
+          "certainty": "listed"
+        }
+      ],
+      "sources": [
+        "https://gdofnc.herokuapp.com/games",
+        "https://gdofnc.herokuapp.com/users/alex-cutler",
+        "https://allplay.com/board-games/critter-kitchen",
+        "https://cardboardalchemy.com/critter-kitchen/",
+        "https://luckyduckgames.com/usa/game/974-2065-critter-kitchen",
+        "https://www.asmodeena.com/ActiveCatalog.pdf",
+        "https://store.asmodee.com/products/critter-kitchen"
+      ],
+      "warning": "Buyer caution: Asmodee USA's official active trade catalog lists standard Critter Kitchen as CA05-GAMS-EN (UPC 5905965251168, five per case, MSRP $44.99) under the Lucky Duck Games trade studio; Cardboard Alchemy is the original publisher. Allplay shows $45 and another $39 specification, with a different PCBA-prefixed identifier. Asmodee's consumer store says sold out and Allplay says unavailable in the contiguous US (2026-12-17); neither status proves dealer warehouse stock. Supplier account inventory, exact edition and pricing must be checked. Co-designer Peter C. Hayward has no verified NC residence.",
+      "upc": "5905965251168",
+      "stockEvidence": [
+        {
+          "channel": "Asmodee USA consumer store (not dealer-account inventory)",
+          "status": "Sold out",
+          "checked": "2026-12-17",
+          "url": "https://store.asmodee.com/products/critter-kitchen"
+        },
+        {
+          "channel": "Allplay consumer listing for contiguous United States (not dealer inventory)",
+          "status": "Not currently available in contiguous US",
+          "checked": "2026-12-17",
+          "url": "https://allplay.com/board-games/critter-kitchen"
+        }
+      ]
+    },
+    {
+      "id": "art-society",
+      "work": "art-society",
+      "name": "Art Society",
+      "designers": [
+        "Mitch Wallace"
+      ],
+      "publisher": "Mighty Boards",
+      "connection": "designer",
+      "region": "Triangle",
+      "regionBasis": "GDofNC profile lists Triangle.",
+      "age": 10,
+      "players": [
+        2,
+        4
+      ],
+      "minutes": [
+        30,
+        60
+      ],
+      "msrp": 40,
+      "sku": null,
+      "category": "Art-collecting family strategy",
+      "status": "published",
+      "product": "https://mighty-boards.com/3-art-society.html",
+      "routes": [],
+      "awards": [
+        {
+          "name": "Barnes \u0026 Noble Game of the Year",
+          "year": 2024,
+          "result": "Winner",
+          "source": "https://www.barnesandnobleinc.com/press-release/barnes-noble-announces-art-society-game-years/"
+        }
+      ],
+      "sources": [
+        "https://gdofnc.herokuapp.com/games",
+        "https://gdofnc.herokuapp.com/users/mitch-wallace",
+        "https://mighty-boards.com/3-art-society.html",
+        "https://www.barnesandnobleinc.com/press-release/barnes-noble-announces-art-society-game-years/"
+      ]
+    },
+    {
+      "id": "tsuro",
+      "work": "tsuro",
+      "name": "Tsuro: The Game of the Path",
+      "designers": [
+        "Tom McMurchie"
+      ],
+      "publisher": "Calliope Games",
+      "connection": "publisher-postal",
+      "region": "Spindale mailing address (business location unresolved)",
+      "regionBasis": "Calliope official contact shows Spindale NC PO box; Faire lists Redmond WA; headquarters unknown.",
+      "age": 8,
+      "players": [
+        2,
+        8
+      ],
+      "minutes": [
+        15,
+        20
+      ],
+      "msrp": 40,
+      "sku": "CLP020",
+      "category": "Family tile-laying",
+      "status": "published",
+      "product": "https://calliopegames.com/shop/tsuro-the-game-of-the-path/",
+      "routes": [
+        {
+          "name": "Faire",
+          "type": "wholesale marketplace",
+          "url": "https://www.faire.com/product/p_x90i8e6f7w",
+          "certainty": "listed"
+        },
+        {
+          "name": "Calliope retailer registration",
+          "type": "publisher retailer inquiry",
+          "url": "https://calliopegames.com/wholesale-registration/",
+          "certainty": "program link"
+        }
+      ],
+      "sources": [
+        "https://calliopegames.com/contact-us/",
+        "https://www.faire.com/brand/b_b953ec1x4r",
+        "https://calliopegames.com/shop/tsuro-the-game-of-the-path/",
+        "https://www.faire.com/product/p_x90i8e6f7w",
+        "https://calliopegames.com/wholesale-registration/"
+      ],
+      "warning": "NC connection is a published mailing address only; Faire separately identifies Redmond, Washington."
+    },
+    {
+      "id": "tsuro-anniversary",
+      "work": "tsuro",
+      "name": "Tsuro: 20th Anniversary Edition",
+      "designers": [
+        "Tom McMurchie"
+      ],
+      "publisher": "Calliope Games",
+      "connection": "publisher-postal",
+      "region": "Spindale mailing address (business location unresolved)",
+      "regionBasis": "Official Spindale NC mailing address; Faire lists Redmond WA.",
+      "age": 8,
+      "players": [
+        2,
+        8
+      ],
+      "minutes": [
+        15,
+        20
+      ],
+      "msrp": 50,
+      "sku": "CLP031",
+      "category": "Premium family tile-laying",
+      "status": "published",
+      "product": "https://calliopegames.com/shop/tsuro-the-game-of-the-path-20th/",
+      "routes": [
+        {
+          "name": "Faire",
+          "type": "wholesale marketplace",
+          "url": "https://www.faire.com/product/p_5e3xvbfnqs",
+          "certainty": "listed"
+        },
+        {
+          "name": "Calliope retailer registration",
+          "type": "publisher retailer inquiry",
+          "url": "https://calliopegames.com/wholesale-registration/",
+          "certainty": "program link"
+        }
+      ],
+      "sources": [
+        "https://calliopegames.com/contact-us/",
+        "https://www.faire.com/brand/b_b953ec1x4r",
+        "https://calliopegames.com/shop/tsuro-the-game-of-the-path-20th/",
+        "https://www.faire.com/product/p_5e3xvbfnqs",
+        "https://calliopegames.com/wholesale-registration/"
+      ],
+      "warning": "Separate retail edition. NC publisher status unresolved beyond mailing address."
+    },
+    {
+      "id": "tsuro-seas",
+      "work": "tsuro-seas",
+      "name": "Tsuro of the Seas",
+      "designers": [
+        "Tom McMurchie",
+        "Jordan Weisman"
+      ],
+      "publisher": "Calliope Games",
+      "connection": "publisher-postal",
+      "region": "Spindale mailing address (business location unresolved)",
+      "regionBasis": "Official NC PO box; Faire lists Redmond WA.",
+      "age": 8,
+      "players": [
+        2,
+        8
+      ],
+      "minutes": [
+        20,
+        40
+      ],
+      "msrp": 45,
+      "sku": "CLP119",
+      "category": "Family tile-laying",
+      "status": "published",
+      "product": "https://calliopegames.com/shop/tsuro-of-the-seas/",
+      "routes": [
+        {
+          "name": "Faire",
+          "type": "wholesale marketplace",
+          "url": "https://www.faire.com/product/p_el5jyxom01",
+          "certainty": "listed"
+        }
+      ],
+      "sources": [
+        "https://calliopegames.com/contact-us/",
+        "https://www.faire.com/brand/b_b953ec1x4r",
+        "https://calliopegames.com/shop/tsuro-of-the-seas/",
+        "https://www.faire.com/product/p_el5jyxom01",
+        "https://calliopegames.com/wholesale-registration/"
+      ]
+    },
+    {
+      "id": "roll-for-it-red",
+      "work": "roll-for-it",
+      "name": "Roll For It! Red Edition",
+      "designers": [
+        "Chris Leder"
+      ],
+      "publisher": "Calliope Games",
+      "connection": "publisher-postal",
+      "region": "Spindale mailing address (business location unresolved)",
+      "regionBasis": "Official NC PO box; Faire lists Redmond WA.",
+      "age": 8,
+      "players": [
+        2,
+        4
+      ],
+      "minutes": [
+        20,
+        30
+      ],
+      "msrp": 20,
+      "sku": "CLP123",
+      "category": "Portable family dice",
+      "status": "published",
+      "product": "https://calliopegames.com/shop/roll-for-it-red-edition/",
+      "routes": [
+        {
+          "name": "Faire (Calliope Games)",
+          "type": "wholesale marketplace, individual Red Edition listing",
+          "url": "https://www.faire.com/product/p_5awfundstr",
+          "certainty": "listed"
+        },
+        {
+          "name": "Calliope retailer registration",
+          "type": "publisher retailer inquiry",
+          "url": "https://calliopegames.com/wholesale-registration/",
+          "certainty": "program link"
+        }
+      ],
+      "sources": [
+        "https://calliopegames.com/contact-us/",
+        "https://www.faire.com/brand/b_b953ec1x4r",
+        "https://calliopegames.com/shop/roll-for-it-red-edition/",
+        "https://calliopegames.com/wholesale-registration/",
+        "https://www.faire.com/product/p_5awfundstr"
+      ],
+      "warning": "Trade identity matters: Faire lists Red Edition as CLP123, while the publisher's consumer page uses CLP123Red. Quote both identifiers when contacting a supplier. Red and Purple are separate standalone games for 2–4 players each; combining both supports up to eight, not either single box. Calliope's only verified NC link is a Spindale postal address; its Faire storefront identifies Redmond, WA. Named listing does not confirm stock, dealer eligibility or terms."
+    },
+    {
+      "id": "roll-for-it-purple",
+      "work": "roll-for-it",
+      "name": "Roll For It! Purple Edition",
+      "designers": [
+        "Chris Leder"
+      ],
+      "publisher": "Calliope Games",
+      "connection": "publisher-postal",
+      "region": "Spindale mailing address (business location unresolved)",
+      "regionBasis": "Calliope official contact has Spindale NC PO box; Faire brand storefront identifies Redmond WA. No verified NC headquarters or designer residence.",
+      "age": 8,
+      "players": [
+        2,
+        4
+      ],
+      "minutes": [
+        20,
+        30
+      ],
+      "msrp": 20,
+      "sku": "CLP125",
+      "category": "Portable family dice",
+      "status": "published",
+      "product": "https://calliopegames.com/shop/roll-for-it-purple-edition/",
+      "routes": [
+        {
+          "name": "Faire (Calliope Games)",
+          "type": "wholesale marketplace, individual Purple Edition listing",
+          "url": "https://www.faire.com/product/p_6b8kdywpkf",
+          "certainty": "listed"
+        },
+        {
+          "name": "Calliope retailer registration",
+          "type": "publisher retailer inquiry",
+          "url": "https://calliopegames.com/wholesale-registration/",
+          "certainty": "program link"
+        }
+      ],
+      "sources": [
+        "https://calliopegames.com/contact-us/",
+        "https://www.faire.com/brand/b_b953ec1x4r",
+        "https://calliopegames.com/shop/roll-for-it-purple-edition/",
+        "https://www.faire.com/product/p_6b8kdywpkf",
+        "https://calliopegames.com/wholesale-registration/"
+      ],
+      "warning": "Faire names Purple Edition as CLP125, while the publisher's direct consumer page uses CLP125Purple. Its pearl dice differ from Red Edition's translucent dice. The boxes are individually playable by 2–4, or can be combined for up to eight. Calliope's North Carolina connection is postal only; retailer terms and stock unverified."
+    },
+    {
+      "id": "alpha-team",
+      "work": "alpha-team",
+      "name": "Alpha Team Mechanized Battle Force Go!",
+      "designers": [
+        "Quentin Burleson"
+      ],
+      "publisher": "How to Steam Broccoli",
+      "connection": "nc-designer-publisher",
+      "region": "Asheville chapter",
+      "regionBasis": "Quentin Burleson GDofNC profile lists Asheville chapter.",
+      "age": null,
+      "players": [
+        2,
+        5
+      ],
+      "minutes": [
+        null,
+        null
+      ],
+      "msrp": null,
+      "sku": null,
+      "category": "Cooperative robot battle",
+      "status": "upcoming / pledge fulfillment",
+      "product": "https://www.allplay.com/board-games/alpha-team-mechanized-battle-force-go%21",
+      "routes": [],
+      "sources": [
+        "https://gdofnc.herokuapp.com/games",
+        "https://gdofnc.herokuapp.com/users/quentin-burleson",
+        "https://allplay.com/fulfillment/alpha-team-mech-battle-force",
+        "https://www.howtosteambroccoli.com/",
+        "https://ised-isde.canada.ca/cipo/trademark-search/2365218",
+        "https://boardgamegeek.com/project/link/version/735924"
+      ],
+      "warning": "Pledge-manager fulfillment estimated to begin 2026-12-20; not verified as currently available wholesale."
+    },
+    {
+      "id": "mantis-falls",
+      "work": "mantis-falls",
+      "name": "Mantis Falls",
+      "designers": [
+        "Adrian Kerrihard"
+      ],
+      "publisher": "Distant Rabbit Games",
+      "connection": "nc-publisher",
+      "region": "Chapel Hill, NC",
+      "regionBasis": "Distant Rabbit Games official About page identifies its office in Chapel Hill, NC; designer's own residence not confirmed.",
+      "age": 14,
+      "players": [
+        2,
+        3
+      ],
+      "minutes": [
+        60,
+        90
+      ],
+      "msrp": null,
+      "sku": null,
+      "category": "Hidden-traitor cooperative strategy",
+      "status": "published",
+      "product": "https://www.distantrabbitgames.com/products/mantis-falls-a-game-of-trust",
+      "routes": [
+        {
+          "name": "Faire (Distant Rabbit)",
+          "type": "wholesale marketplace",
+          "url": "https://www.faire.com/brand/b_jgxqcrw9d5",
+          "certainty": "listed"
+        }
+      ],
+      "sources": [
+        "https://www.distantrabbitgames.com/pages/about-us",
+        "https://www.faire.com/brand/b_jgxqcrw9d5",
+        "https://boardgamegeek.com/boardgame/291847/mantis-falls",
+        "https://www.distantrabbitgames.com/products/mantis-falls-a-game-of-trust"
+      ],
+      "warning": "Designer location not independently verified. Direct consumer price $37.99 is not asserted to be wholesale MSRP."
+    },
+    {
+      "id": "spirits-of-christmas",
+      "work": "spirits-of-christmas",
+      "name": "Spirits of Christmas",
+      "designers": [
+        "John Bailey"
+      ],
+      "publisher": "Humble Bard Games",
+      "connection": "nc-designer-publisher",
+      "region": "Statesville, NC",
+      "regionBasis": "Humble Bard Games official About page says studio in Statesville, NC; founder and designer John Bailey.",
+      "age": null,
+      "players": [
+        1,
+        6
+      ],
+      "minutes": [
+        null,
+        null
+      ],
+      "msrp": null,
+      "sku": null,
+      "category": "Cooperative thematic family game",
+      "status": "publisher sold out",
+      "product": "https://thehumblebard.com/pages/spirits-of-christmas",
+      "routes": [
+        {
+          "name": "Humble Bard retailer program",
+          "type": "publisher direct wholesale inquiry",
+          "url": "https://thehumblebard.com/pages/retailers",
+          "certainty": "publisher program, title currently sold out"
+        }
+      ],
+      "sources": [
+        "https://thehumblebard.com/pages/about-humble-bard-games",
+        "https://thehumblebard.com/pages/retailers",
+        "https://thehumblebard.com/pages/spirits-of-christmas",
+        "https://boardgamegeek.com/blog/1/blogpost/189503/designer-diary-spirits-of-christmas"
+      ],
+      "warning": "Official product page says sold out; designer reports potential restock around mid-2027, not a confirmed date. Retailer program advertises no minimum quantity and free shipping to US retailers. Do not represent title as orderable today."
+    },
+    {
+      "id": "sandcastles",
+      "work": "sandcastles",
+      "name": "Sandcastles",
+      "designers": [
+        "Alex Cutler"
+      ],
+      "publisher": "Pandasaurus Games",
+      "connection": "designer",
+      "region": "Triangle",
+      "regionBasis": "GDofNC Alex Cutler profile states that he lives in Wake Forest, NC (Triangle).",
+      "age": 8,
+      "players": [
+        2,
+        6
+      ],
+      "minutes": [
+        20,
+        20
+      ],
+      "msrp": 24.95,
+      "sku": "PANSANDCORE",
+      "category": "Family tile-drafting and placement",
+      "status": "published",
+      "product": "https://pandasaurusgames.com/products/sandcastles",
+      "routes": [
+        {
+          "name": "Pandasaurus Direct",
+          "type": "publisher-direct wholesale listing (case pack 6)",
+          "url": "https://pandasaurusdirect.com/pages/catalog",
+          "certainty": "listed"
+        },
+        {
+          "name": "Asmodee USA",
+          "type": "US distributor active trade catalog, accessed 2026-12-17; SKU PANSANDCORE; 6 per case; listing only, stock unverified",
+          "url": "https://www.asmodeena.com/ActiveCatalog.pdf",
+          "certainty": "listed"
+        }
+      ],
+      "stockEvidence": [
+        {
+          "channel": "Pandasaurus Direct catalog",
+          "status": "In stock (500+)",
+          "checked": "2026-12-16",
+          "url": "https://pandasaurusdirect.com/pages/catalog"
+        },
+        {
+          "channel": "Pandasaurus Direct product page",
+          "status": "Sold out",
+          "checked": "2026-12-16",
+          "url": "https://pandasaurusdirect.com/products/sandcastles"
+        }
+      ],
+      "sources": [
+        "https://gdofnc.herokuapp.com/games",
+        "https://gdofnc.herokuapp.com/users/alex-cutler",
+        "https://pandasaurusgames.com/products/sandcastles",
+        "https://pandasaurusdirect.com/pages/catalog",
+        "https://pandasaurusdirect.com/products/sandcastles",
+        "https://boardgamegeek.com/boardgame/469599/sandcastles",
+        "https://pandasaurusgames.com/pages/retailers",
+        "https://www.asmodeena.com/ActiveCatalog.pdf",
+        "https://store.asmodee.com/products/sandcastles"
+      ],
+      "warning": "Price discrepancy: Asmodee USA's active trade catalog lists MSRP $24.95, case of 6 and UPC 850059057483, while Pandasaurus's current consumer page advertises $19.95. The Pandasaurus Direct wholesale export reported in stock (500+) but its named wholesale page reported Sold out on 2026-12-16. Asmodee's consumer store also says Sold out; none of those observations establishes current Asmodee dealer stock. Verify supplier inventory, pricing and margin before making a buying commitment.",
+      "upc": "850059057483"
+    },
+    {
+      "id": "beasts",
+      "work": "beasts",
+      "name": "Beasts",
+      "designers": [
+        "Clarence Simpson"
+      ],
+      "publisher": "Pandasaurus Games",
+      "connection": "designer",
+      "region": "Triangle",
+      "regionBasis": "GDofNC Beasts page identifies Clarence Simpson with Triangle chapter; residence not independently established.",
+      "age": 12,
+      "players": [
+        2,
+        5
+      ],
+      "minutes": [
+        20,
+        30
+      ],
+      "msrp": 17.95,
+      "sku": "PANBEASTCORE",
+      "category": "Cooperative number-card strategy",
+      "status": "publisher sold out",
+      "product": "https://pandasaurusgames.com/products/beasts",
+      "routes": [
+        {
+          "name": "Pandasaurus Direct",
+          "type": "publisher-direct wholesale listing (backordered, case pack 6)",
+          "url": "https://pandasaurusdirect.com/pages/catalog",
+          "certainty": "listed"
+        },
+        {
+          "name": "Asmodee USA",
+          "type": "US distributor active trade catalog, accessed 2026-12-17; SKU PANBEASTCORE; 6 per case; listing only, stock unverified",
+          "url": "https://www.asmodeena.com/ActiveCatalog.pdf",
+          "certainty": "listed"
+        }
+      ],
+      "stockEvidence": [
+        {
+          "channel": "Pandasaurus Direct catalog",
+          "status": "Backordered",
+          "checked": "2026-12-16",
+          "url": "https://pandasaurusdirect.com/pages/catalog"
+        },
+        {
+          "channel": "Pandasaurus Direct product page",
+          "status": "Sold out",
+          "checked": "2026-12-16",
+          "url": "https://pandasaurusdirect.com/products/beasts"
+        }
+      ],
+      "sources": [
+        "https://gdofnc.herokuapp.com/games",
+        "https://gdofnc.herokuapp.com/games/beasts",
+        "https://pandasaurusdirect.com/pages/catalog",
+        "https://pandasaurusdirect.com/products/beasts",
+        "https://pandasaurusgames.com/products/beasts",
+        "https://pandasaurusgames.com/pages/retailers",
+        "https://www.asmodeena.com/ActiveCatalog.pdf",
+        "https://store.asmodee.com/products/beasts"
+      ],
+      "warning": "Not immediately orderable from Pandasaurus Direct (backordered 2026-12-16). Conflicting specifications: wholesale says 12+ / 2–6 players, consumer publisher says 8+ / 2–5; GDofNC says 12+ / 2–5. Display uses more conservative limits pending box verification. Asmodee USA's active trade catalog also lists PANBEASTCORE, UPC 850059057346, six per case, but trade listing is not confirmed stock; Asmodee's consumer storefront says Sold out. Exclude from automatic starter shelves until direct orderability is verified.",
+      "upc": "850059057346"
+    },
+    {
+      "id": "smug-owls-pompous",
+      "work": "smug-owls",
+      "name": "Smug Owls: Pompous Owls",
+      "designers": [
+        "Mike Belsole",
+        "Grace Kendall"
+      ],
+      "publisher": "Runaway Parade Games",
+      "connection": "designer",
+      "region": "Asheville chapter",
+      "regionBasis": "Mike Belsole listed in GDofNC Asheville chapter; Grace Kendall location not independently verified.",
+      "age": 8,
+      "players": [
+        3,
+        15
+      ],
+      "minutes": [
+        15,
+        20
+      ],
+      "msrp": 8.99,
+      "sku": null,
+      "category": "Riddle party-game expansion",
+      "status": "published",
+      "requiresBaseGame": "Smug Owls",
+      "product": "https://www.runawayparade.com/shop/p/smug-owls-card-game-pompous-owls-expansion",
+      "routes": [
+        {
+          "name": "Runaway Parade Retailers",
+          "type": "publisher wholesale inquiry (named pack not confirmed)",
+          "url": "https://www.runawayparade.com/retailers",
+          "certainty": "inquiry only"
+        },
+        {
+          "name": "Faire (Runaway Parade)",
+          "type": "wholesale marketplace (expansion range; specific pack unverified)",
+          "url": "https://external.faire.com/brand/b_eds28822xu",
+          "certainty": "range listed; individual pack unverified"
+        }
+      ],
+      "sources": [
+        "https://gdofnc.herokuapp.com/games",
+        "https://gdofnc.herokuapp.com/users/michael-belsole-iii",
+        "https://www.runawayparade.com/shop/p/smug-owls-card-game-expansion-family-friendly-pack",
+        "https://www.runawayparade.com/retailers",
+        "https://external.faire.com/brand/b_eds28822xu",
+        "https://www.runawayparade.com/shop/p/smug-owls-card-game-pompous-owls-expansion"
+      ],
+      "warning": "Expansion only: requires Smug Owls base game. Age, players and duration inherit the base game's specifications. Publisher offers individual packs to consumers; separate wholesale pack availability requires confirmation."
+    },
+    {
+      "id": "smug-owls-poser",
+      "work": "smug-owls",
+      "name": "Smug Owls: Poser Owls",
+      "designers": [
+        "Mike Belsole",
+        "Grace Kendall"
+      ],
+      "publisher": "Runaway Parade Games",
+      "connection": "designer",
+      "region": "Asheville chapter",
+      "regionBasis": "Mike Belsole listed in GDofNC Asheville chapter; Grace Kendall location not independently verified.",
+      "age": 8,
+      "players": [
+        3,
+        15
+      ],
+      "minutes": [
+        15,
+        20
+      ],
+      "msrp": 8.99,
+      "sku": null,
+      "category": "Riddle party-game expansion",
+      "status": "published",
+      "requiresBaseGame": "Smug Owls",
+      "product": "https://www.runawayparade.com/shop/p/smug-owls-card-game-poser-owls-expansion",
+      "routes": [
+        {
+          "name": "Runaway Parade Retailers",
+          "type": "publisher wholesale inquiry (named pack not confirmed)",
+          "url": "https://www.runawayparade.com/retailers",
+          "certainty": "inquiry only"
+        },
+        {
+          "name": "Faire (Runaway Parade)",
+          "type": "wholesale marketplace (expansion range; specific pack unverified)",
+          "url": "https://external.faire.com/brand/b_eds28822xu",
+          "certainty": "range listed; individual pack unverified"
+        }
+      ],
+      "sources": [
+        "https://gdofnc.herokuapp.com/games",
+        "https://gdofnc.herokuapp.com/users/michael-belsole-iii",
+        "https://www.runawayparade.com/shop/p/smug-owls-card-game-expansion-family-friendly-pack",
+        "https://www.runawayparade.com/retailers",
+        "https://external.faire.com/brand/b_eds28822xu",
+        "https://www.runawayparade.com/shop/p/smug-owls-card-game-poser-owls-expansion"
+      ],
+      "warning": "Expansion only: requires Smug Owls base game. Age, players and duration inherit the base game's specifications. Publisher offers individual packs to consumers; separate wholesale pack availability requires confirmation."
+    },
+    {
+      "id": "ctrl",
+      "work": "ctrl",
+      "name": "Ctrl",
+      "designers": [
+        "Julio E. Nazario"
+      ],
+      "publisher": "Pandasaurus Games",
+      "connection": "designer",
+      "region": "Asheville",
+      "regionBasis": "Julio E. Nazario's GDofNC profile explicitly identifies him as based in Asheville, North Carolina (checked 2026-12-16).",
+      "age": 7,
+      "players": [
+        2,
+        4
+      ],
+      "minutes": [
+        15,
+        30
+      ],
+      "msrp": null,
+      "sku": "PAN202007",
+      "category": "Tactile three-dimensional area control",
+      "status": "published",
+      "product": "https://shop.asmodee.ca/en/pandasaurus-games-canadian-exclusive/pan202007",
+      "routes": [],
+      "sources": [
+        "https://gdofnc.herokuapp.com/users/julio-nazario",
+        "https://shop.asmodee.ca/en/pandasaurus-games-canadian-exclusive/pan202007",
+        "https://pandasaurusdirect.com/pages/catalog",
+        "https://pandasaurusgames.com/pages/media-kits",
+        "https://device.report/m/26e6e78be1ab2975ea35fc1afbe190fc7f01b97a43bfe93e1b7dfa15da9e6c8b.pdf",
+        "https://acddistribution.blogspot.com/2020/05/ctrl-godspeednew-from-pandasaurus-games.html"
+      ],
+      "warning": "Asmodee Canada lists Ctrl (PAN202007, case pack 6), but this is explicitly a CANADIAN catalog, not a verified US ordering route. Ctrl does not appear on the Pandasaurus Direct US wholesale export checked 2026-12-16. Verify an eligible US wholesale channel before recommending orders. ACD's May 25, 2020 preorder notice listed it under PSU202007 (MSRP $24.95); Alliance's March 2021 retailer form separately listed PAN 20007. These historical US codes do NOT establish current distribution. Check exact edition and current stock directly with an authenticated supplier."
+    },
+    {
+      "id": "freehand",
+      "work": "freehand",
+      "name": "Freehand",
+      "designers": [
+        "Julio E. Nazario"
+      ],
+      "publisher": "Indie Boards \u0026 Cards",
+      "connection": "designer",
+      "region": "Asheville",
+      "regionBasis": "Julio E. Nazario's GDofNC profile explicitly identifies him as based in Asheville, North Carolina (checked 2026-12-16).",
+      "age": 14,
+      "players": [
+        3,
+        6
+      ],
+      "minutes": [
+        25,
+        25
+      ],
+      "msrp": 24.99,
+      "sku": "IBCFHD1",
+      "category": "Creative party game using cubes",
+      "status": "published",
+      "product": "https://indieboardsandcards.com/our-games/freehand/",
+      "routes": [],
+      "sources": [
+        "https://gdofnc.herokuapp.com/users/julio-nazario",
+        "https://gdofnc.herokuapp.com/games/freehand",
+        "https://indieboardsandcards.com/our-games/freehand/",
+        "https://www.boardgamebliss.com/collections/card-games/products/freehand",
+        "https://kingcitygames.com/product/freehand/"
+      ],
+      "warning": "Publisher confirms the game and MSRP; a US consumer retailer lists stock, but a title-specific US wholesale distributor route has not been verified. SKU IBCFHD1 comes from an independent retailer listing, not a publisher wholesale price sheet."
+    },
+    {
+      "id": "dulce",
+      "work": "dulce",
+      "name": "Dulce",
+      "designers": [
+        "Julio E. Nazario"
+      ],
+      "publisher": "Stronghold Games",
+      "connection": "designer",
+      "region": "Asheville",
+      "regionBasis": "Julio E. Nazario's GDofNC profile explicitly identifies him as based in Asheville, North Carolina (checked 2026-12-16).",
+      "age": 14,
+      "players": [
+        1,
+        4
+      ],
+      "minutes": [
+        30,
+        30
+      ],
+      "msrp": 39.99,
+      "sku": "SGDLC1",
+      "category": "Confectionery-themed card engine builder",
+      "status": "published",
+      "product": "https://strongholdgames.com/our-games/dulce/",
+      "routes": [],
+      "sources": [
+        "https://gdofnc.herokuapp.com/users/julio-nazario",
+        "https://strongholdgames.com/our-games/dulce/",
+        "https://www.boardgamebliss.com/collections/non-pre-order-products/products/dulce",
+        "https://www.phdgames.com/2022/08/16/psi-september-7-releases/"
+      ],
+      "warning": "Historical US distributor evidence, NOT current inventory: PHD Games' August 16, 2022 PSI release notice offered Dulce (SGDLC1; MSRP $39.99) for September 7, 2022 release and invited preorders through a PHD account manager. No current 2026 distributor stock, retailer account orderability, or replacement-edition availability is verified. This historical code is a lookup reference, not an active wholesale route."
+    },
+    {
+      "id": "dabble",
+      "work": "dabble",
+      "name": "Dabble: The Fast Thinking Word Game",
+      "designers": [
+        "George Weiss",
+        "Jay Vohra"
+      ],
+      "publisher": "INI, LLC",
+      "connection": "publisher-location-unresolved",
+      "region": "Charlotte corporate address (business location unresolved)",
+      "regionBasis": "INI first-party contact page gives corporate address at 1411 Continental Blvd, Charlotte, NC; INI's Faire brand page separately identifies Potomac, MD, matching older Maryland company listings. Current operating headquarters not independently resolved. Designers' location unverified.",
+      "age": 8,
+      "players": [
+        2,
+        4
+      ],
+      "minutes": [
+        30,
+        60
+      ],
+      "msrp": null,
+      "sku": null,
+      "category": "Family word and tile game",
+      "status": "published",
+      "product": "https://inillc.com/products/dabble/",
+      "routes": [
+        {
+          "name": "Faire (Ideas Never Implemented)",
+          "type": "wholesale marketplace, individual Dabble title shown on brand catalog",
+          "url": "https://www.faire.com/brand/b_y8grumsynw",
+          "certainty": "listed"
+        },
+        {
+          "name": "INI Wholesale",
+          "type": "publisher wholesale inquiry",
+          "url": "https://inillc.com/wholesale/",
+          "certainty": "program link; live title availability unverified"
+        }
+      ],
+      "sources": [
+        "https://inillc.com/products/dabble/",
+        "https://inillc.com/contact/",
+        "https://inillc.com/about-us/",
+        "https://inillc.com/wholesale/",
+        "https://inillc.com/wp-content/uploads/2024/04/INI_DABBLE-GAME-RULES.pdf",
+        "https://boardgamegeek.com/boardgamepublisher/3855/ini-llc",
+        "https://www.faire.com/brand/b_y8grumsynw",
+        "https://playmonster.com/category/press-release/page/18/0/page/2/",
+        "https://www.playmonster.com/product/dabble/",
+        "https://static1.squarespace.com/static/651627ccfa75fe1a3a3a7802/t/6994d14a30ab785cc6c8a3b7/1771360586492/PlayMonster_2026_Catalog_LR_compressed.pdf"
+      ],
+      "warning": "INI self-reports a Charlotte corporate address, but its Faire supplier storefront identifies Potomac, Maryland; NC business operations are unresolved. Faire lists Dabble by name for wholesale but does not expose live stock or account prices here. PlayMonster announced a Dabble distribution partnership in February 2025; it is not yet a verified 2026 item-level ordering route. PlayMonster's 2026 trade catalog lists Dabble item 26120, UPC 093514261203, case pack 6; dealer stock and edition equivalence with INI's Faire listing remain unverified.",
+      "alternateRetailProducts": [
+        {
+          "name": "PlayMonster 2026 catalog Dabble",
+          "item": "26120",
+          "upc": "093514261203",
+          "casePack": 6,
+          "dimensionsInches": [
+            10.5,
+            2.5,
+            10.5
+          ],
+          "msrp": 29.99,
+          "url": "https://www.playmonster.com/product/dabble/",
+          "catalogSource": "https://static1.squarespace.com/static/651627ccfa75fe1a3a3a7802/t/6994d14a30ab785cc6c8a3b7/1771360586492/PlayMonster_2026_Catalog_LR_compressed.pdf",
+          "status": "Listed in PlayMonster 2026 family-games trade catalog, pages 16–17; not proof of live stock or direct ordering",
+          "checked": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "a-place-for-all-my-books",
+      "work": "a-place-for-all-my-books",
+      "name": "A Place for All My Books",
+      "designers": [
+        "Alex Cutler",
+        "Mike Mihealsick"
+      ],
+      "publisher": "Smirk \u0026 Dagger",
+      "connection": "designer",
+      "region": "Triangle",
+      "regionBasis": "Both designers are labeled Triangle on the GDofNC game page. This is a chapter connection, not verified current residence for either designer.",
+      "age": 10,
+      "players": [
+        1,
+        4
+      ],
+      "minutes": [
+        40,
+        60
+      ],
+      "msrp": 44.99,
+      "sku": "SND1025",
+      "upc": "894769000407",
+      "category": "Cozy book-collecting strategy",
+      "status": "published",
+      "product": "https://smirkanddagger.com/products/a-place-for-all-my-books-a-cozy-game-of-gathering-organizing-and-admiring-good-books",
+      "routes": [
+        {
+          "name": "ACD Distribution",
+          "type": "distributor product listing",
+          "url": "https://www.acdd.com/a-place-for-all-my-books/",
+          "certainty": "listed"
+        }
+      ],
+      "sources": [
+        "https://gdofnc.herokuapp.com/games/a-place-for-all-my-books",
+        "https://www.acdd.com/a-place-for-all-my-books/",
+        "https://smirkanddagger.com/products/a-place-for-all-my-books-a-cozy-game-of-gathering-organizing-and-admiring-good-books",
+        "https://rules.dized.com/game/yXCjgmokT0ajcRZhTFOAEw/undefined"
+      ],
+      "warning": "ACD lists standard-edition SKU SND1025; MSRP $44.99, 1–4 players, 10+. The game also has distinct deluxe editions. No current ACD stock check is available. Use the publisher MSRP, not prices from unverified reseller domains."
+    },
+    {
+      "id": "boxtop-pinball-haunted-house",
+      "work": "boxtop-pinball-haunted-house",
+      "name": "Boxtop Pinball: Haunted House",
+      "designers": [
+        "Zachary Connelly",
+        "Alex Cutler"
+      ],
+      "publisher": "Pandasaurus Games",
+      "connection": "designer",
+      "region": "Wake Forest / Triangle region",
+      "regionBasis": "GDofNC's published-game list credits Alex Cutler. His GDofNC profile identifies Wake Forest, NC; Zachary Connelly's location not verified. Do not attribute both designers to NC.",
+      "age": 8,
+      "players": [
+        2,
+        4
+      ],
+      "minutes": [
+        15,
+        30
+      ],
+      "msrp": 29.95,
+      "sku": "PANBTPHH",
+      "upc": "850059057070",
+      "category": "Tactile family dexterity / dice-flicking",
+      "status": "publisher sold out",
+      "product": "https://pandasaurusgames.com/products/boxtop-pinball-haunted-house",
+      "routes": [
+        {
+          "name": "Asmodee USA",
+          "type": "US distributor active trade catalog, accessed 2026-12-17; SKU PANBTPHH; 4 per case; listing only, stock unverified",
+          "url": "https://www.asmodeena.com/ActiveCatalog.pdf",
+          "certainty": "listed"
+        },
+        {
+          "name": "Pandasaurus Direct",
+          "type": "publisher wholesale named product page, currently marked sold out",
+          "url": "https://pandasaurusdirect.com/products/boxtop-pinball-haunted-house",
+          "certainty": "listed"
+        }
+      ],
+      "awards": [
+        {
+          "name": "Board Game Quest Awards",
+          "year": 2024,
+          "result": "Nominee",
+          "category": "Most Innovative Game",
+          "source": "https://www.boardgamequest.com/2024-board-game-award-nominees/"
+        }
+      ],
+      "sources": [
+        "https://gdofnc.herokuapp.com/games",
+        "https://gdofnc.herokuapp.com/users/alex-cutler",
+        "https://pandasaurusgames.com/products/boxtop-pinball-haunted-house",
+        "https://www.asmodeena.com/ausa_active-08052026.pdf#page=41",
+        "https://boardgamegeek.com/boardgame/417629/boxtop-pinball-haunted-house",
+        "https://www.boardgamequest.com/2024-board-game-award-nominees/",
+        "https://pandasaurusdirect.com/products/boxtop-pinball-haunted-house",
+        "https://www.asmodeena.com/ActiveCatalog.pdf"
+      ],
+      "warning": "Asmodee USA's August 5, 2026 active trade catalog (p. 41) lists PANBTPHH, UPC 850059057070, 4 units per case, MSRP $29.95. Pandasaurus's consumer store currently advertises a $25 promotional price; that is not a trade price or revised MSRP. Publisher lists 2–4 players while other listings include solo play, so conservative family-facing range is 2–4. Catalog presence is not confirmed December dealer stock or terms. The publisher's direct wholesale product page says Sold out on December 17, 2026, despite its consumer page offering a copy; Asmodee dealer stock is unknown. This title is excluded from automatic starter shelves until actual supplier stock is confirmed. The source route now points to Asmodee's official live Active Catalog rather than an older dated file; search the PDF for SKU PANBTPHH.",
+      "stockEvidence": [
+        {
+          "checked": "2026-12-17",
+          "channel": "Pandasaurus Direct wholesale product page",
+          "url": "https://pandasaurusdirect.com/products/boxtop-pinball-haunted-house",
+          "status": "Sold out"
+        }
+      ]
+    },
+    {
+      "id": "the-wolves",
+      "work": "the-wolves",
+      "name": "The Wolves",
+      "designers": [
+        "Clarence Simpson",
+        "Ashwin Kamath"
+      ],
+      "publisher": "Pandasaurus Games",
+      "connection": "designer",
+      "region": "Triangle chapter",
+      "regionBasis": "GDofNC credits Clarence Simpson and lists his chapter as Triangle; no current residence is inferred. Ashwin Kamath's residence not independently verified.",
+      "age": 14,
+      "players": [
+        2,
+        5
+      ],
+      "minutes": [
+        75,
+        75
+      ],
+      "msrp": 49.95,
+      "sku": "PAN202203",
+      "upc": "850029278658",
+      "category": "Strategic wolf-pack area control",
+      "status": "publisher sold out",
+      "product": "https://pandasaurusgames.com/products/the-wolves",
+      "routes": [
+        {
+          "name": "Asmodee USA",
+          "type": "US distributor active trade catalog, accessed 2026-12-17; SKU PAN202203; 6 per case; listing only, stock unverified",
+          "url": "https://www.asmodeena.com/ActiveCatalog.pdf",
+          "certainty": "listed"
+        }
+      ],
+      "sources": [
+        "https://gdofnc.herokuapp.com/games/the-wolves",
+        "https://gdofnc.herokuapp.com/users/clarence-simpson",
+        "https://pandasaurusgames.com/products/the-wolves",
+        "https://www.asmodeena.com/ausa_active-08052026.pdf#page=41",
+        "https://rolltoreview.com/clarence-simpson-interview/",
+        "https://store.asmodee.com/collections/strategy/products/the-wolves",
+        "https://www.asmodeena.com/ActiveCatalog.pdf"
+      ],
+      "warning": "Asmodee USA's August 5, 2026 active trade catalog (p. 41) lists PAN202203, UPC 850029278658, 6 units per case, MSRP $49.95. Pandasaurus's consumer store currently says 'Out of stock', as does Asmodee's consumer shop; neither status proves Asmodee's wholesale warehouse is out. Marked publisher sold out to keep it off automatic starter shelves until a retailer confirms actual trade availability. The source route now points to Asmodee's official live Active Catalog rather than an older dated file; search the PDF for SKU PAN202203."
+    }
+  ]
+})}).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}).then(data=>{games=data.games||[];$('updated').textContent=data.researchedOn||'unknown';$('inline-updated').textContent=data.researchedOn||'unknown';restoreSharedShelf();render()}).catch(e=>{$('count').textContent='Catalog unavailable';$('results').innerHTML='<div class="empty"><h3>Unable to load catalog</h3><p>Open this app from a web server rather than from a local file, or try again. '+safe(e.message)+'</p></div>'});
+</script>
+</body></html>
