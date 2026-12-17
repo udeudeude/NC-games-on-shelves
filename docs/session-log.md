@@ -146,3 +146,9 @@ Research the eleven *published* Asheville-linked titles missing from the catalog
 1. Verify GitHub Actions checks after these commits. Validate a live hosted site and print experience if hosting is enabled.
 2. Authenticate wholesale ordering routes from the *real* distributor domains for *Ctrl*, *Critter Kitchen*, *Art Society*, and *Dabble*.
 3. Investigate other NC publishers whose **operational headquarters**, unlike disputed postal/corporate locations, are independently established.
+
+### Buyer-facing corrective iteration (same session)
+- Replaced **Tsuro** in the six-title PDF shortlist with **A Place for All My Books**. Tsuro remains in the researched web catalog as a qualified Calliope Games lead, but a postal address with disputed operating location does not support treating it as an unqualified North Carolina-made product in a promotional handout. The replacement has two GDofNC Triangle designers and a game-specific ACD route.
+- Repaired an existing **Allplay supplier filter** omission: Tether's route was named `Allplay`, while the filter only matched `Allplay Wholesale`; the filter now recognizes both.
+- Checked the replacement flyer text with the production font measurements: its title, hook, and lower explanatory line fit their respective layout widths.
+- GitHub Actions identified an obsolete PDF acceptance assertion still requiring `Tsuro`, despite the PDF being successfully generated. Updated the workflow assertion to require `A Place for All My Books`.
