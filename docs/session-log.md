@@ -126,3 +126,23 @@ Research the eleven *published* Asheville-linked titles missing from the catalog
 - Added the item number, barcode, case size and catalog evidence link to the web card, keeping its distinction from the INI Faire listing.
 - Found and repaired an incomplete JavaScript line introduced when adding the related-product card. Strengthened regression check and triggered GitHub Actions verification.
 - **Next:** identify current order placement path for PlayMonster item 26120, confirm publisher geography if possible, and consider independent NC publishers with unambiguous local operations.
+
+## 2026-12-16 — US distributor validation, authenticated supplier links, and one game addition
+
+### Delivered
+- Catalog increased from **27 to 28 products**, with **21 of 105 GDofNC as-listed titles** represented. The corresponding coverage report now lists 84 uncurated leads (61 published, 23 upcoming).
+- Added **A Place for All My Books**, a GDofNC Triangle design by Alex Cutler and Mike Mihealsick, with [ACD's specific SND1025 product page](https://www.acdd.com/a-place-for-all-my-books/), publisher standard-edition price $44.99, official age and player details, and explicit warning about deluxe variants.
+- Found a **dated Asmodee USA active catalog** on an official Asmodee domain (issued May 28, 2026), with US distributor listings for **Chomp (GMECH, case 24)** and **A Message From the Stars (GME-MFS, case 12)**. Added their specific catalog-backed paths, not assertions of current warehouse stock. Chomp consumer checkout currently reports unavailable in the contiguous US; this does not settle distributor inventory.
+- Added **Asmodee USA** to the retailer website's ordering-channel filter, with regression assertions covering the three new/updated product routes and product identities.
+- **Safety finding:** A lookalike `gtsdistribution[.]store` website purported to be GTS Distribution but advertised payment by cryptocurrency/wire transfer, demanded identity verification, and gave contact details different from the established [GTS company site](https://www.gtsdistribution.com/). Domain registration appears recent. Its affiliation could not be authenticated. **Do not send buyers there.** Corrected an older research link and established a domain-authentication rule before further wholesale links are added.
+- Recorded [complete evidence and qualification](../research/2026-12-16-us-distribution-verification-and-domain-safety.md). Captured [ACD's Critter Kitchen: À La Cart preorder listing](https://www.acdd.com/critter-kitchen-a-la-cart-expansion/) as a lead but did not present the expansion as an orderable standalone game.
+
+### Adversarial revision
+1. **Buyer:** Real product-level route and correct standard edition are more actionable than publisher name alone. Added ACD product link and catalog-backed US Asmodee records.
+2. **Reader:** A publicly posted stock number from a lookalike site would be tempting but may be dangerous. Excluded all its asserted pricing and stock from the catalog and removed the link from previous research.
+3. **Wholesale specialist:** Explicitly dated Asmodee trade data, separated listing from stock, confirmed manufacturer UPC/SKU, and safeguarded against adding unverified vendor domains.
+
+### Next highest-value action
+1. Verify GitHub Actions checks after these commits. Validate a live hosted site and print experience if hosting is enabled.
+2. Authenticate wholesale ordering routes from the *real* distributor domains for *Ctrl*, *Critter Kitchen*, *Art Society*, and *Dabble*.
+3. Investigate other NC publishers whose **operational headquarters**, unlike disputed postal/corporate locations, are independently established.
