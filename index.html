@@ -74,7 +74,7 @@ function routeMatch(g,choice){
  if(choice==="none")return !hasTitleListing(g);
  if(choice==="acd")return g.routes.some(r=>r.name==="ACD Distribution");
  if(choice==="asmodee")return g.routes.some(r=>r.name==="Asmodee USA");
- if(choice==="allplay")return g.routes.some(r=>r.name==="Allplay Wholesale");
+ if(choice==="allplay")return g.routes.some(r=>r.name==="Allplay Wholesale" || r.name==="Allplay");
  if(choice==="pandasaurus")return g.routes.some(r=>r.name==="Pandasaurus Direct");
  if(choice==="faire")return g.routes.some(r=>r.name.toLowerCase().includes("faire"));
  if(choice==="publisher")return g.routes.some(r=>r.type.toLowerCase().includes("publisher"));
