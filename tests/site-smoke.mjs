@@ -125,6 +125,17 @@ assert.equal(shared.origin, 'https://example.org');
 assert.equal(shared.hash, '#catalog');
 assert.deepEqual(shared.searchParams.get('shelf').split(','), ['bullseye', 'tsuro']);
 assert.match(getElement('shareStatus').textContent, /copied/);
+// Clipboard denial is ordinary on older Safari / restricted browser contexts.
+context.navigator.clipboard.writeText = async () => { throw new Error('clipboard denied'); };
+handlers.get('share:click')();
+await new Promise(resolve => setImmediate(resolve));
+assert.match(getElement('shareStatus').textContent, /Automatic copying was blocked/);
+assert.equal(getElement('shareLink').value, sharedLink, 'Denied clipboard must retain the manual link');
+context.navigator.clipboard = undefined;
+handlers.get('share:click')();
+await new Promise(resolve => setImmediate(resolve));
+assert.match(getElement('shareStatus').textContent, /Select and copy this link/);
+assert.equal(getElement('shareResult').hidden, false);
 context.window.location.href = 'https://example.org/NC-games-on-shelves/?shelf=sky-5,tsuro,unknown-id,tsuro';
 vm.runInNewContext('chosen.clear(); restoreSharedShelf()', context);
 assert.deepEqual([...vm.runInNewContext('chosen', context)], ['sky-5', 'tsuro']);
