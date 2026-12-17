@@ -183,3 +183,23 @@ Research the eleven *published* Asheville-linked titles missing from the catalog
 - [Verification run 49976394127](https://github.com/udeudeude/NC-games-on-shelves/actions/runs/49976394127) also passed after the catalog-source update. The final documentation commits may trigger further checks.
 
 **Next task:** Public hosting configuration and verification on an actual browser, then independently authenticated title-level US retailer ordering for Asheville games. Do not add repeated speculative distributor searches or trust `gtsdistribution.store` without verification from the established distributor's official organization.
+
+## 2026-12-17 — Practical procurement export and authenticated Asheville-area retailer route
+
+### Implemented
+- Added **Download buyer list (CSV)** to the selected-games workflow. Exports one row per supplier lead for each selected edition, keeps the selected set even while hidden by filters, and carries title, designer, publisher, locality, age, price, game SKU, link, evidence class, edition dependency, and cautions. An unverified game gets a conspicuous 'No verified wholesale route' row. This is a research worksheet, not a purchase order or a claim of current stock.
+- Added spreadsheet formula-injection protection and a UTF-8 byte-order mark; expanded the executed JavaScript smoke test to verify export of hidden selections, per-route rows, and maliciously prefixed cells.
+- The first test attempt failed because `Blob.text()` strips the encoding mark on decode. Corrected the check to inspect actual raw bytes; production export behavior was not the cause.
+- Rechecked Runaway Parade's [official retailer page](https://www.runawayparade.com/retailers) and replaced Smug Owls' generic Faire entrypoint with its [first-party referred Faire address](https://runawayparadegames.faire.com/). Classified the publisher's retailer inquiry as an inquiry rather than a guaranteed listing or stock.
+- Captured a [specific ACD preorder lead](https://www.acdd.com/critter-kitchen-a-la-cart-expansion/) for **Critter Kitchen: À La Cart** (CA05ALACEN; $28 suggested retail; order-by date November 3, 2026), while **not** mistaking it for the base game or present inventory.
+- Wrote [source-dated research and pilot plan](../research/2026-12-17-buyer-export-and-retailer-pilot.md), including The Wyvern's Tale as a potential demonstration test venue; no outreach conducted.
+
+### Adversarial review
+1. Buyer: Printing product cards alone did not produce a supplier research worksheet. The CSV includes vendor lead rows and product codes and explicitly distinguishes unknown wholesale routes.
+2. Reader: Supplier links were easy to over-interpret as stock. Added caveats to both the interface and export; corrected the Smug Owls program-level listing certainty.
+3. Specialist: Exported CSV may be evaluated as formulas in spreadsheet software. Hardened cell escaping and added execution tests; interpreted the ACD expansion's passed preorder cutoff conservatively.
+
+### Remaining
+- Verify the latest GitHub Actions run after changes. No real-device Safari spreadsheet import test has been performed.
+- Public Pages site is still not verified enabled; connected GitHub tools cannot change Pages repository settings.
+- Prioritize current title-specific US wholesale paths for Asheville-designed games; pilot the buyer workflow with willing retailers after site deployment.
