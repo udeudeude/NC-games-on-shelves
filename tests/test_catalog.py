@@ -215,6 +215,32 @@ class CatalogTests(unittest.TestCase):
         self.assertIn("Barcode / UPC", html)
         self.assertIn("g.upc??'Unverified'", html)
 
+    def test_calliope_edition_specific_wholesale_codes(self):
+        by_id = {g["id"]: g for g in GAMES}
+        red, purple = by_id["roll-for-it-red"], by_id["roll-for-it-purple"]
+        self.assertEqual((red["work"], purple["work"]), ("roll-for-it", "roll-for-it"))
+        self.assertEqual((red["sku"], purple["sku"]), ("CLP123", "CLP125"))
+        for game, suffix, publisher_code in (
+            (red, "p_5awfundstr", "CLP123Red"),
+            (purple, "p_6b8kdywpkf", "CLP125Purple"),
+        ):
+            self.assertEqual(game["connection"], "publisher-postal",
+                             "A Spindale postbox is not a verified NC headquarters")
+            self.assertEqual(game["players"], [2, 4],
+                             "Each standalone edition is for up to four, not eight")
+            self.assertTrue(any(r["certainty"] == "listed" and r["url"].endswith(suffix)
+                                for r in game["routes"]))
+            self.assertIn(publisher_code, game["warning"])
+            self.assertIn("Faire", game["sources"][1])
+        self.assertEqual(by_id["tsuro-anniversary"]["work"], by_id["tsuro"]["work"])
+
+    def test_catalog_review_date_not_hard_coded(self):
+        html = (ROOT / "index.html").read_text(encoding="utf-8")
+        self.assertIn('id="inline-updated"', html)
+        self.assertIn("'inline-updated').textContent=data.researchedOn", html)
+        self.assertNotIn("Research checked December 16, 2026.", html)
+        self.assertEqual(CATALOG["researchedOn"], "2026-12-17")
+
     def test_shareable_shelf_links_and_clipboard_fallback(self):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
         for text in ('id="share"', 'id="shareLink"', 'restoreSharedShelf();render()',
