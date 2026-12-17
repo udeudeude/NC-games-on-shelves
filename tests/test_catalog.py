@@ -215,6 +215,13 @@ class CatalogTests(unittest.TestCase):
         self.assertIn("Barcode / UPC", html)
         self.assertIn("g.upc??'Unverified'", html)
 
+    def test_shareable_shelf_links_and_clipboard_fallback(self):
+        html = (ROOT / "index.html").read_text(encoding="utf-8")
+        for text in ('id="share"', 'id="shareLink"', 'restoreSharedShelf();render()',
+                     'allowed.has(id)', 'clearShareResult();render()',
+                     'current supplier inventory', 'Automatic copying was blocked'):
+            self.assertIn(text, html)
+
     def test_origins_award_uses_academy_primary_document(self):
         smug = next(g for g in GAMES if g["id"] == "smug-owls")
         origins = next(a for a in smug["awards"] if a["name"] == "Origins Awards")

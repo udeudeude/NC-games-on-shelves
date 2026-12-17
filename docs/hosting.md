@@ -22,10 +22,11 @@ The [one-page retailer PDF](https://raw.githubusercontent.com/udeudeude/NC-games
 2. Search for *Sky 5* and select it. Filter to ACD Distribution; it should remain.
 3. Select *Tsuro* using the unfiltered view, then filter to ACD. *Tsuro* should disappear from the catalog view but remain in the saved shortlist; **Print selected games** must include it.
 4. While *Tsuro* is selected but hidden by the ACD filter, choose **Download buyer list (CSV)**. Open the file in a spreadsheet and verify it contains *Tsuro*, each of its documented supplier leads, and the caveat about Calliope's unresolved North Carolina location, but not the unselected ACD games. Treat it as a research sheet, not an order.
-5. Cancel/finish printing and confirm the original filter view returns.
-6. Open the **View one-page retailer PDF** link; confirm it displays the six-title, single-page handout without logging in to GitHub.
-7. Verify that supplier links go to authentic domains and open the expected product or supplier page. Never enter dealer credentials via a domain that has not been independently authenticated.
-8. Do not mistake a successful app smoke test or a title-specific wholesale listing for validated live distributor inventory.
+5. Select two titles, choose **Copy shelf link**, open it in another tab or device and confirm the exact two selections reappear. When the clipboard is blocked, manually select and copy the visible link. It contains public catalog IDs, not private dealer data.
+6. Cancel/finish printing and confirm the original filter view returns.
+7. Open the **View one-page retailer PDF** link; confirm it displays the six-title, single-page handout without logging in to GitHub.
+8. Verify that supplier links go to authentic domains and open the expected product or supplier page. Never enter dealer credentials via a domain that has not been independently authenticated.
+9. Do not mistake a successful app smoke test or a title-specific wholesale listing for validated live distributor inventory.
 
 ## Automated checks
 

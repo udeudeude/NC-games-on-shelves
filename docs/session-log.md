@@ -267,3 +267,20 @@ Verify the GitHub Actions result; publish the actual Pages site once repository 
 - Added product-specific regression tests, executed export assertions, and [dated commercial evidence](../research/2026-12-17-asheville-named-wholesale.md).
 
 **Next:** Inspect CI and public flyer freshness, then seek current authenticated US distribution for Asheville-resident designs *Ctrl*, *Freehand*, and *Dulce*; enable Pages and run real browser retailer checks.
+
+
+## 2026-12-17 — Shareable buyer shelves and publisher preorder verification
+
+### Delivered
+- Added **Copy shelf link** beside existing print and buyer export controls. A recipient can open the link to restore exactly the chosen public game IDs, including games hidden by their current filters. Invalid and duplicate identifiers are ignored. No buyer account or private data appears in the URL.
+- Added a visible select-and-copy fallback for browsers that restrict the clipboard. Stale links are hidden when selections change, a starter shelf is rebuilt or selections are cleared. Updated automated JavaScript execution tests, static tests, and the GitHub Pages/Safari acceptance checklist.
+- Rechecked the independent North Carolina publisher How to Steam Broccoli: [September 2026 publisher preorder notice](https://www.howtosteambroccoli.com/) versus [Allplay's December 17 Alpha Team product page](https://www.allplay.com/board-games/alpha-team-mechanized-battle-force-go%21). The latter explicitly states unavailable for the contiguous United States and lacks public trade code/case data. Documented why this upcoming title remains a lead rather than a commercial catalog record in [research note](../research/2026-12-17-alpha-team-preorder-check.md).
+- Rechecked the expected public Pages URL; it is not confirmed accessible. Shared links require public site hosting before retailers outside the development environment can use them.
+
+### Hostile review and corrections
+1. **Buyer:** Passing a buyer CSV between colleagues loses the convenient interactive catalog. The shared shelf link restores selection and filters remain separate.
+2. **Reader:** Clipboard support can fail in Safari, so the link is displayed for manual copying with an explanatory status.
+3. **Wholesale specialist:** Stale IDs cannot be treated as new products, and consumer preorders must not become stock or US wholesale claims.
+
+### Next
+Enable and verify GitHub Pages, test a shared shortlist on actual mobile Safari, and pursue an authenticated live US purchase route for Asheville-resident designer Julio E. Nazario's *Ctrl*, *Freehand*, or *Dulce*, emphasizing case and trade identifiers.

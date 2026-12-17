@@ -26,6 +26,7 @@ let printed = 0;
 let exportedBlob = null;
 let exportClicks = 0;
 let exportedName = '';
+let sharedLink = '';
 const windowEvents = {};
 const fakeAnchor = {
   click: () => { exportClicks += 1; exportedName = fakeAnchor.download; },
@@ -39,12 +40,14 @@ const context = {
     body: fakeBody,
   },
   Blob,
-  URL: {
+  URL: Object.assign(URL, {
     createObjectURL: blob => { exportedBlob = blob; return 'blob:mock'; },
     revokeObjectURL: () => {},
-  },
+  }),
+  navigator: { clipboard: { writeText: async link => { sharedLink = link; } } },
   setTimeout: () => {},
   window: {
+    location: { href: 'https://example.org/NC-games-on-shelves/' },
     addEventListener: (event, fn) => { windowEvents[event] = fn; },
     print: () => { printed += 1; },
   },
@@ -112,6 +115,28 @@ assert.match(bullseyeCsv, /TFC50000/);
 assert.match(bullseyeCsv, /850037822331/);
 assert.match(bullseyeCsv, /Faire \(25th Century Games\)/);
 
+// Share the exact shortlist with a colleague, then restore only valid, deduplicated IDs.
+handlers.get('share:click')();
+await new Promise(resolve => setImmediate(resolve));
+assert.equal(getElement('shareResult').hidden, false);
+assert.equal(getElement('shareLink').value, sharedLink);
+const shared = new URL(sharedLink);
+assert.equal(shared.origin, 'https://example.org');
+assert.equal(shared.hash, '#catalog');
+assert.deepEqual(shared.searchParams.get('shelf').split(','), ['bullseye', 'tsuro']);
+assert.match(getElement('shareStatus').textContent, /copied/);
+context.window.location.href = 'https://example.org/NC-games-on-shelves/?shelf=sky-5,tsuro,unknown-id,tsuro';
+vm.runInNewContext('chosen.clear(); restoreSharedShelf()', context);
+assert.deepEqual([...vm.runInNewContext('chosen', context)], ['sky-5', 'tsuro']);
+assert.match(getElement('shelf-message').textContent, /Restored 2 games/);
+context.window.location.href = 'https://example.org/NC-games-on-shelves/?shelf=not-a-real-product';
+vm.runInNewContext('chosen.clear(); restoreSharedShelf()', context);
+assert.equal([...vm.runInNewContext('chosen', context)].length, 0);
+assert.match(getElement('shelf-message').textContent, /No catalog titles matched/);
+context.window.location.href = 'https://example.org/NC-games-on-shelves/';
+vm.runInNewContext('chosen.add("tsuro")', context);
+handlers.get('clear:click')();
+assert.equal(getElement('shareResult').hidden, true, 'Old links must be hidden after a change');
 // A buyer can build a conservative supplier-listed shelf from actual filters.
 handlers.get('reset:click')();
 handlers.get('starterShelf:click')();
@@ -153,4 +178,4 @@ assert.equal(getElement('shortlist').hidden, true);
 handlers.get('reset:click')();
 assert.equal(getElement('route').value, 'all');
 assert.match(result.innerHTML, /data-id="tsuro"/);
-console.log('Retailer app smoke test: render, filter, select, print, export, CSV injection safety, supplier-aware starter shelf, restore and reset passed');
+console.log('Retailer app smoke test (including shared shelf links): render, filter, select, print, export, CSV injection safety, supplier-aware starter shelf, restore and reset passed');
