@@ -5,8 +5,8 @@ Generated from [the as-listed GDofNC roster](gdofnc-published-upcoming.tsv) and 
 **Important:** GDofNC's published/upcoming classifications are not current-stock or distributor confirmations. Rows may be expansions or editions rather than standalone retail products. The roster lists only designers shown on GDofNC's index and is not exhaustive of all co-designers.
 
 - Discovery entries from GDofNC: **105** (81 published, 24 upcoming as listed).
-- Direct title matches already in curated catalog: **21**.
-- Uncurated leads: **84** (61 published, 23 upcoming as listed).
+- Direct title matches already in curated catalog: **23**.
+- Uncurated leads: **82** (59 published, 23 upcoming as listed).
 
 A title match is **not** equivalent to commercial verification; the curated catalog can also contain independent North Carolina publishers and multiple editions of one work.
 
@@ -36,9 +36,6 @@ The Librarians: Adventure Card Game, The Librarians: Jenkins Character Pack, The
 
 ### Grand Gamers Guild (3)
 Aldabas: Doors of Cartagena, Tír na nÓg, Tír na nÓg: Blessings and Burdens.
-
-### Pandasaurus Games (3)
-Boxtop Pinball: Haunted House, Don't Skip Leg Day, The Wolves.
 
 ### Rock Manor Games (3)
 Merchants of Magick, Merchants of Magick: Dangerous Business, Merchants of Magick: Draught of the Dragons.
@@ -132,6 +129,9 @@ Stoner Parking Lot.
 
 ### Nerdy Nuts, LLC (1)
 Peanut Butter Belly Time.
+
+### Pandasaurus Games (1)
+Don't Skip Leg Day.
 
 ### Phase Shift Games (1)
 Widget’s Workshop.
