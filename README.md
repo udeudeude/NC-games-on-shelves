@@ -4,7 +4,7 @@ A research-backed initiative to help stores stock tabletop games by North Caroli
 
 ## First working version (December 16, 2026)
 
-- [Retailer catalog prototype](index.html) with title/designer/publisher search, geography, age, supplier filters including Pandasaurus Direct, awards, sourcing links, and print shortlist. The static app reads [28 sourced products](data/catalog.json).
+- [Retailer catalog prototype](index.html) with title/designer/publisher search, geography, age, supplier filters including Pandasaurus Direct, awards, sourcing links, a print shortlist, and a **downloadable buyer CSV** of selected products and their documented supplier leads. The CSV explicitly preserves uncertain availability, product codes, and inquiry-versus-listing distinctions. The static app reads [28 sourced products](data/catalog.json).
 - [One-page retailer handout generator](scripts/build_flyer.py), producing a six-game PDF from the same catalog.
 - [PDF download from the latest GitHub Actions run](actions/workflows/verify.yml). The successful workflow builds the PDF as a downloadable artifact; it is not yet checked into the repository as a binary.
 - [Evidence notebook](research/2026-12-16-commercial-leads.md) and [research method](docs/research-method.md).
@@ -46,3 +46,8 @@ Published is not necessarily in print; wholesale-listed is not necessarily in st
 The present catalog is **a researched starter set, not a comprehensive, live-stock database**. No designer contact details are exposed without consent.
 
 See [project plan](docs/plan.md), [session log](docs/session-log.md), and [research standards](docs/research-method.md).
+
+## December 17 buyer procurement improvement
+
+- Export selected games as a spreadsheet-ready CSV with separate supplier leads and caveats, even if selected products are hidden under current filters; this is **not** a purchase order or a live inventory report.
+- [Current supplier research](research/2026-12-17-buyer-export-and-retailer-pilot.md) now authenticates Runaway Parade's Faire referral directly from its own retailer page and records the separate ACD preorder lead for the *Critter Kitchen: À La Cart* expansion without claiming base-game or current stock availability.
