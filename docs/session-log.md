@@ -332,3 +332,21 @@ Enable and verify GitHub Pages, test a shared shortlist on actual mobile Safari,
 - Confirm GitHub Pages actual publication and test the hosted site on Safari. Public PDF is already available without Pages.
 
 **Verification outcome:** [GitHub Actions run 50033086575](https://github.com/udeudeude/NC-games-on-shelves/actions/runs/50033086575) completed successfully after the final research/log updates. Both the `validate` job (catalog unit tests, live JavaScript interaction smoke test, coverage regeneration check, JavaScript syntax and reproducible single-page PDF build) and the `publish-flyer` job passed. All 31 catalog records and the 23/105 discovery coverage are committed. GitHub Pages and account-specific trade stock are **not** validated by these tests.
+
+## 2026-12-17 — Asmodee US reverse-match, price/credit correction, and guarded shelf
+
+### Delivered
+- Read the live plan, research rules, session log, app, tests and 31-product catalog. Selected a distributor-first pass instead of repeating inconclusive attempts to discover US wholesale channels for `Ctrl`, `Freehand` and `Dulce`.
+- Inspected Asmodee's [official specialty-retailer website](https://www.asmodeena.com/) and its [current-linked active US catalog](https://www.asmodeena.com/ActiveCatalog.pdf). Matched three **already cataloged** North Carolina-designed titles to named supplier-level records: **Critter Kitchen** (CA05-GAMS-EN, UPC 5905965251168, MSRP $44.99, case 5); **Sandcastles** (PANSANDCORE, UPC 850059057483, catalog MSRP $24.95, case 6); **Beasts** (PANBEASTCORE, UPC 850059057346, MSRP $17.95, case 6). Corroborated editions and codes with named Asmodee store pages and publisher sources. The live catalog's extracted text and screenshot dates were inconsistent, so documented access date rather than claiming immutable file dating. [Research and source comparisons](../research/2026-12-17-asmodee-current-trade-gaps.md).
+- Fixed **Critter Kitchen** authorship: the [original publisher](https://cardboardalchemy.com/critter-kitchen/) credits **Alex Cutler and Peter C. Hayward**. Only Cutler's Wake Forest connection is established. Corrected distributor standard-edition code, UPC, MSRP and distinction between Cardboard Alchemy and Lucky Duck's US trade studio.
+- Fixed **Sandcastles** retail-pricing risk: the distributor catalog MSRP $24.95 differs from [Pandasaurus's $19.95 consumer offer](https://pandasaurusgames.com/products/sandcastles). Did not infer trade cost or live stock. Retained Pandasaurus Direct's conflicting wholesale snapshots and **Beasts**' publisher-sold-out status.
+- Recorded **Critter Kitchen's consumer-channel unavailability** (Asmodee consumer sold out; Allplay not available in contiguous US), explicitly distinguished from warehouse inventory. Its verified distributor lead is searchable and exported, but the one-click starter shelf excludes it. The catalog still holds **31 product records** and **23 of 105** GDofNC roster leads.
+- Added executable catalog and browser-smoke regression assertions for codes, case quantities, updated author credits, supplier filtering, stock-warning guardrails and per-title pricing.
+
+### Adversarial review and corrections
+1. **Buyer:** Existing entries lacking US distributor routes were less actionable; source-matched case information and trade codes now permit direct dealer-account questions. Exposed price discrepancy to prevent margin assumptions.
+2. **Reader:** A one-designer Critter Kitchen credit misstated authorship and North Carolina attribution. Restored Peter C. Hayward and qualified geography.
+3. **Wholesale specialist:** Consumer out-of-stock statuses must not be represented as wholesale on-hand. Dated the observations, preserved the conflict, kept risky items out of one-click ordering suggestions and separated producer from trade studio.
+
+### Next highest-value task
+Confirm real US account-specific stock and pricing for CA05-GAMS-EN, PANSANDCORE and PANBEASTCORE and for previously matched Boxtop/Wolves; separately identify an authenticated US path for Asheville-based Julio E. Nazario's `Ctrl`, `Freehand` or `Dulce`. Public GitHub Pages remains unverified. Use a real retail buyer/Safari pilot after hosting is established. Do not conflate catalog visibility with an order.
