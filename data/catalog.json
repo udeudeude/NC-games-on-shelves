@@ -923,7 +923,7 @@
       "category": "Riddle party-game expansion",
       "status": "published",
       "requiresBaseGame": "Smug Owls",
-      "product": "https://www.runawayparade.com/shop/p/smug-owls-pompous-owls-expansion-pack",
+      "product": "https://www.runawayparade.com/shop/p/smug-owls-card-game-pompous-owls-expansion",
       "routes": [
         {
           "name": "Runaway Parade Retailers",
@@ -943,7 +943,8 @@
         "https://gdofnc.herokuapp.com/users/michael-belsole-iii",
         "https://www.runawayparade.com/shop/p/smug-owls-card-game-expansion-family-friendly-pack",
         "https://www.runawayparade.com/retailers",
-        "https://external.faire.com/brand/b_eds28822xu"
+        "https://external.faire.com/brand/b_eds28822xu",
+        "https://www.runawayparade.com/shop/p/smug-owls-card-game-pompous-owls-expansion"
       ],
       "warning": "Expansion only: requires Smug Owls base game. Age, players and duration inherit the base game's specifications. Publisher offers individual packs to consumers; separate wholesale pack availability requires confirmation."
     },
@@ -973,7 +974,7 @@
       "category": "Riddle party-game expansion",
       "status": "published",
       "requiresBaseGame": "Smug Owls",
-      "product": "https://www.runawayparade.com/shop/p/smug-owls-poser-owls-expansion-pack",
+      "product": "https://www.runawayparade.com/shop/p/smug-owls-card-game-poser-owls-expansion",
       "routes": [
         {
           "name": "Runaway Parade Retailers",
@@ -993,7 +994,8 @@
         "https://gdofnc.herokuapp.com/users/michael-belsole-iii",
         "https://www.runawayparade.com/shop/p/smug-owls-card-game-expansion-family-friendly-pack",
         "https://www.runawayparade.com/retailers",
-        "https://external.faire.com/brand/b_eds28822xu"
+        "https://external.faire.com/brand/b_eds28822xu",
+        "https://www.runawayparade.com/shop/p/smug-owls-card-game-poser-owls-expansion"
       ],
       "warning": "Expansion only: requires Smug Owls base game. Age, players and duration inherit the base game's specifications. Publisher offers individual packs to consumers; separate wholesale pack availability requires confirmation."
     }
