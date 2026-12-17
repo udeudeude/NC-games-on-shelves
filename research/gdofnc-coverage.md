@@ -28,9 +28,6 @@ Based on GDofNC profiles for [Mike Belsole](https://gdofnc.herokuapp.com/users/m
 
 Publisher names are **as listed**, not verified current contractual relationships. Follow each title to the original publisher and a distributor's specific item listing before adding a purchasing route.
 
-### Pandasaurus Games (3)
-Boxtop Pinball: Haunted House, Don't Skip Leg Day, The Wolves.
-
 ### Button Shy (3)
 Championland: Track & Field, Kintsugi, Pickpockets.
 
@@ -39,6 +36,9 @@ The Librarians: Adventure Card Game, The Librarians: Jenkins Character Pack, The
 
 ### Grand Gamers Guild (3)
 Aldabas: Doors of Cartagena, Tír na nÓg, Tír na nÓg: Blessings and Burdens.
+
+### Pandasaurus Games (3)
+Boxtop Pinball: Haunted House, Don't Skip Leg Day, The Wolves.
 
 ### Rock Manor Games (3)
 Merchants of Magick, Merchants of Magick: Dangerous Business, Merchants of Magick: Draught of the Dragons.
