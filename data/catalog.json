@@ -1150,9 +1150,20 @@
         "https://inillc.com/wp-content/uploads/2024/04/INI_DABBLE-GAME-RULES.pdf",
         "https://boardgamegeek.com/boardgamepublisher/3855/ini-llc",
         "https://www.faire.com/brand/b_y8grumsynw",
-        "https://playmonster.com/category/press-release/page/18/0/page/2/"
+        "https://playmonster.com/category/press-release/page/18/0/page/2/",
+        "https://www.playmonster.com/product/dabble/"
       ],
-      "warning": "INI self-reports a Charlotte corporate address, but its Faire supplier storefront identifies Potomac, Maryland; NC business operations are unresolved. Faire lists Dabble by name for wholesale but does not expose live stock or account prices here. PlayMonster announced a Dabble distribution partnership in February 2025; it is not yet a verified 2026 item-level ordering route."
+      "warning": "INI self-reports a Charlotte corporate address, but its Faire supplier storefront identifies Potomac, Maryland; NC business operations are unresolved. Faire lists Dabble by name for wholesale but does not expose live stock or account prices here. PlayMonster announced a Dabble distribution partnership in February 2025; it is not yet a verified 2026 item-level ordering route. PlayMonster currently publishes a Dabble product page (item 26120, MSRP $29.99); this product's edition and wholesale stock must not be assumed identical to the INI Faire listing.",
+      "alternateRetailProducts": [
+        {
+          "name": "PlayMonster-distributed Dabble product",
+          "item": "26120",
+          "msrp": 29.99,
+          "url": "https://www.playmonster.com/product/dabble/",
+          "status": "First-party retail product page, not confirmed wholesale stock",
+          "checked": "2026-12-16"
+        }
+      ]
     }
   ]
 }
