@@ -998,6 +998,108 @@
         "https://www.runawayparade.com/shop/p/smug-owls-card-game-poser-owls-expansion"
       ],
       "warning": "Expansion only: requires Smug Owls base game. Age, players and duration inherit the base game's specifications. Publisher offers individual packs to consumers; separate wholesale pack availability requires confirmation."
+    },
+    {
+      "id": "ctrl",
+      "work": "ctrl",
+      "name": "Ctrl",
+      "designers": [
+        "Julio E. Nazario"
+      ],
+      "publisher": "Pandasaurus Games",
+      "connection": "designer",
+      "region": "Asheville",
+      "regionBasis": "Julio E. Nazario's GDofNC profile explicitly identifies him as based in Asheville, North Carolina (checked 2026-12-16).",
+      "age": 7,
+      "players": [
+        2,
+        4
+      ],
+      "minutes": [
+        15,
+        30
+      ],
+      "msrp": null,
+      "sku": "PAN202007",
+      "category": "Tactile three-dimensional area control",
+      "status": "published",
+      "product": "https://shop.asmodee.ca/en/pandasaurus-games-canadian-exclusive/pan202007",
+      "routes": [],
+      "sources": [
+        "https://gdofnc.herokuapp.com/users/julio-nazario",
+        "https://shop.asmodee.ca/en/pandasaurus-games-canadian-exclusive/pan202007",
+        "https://pandasaurusdirect.com/pages/catalog",
+        "https://pandasaurusgames.com/pages/media-kits"
+      ],
+      "warning": "Asmodee Canada lists Ctrl (PAN202007, case pack 6), but this is explicitly a CANADIAN catalog, not a verified US ordering route. Ctrl does not appear on the Pandasaurus Direct US wholesale export checked 2026-12-16. Verify an eligible US wholesale channel before recommending orders."
+    },
+    {
+      "id": "freehand",
+      "work": "freehand",
+      "name": "Freehand",
+      "designers": [
+        "Julio E. Nazario"
+      ],
+      "publisher": "Indie Boards & Cards",
+      "connection": "designer",
+      "region": "Asheville",
+      "regionBasis": "Julio E. Nazario's GDofNC profile explicitly identifies him as based in Asheville, North Carolina (checked 2026-12-16).",
+      "age": 14,
+      "players": [
+        3,
+        6
+      ],
+      "minutes": [
+        25,
+        25
+      ],
+      "msrp": 24.99,
+      "sku": "IBCFHD1",
+      "category": "Creative party game using cubes",
+      "status": "published",
+      "product": "https://indieboardsandcards.com/our-games/freehand/",
+      "routes": [],
+      "sources": [
+        "https://gdofnc.herokuapp.com/users/julio-nazario",
+        "https://gdofnc.herokuapp.com/games/freehand",
+        "https://indieboardsandcards.com/our-games/freehand/",
+        "https://www.boardgamebliss.com/collections/card-games/products/freehand",
+        "https://kingcitygames.com/product/freehand/"
+      ],
+      "warning": "Publisher confirms the game and MSRP; a US consumer retailer lists stock, but a title-specific US wholesale distributor route has not been verified. SKU IBCFHD1 comes from an independent retailer listing, not a publisher wholesale price sheet."
+    },
+    {
+      "id": "dulce",
+      "work": "dulce",
+      "name": "Dulce",
+      "designers": [
+        "Julio E. Nazario"
+      ],
+      "publisher": "Stronghold Games",
+      "connection": "designer",
+      "region": "Asheville",
+      "regionBasis": "Julio E. Nazario's GDofNC profile explicitly identifies him as based in Asheville, North Carolina (checked 2026-12-16).",
+      "age": 14,
+      "players": [
+        1,
+        4
+      ],
+      "minutes": [
+        30,
+        30
+      ],
+      "msrp": 39.99,
+      "sku": "SGDLC1",
+      "category": "Confectionery-themed card engine builder",
+      "status": "published",
+      "product": "https://strongholdgames.com/our-games/dulce/",
+      "routes": [],
+      "sources": [
+        "https://gdofnc.herokuapp.com/users/julio-nazario",
+        "https://strongholdgames.com/our-games/dulce/",
+        "https://www.boardgamebliss.com/collections/non-pre-order-products/products/dulce"
+      ],
+      "warning": "Publisher confirms release and suggested retail price, but no title-specific US wholesale listing was established. SKU SGDLC1 appears at an independent Canadian retailer and is not a confirmed US distributor code."
     }
   ]
 }
