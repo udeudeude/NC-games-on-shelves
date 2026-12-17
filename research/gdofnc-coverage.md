@@ -5,8 +5,8 @@ Generated from [the as-listed GDofNC roster](gdofnc-published-upcoming.tsv) and 
 **Important:** GDofNC's published/upcoming classifications are not current-stock or distributor confirmations. Rows may be expansions or editions rather than standalone retail products. The roster lists only designers shown on GDofNC's index and is not exhaustive of all co-designers.
 
 - Discovery entries from GDofNC: **105** (81 published, 24 upcoming as listed).
-- Direct title matches already in curated catalog: **17**.
-- Uncurated leads: **88** (65 published, 23 upcoming as listed).
+- Direct title matches already in curated catalog: **20**.
+- Uncurated leads: **85** (62 published, 23 upcoming as listed).
 
 A title match is **not** equivalent to commercial verification; the curated catalog can also contain independent North Carolina publishers and multiple editions of one work.
 
@@ -17,10 +17,7 @@ Based on GDofNC profiles for [Mike Belsole](https://gdofnc.herokuapp.com/users/m
 | Title | Stage as listed | Designer(s) | Publisher as listed |
 | --- | --- | --- | --- |
 | Championland: Track & Field | published | Julio E. Nazario | Button Shy |
-| Ctrl | published | Julio E. Nazario | Pandasaurus Games |
-| Dulce | published | Julio E. Nazario | Stronghold Games |
 | Flick or Treat | published | Julio E. Nazario | Self-Published |
-| Freehand | published | Julio E. Nazario | Indie Boards & Cards |
 | Ghost Peppers | published | Mike Belsole | Self-published |
 | Peanut Butter Belly Time | published | Julio E. Nazario | Nerdy Nuts, LLC |
 | Smug Owls: Smut Owls | published | Mike Belsole | Runaway Parade Games |
@@ -31,8 +28,8 @@ Based on GDofNC profiles for [Mike Belsole](https://gdofnc.herokuapp.com/users/m
 
 Publisher names are **as listed**, not verified current contractual relationships. Follow each title to the original publisher and a distributor's specific item listing before adding a purchasing route.
 
-### Pandasaurus Games (4)
-Boxtop Pinball: Haunted House, Ctrl, Don't Skip Leg Day, The Wolves.
+### Pandasaurus Games (3)
+Boxtop Pinball: Haunted House, Don't Skip Leg Day, The Wolves.
 
 ### Button Shy (3)
 Championland: Track & Field, Kintsugi, Pickpockets.
@@ -121,9 +118,6 @@ Four Forests.
 ### IDW Games (1)
 Seikatsu.
 
-### Indie Boards & Cards (1)
-Freehand.
-
 ### Jellybean Games (1)
 Show & Tile.
 
@@ -162,9 +156,6 @@ A Place for All My Books.
 
 ### Smirk & Laughter (1)
 Before There Were Stars.
-
-### Stronghold Games (1)
-Dulce.
 
 ### Talon Strikes Studios LLC (1)
 Top Pop.
