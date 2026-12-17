@@ -302,6 +302,39 @@ class CatalogTests(unittest.TestCase):
         self.assertIn('git rev-parse origin/main', workflow)
         self.assertIn('if ! git push origin HEAD:main; then', workflow)
 
+    def test_current_asmodee_us_trade_routes_and_buyer_warnings(self):
+        by_id = {g["id"]: g for g in GAMES}
+        cases = {
+            "critter-kitchen": ("CA05-GAMS-EN", "5905965251168", 44.99, "5 per case", 40),
+            "sandcastles": ("PANSANDCORE", "850059057483", 24.95, "6 per case", 43),
+            "beasts": ("PANBEASTCORE", "850059057346", 17.95, "6 per case", 43),
+        }
+        for ident, (sku, upc, msrp, case, page) in cases.items():
+            g = by_id[ident]
+            self.assertEqual((g["sku"], g["upc"], g["msrp"]), (sku, upc, msrp))
+            routes = [r for r in g["routes"] if r["name"] == "Asmodee USA"]
+            self.assertEqual(len(routes), 1, ident)
+            self.assertEqual(routes[0]["certainty"], "listed")
+            self.assertIn("active US trade catalog", routes[0]["type"])
+            self.assertIn(case, routes[0]["type"])
+            self.assertEqual(routes[0]["url"], "https://www.asmodeena.com/ActiveCatalog.pdf#page=" + str(page))
+            self.assertIn("stock", g["warning"].lower(), ident)
+            self.assertIn("https://www.asmodeena.com/ActiveCatalog.pdf", g["sources"])
+        kitchen = by_id["critter-kitchen"]
+        self.assertEqual(kitchen["designers"], ["Alex Cutler", "Peter C. Hayward"],
+                         "Do not erase the non-NC co-designer when marketing NC ties")
+        self.assertIn("Wake Forest", kitchen["regionBasis"])
+        self.assertIn("residence has not been verified", kitchen["regionBasis"])
+        self.assertEqual(kitchen["publisher"], "Cardboard Alchemy",
+                         "The US trade-catalog studio Lucky Duck is not the original publisher")
+        self.assertEqual(kitchen["status"], "published",
+                         "Consumer sold-out status is not conclusive trade inventory")
+        self.assertTrue(any("Sold out" in x["status"] and "consumer" in x["channel"]
+                            for x in kitchen["stockEvidence"]))
+        self.assertIn("PCBA", kitchen["warning"])
+        self.assertIn("$19.95", by_id["sandcastles"]["warning"])
+        self.assertEqual(by_id["beasts"]["status"], "publisher sold out")
+
     def test_flyer_ids_exist(self):
         source = (ROOT / "scripts/build_flyer.py").read_text(encoding="utf-8")
         for ident in ("smug-owls", "sky-5", "dont-botch-broccoli",
