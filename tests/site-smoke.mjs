@@ -116,6 +116,8 @@ assert.match(bullseyeCsv, /850037822331/);
 assert.match(bullseyeCsv, /Faire \(25th Century Games\)/);
 
 // Share the exact shortlist with a colleague, then restore only valid, deduplicated IDs.
+// Other query parameters and fragments might contain private tokens; never forward them.
+context.window.location.href = 'https://example.org/NC-games-on-shelves/?private_token=never-share#old-private-fragment';
 handlers.get('share:click')();
 await new Promise(resolve => setImmediate(resolve));
 assert.equal(getElement('shareResult').hidden, false);
@@ -123,6 +125,8 @@ assert.equal(getElement('shareLink').value, sharedLink);
 const shared = new URL(sharedLink);
 assert.equal(shared.origin, 'https://example.org');
 assert.equal(shared.hash, '#catalog');
+assert.equal(shared.searchParams.has('private_token'), false, 'Shared links must strip existing query parameters');
+assert.doesNotMatch(sharedLink, /never-share|old-private-fragment/);
 assert.deepEqual(shared.searchParams.get('shelf').split(','), ['bullseye', 'tsuro']);
 assert.match(getElement('shareStatus').textContent, /copied/);
 // Clipboard denial is ordinary on older Safari / restricted browser contexts.

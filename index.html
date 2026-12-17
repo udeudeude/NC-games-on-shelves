@@ -78,6 +78,8 @@ function clearShareResult(){
 }
 function shelfLink(){
  const url=new URL(window.location.href);
+ // Do not leak tracking, access, or other query parameters into shared URLs.
+ url.search='';
  url.searchParams.set('shelf',[...chosen].sort().join(','));
  url.hash='catalog';
  return url.toString();

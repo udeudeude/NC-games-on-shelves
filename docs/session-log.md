@@ -284,3 +284,5 @@ Verify the GitHub Actions result; publish the actual Pages site once repository 
 
 ### Next
 Enable and verify GitHub Pages, test a shared shortlist on actual mobile Safari, and pursue an authenticated live US purchase route for Asheville-resident designer Julio E. Nazario's *Ctrl*, *Freehand*, or *Dulce*, emphasizing case and trade identifiers.
+
+**Privacy hardening after review:** Stripped all pre-existing query parameters and URL fragments from generated shortlist links before adding the public `shelf` IDs. Added an executed regression case demonstrating that an unrelated `private_token` query parameter and private URL fragment cannot leak into a copied buyer link.
