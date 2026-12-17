@@ -54,6 +54,7 @@ main{padding:40px 24px 76px}.intro{display:flex;justify-content:space-between;al
 const $=id=>document.getElementById(id);
 let games=[];
 const chosen=new Set();
+let printing=false;
 const safe=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const statusAvailable=g=>g.status==="published";
 function regionMatch(g,choice){
@@ -92,18 +93,27 @@ function renderCard(g){
 }
 function render(){
  const q=$('query').value.trim().toLowerCase(),region=$('region').value,age=$('age').value,route=$('route').value,more=$('includeUnavailable').checked;
- let filtered=games.filter(g=>(more||statusAvailable(g))&&regionMatch(g,region)&&(age==="all"||(g.age!==null&&g.age<=Number(age)))&&routeMatch(g,route)&&(!q||[g.name,...g.designers,g.publisher,g.category,g.region].join(" ").toLowerCase().includes(q)));
+ let filtered=printing?games.filter(g=>chosen.has(g.id)):games.filter(g=>(more||statusAvailable(g))&&regionMatch(g,region)&&(age==="all"||(g.age!==null&&g.age<=Number(age)))&&routeMatch(g,route)&&(!q||[g.name,...g.designers,g.publisher,g.category,g.region].join(" ").toLowerCase().includes(q)));
  filtered.sort((a,b)=>rank(b)-rank(a)||a.name.localeCompare(b.name));
  $('count').textContent=filtered.length+' of '+games.length+' researched editions';
  $('results').innerHTML=filtered.length?filtered.map(renderCard).join(''):'<div class="empty"><h3>No matches</h3><p>Try widening the age, area, or ordering filters. An unverified route is not proof that the game cannot be ordered.</p></div>';
- $('shortlist').hidden=chosen.size===0;
+ $('shortlist').hidden=printing||chosen.size===0;
  $('shortlist-info').textContent=chosen.size+' game'+(chosen.size===1?'':'s')+' selected for your shelf';
 }
 for(const id of ['query','region','age','route','includeUnavailable'])$(id).addEventListener('input',render);
 $('reset').addEventListener('click',()=>{$('query').value='';$('region').value='all';$('age').value='all';$('route').value='all';$('includeUnavailable').checked=false;render()});
 $('results').addEventListener('click',e=>{const b=e.target.closest('button[data-select]');if(!b)return;const id=b.dataset.select;chosen.has(id)?chosen.delete(id):chosen.add(id);render()});
 $('clear').addEventListener('click',()=>{chosen.clear();render()});
-$('print').addEventListener('click',()=>{if(!chosen.size)return;const all=[...document.querySelectorAll('.game')];let shown=0;all.forEach(c=>{const on=chosen.has(c.dataset.id);c.style.display=on?'':'none';if(on)shown++});if(shown!==chosen.size){alert('Some selected games are hidden by current filters. Reset filters and print again.');all.forEach(c=>c.style.display='');return}window.print();all.forEach(c=>c.style.display='')});
+// The print view comes from the chosen IDs, not the currently visible filter results.
+// Restore the interactive view only after the browser finishes printing/cancelling.
+function restoreAfterPrint(){if(!printing)return;printing=false;render();}
+window.addEventListener('afterprint',restoreAfterPrint);
+$('print').addEventListener('click',()=>{
+ if(!chosen.size)return;
+ printing=true;
+ render();
+ requestAnimationFrame(()=>window.print());
+});
 fetch('./data/catalog.json').then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}).then(data=>{games=data.games||[];$('updated').textContent=data.researchedOn||'unknown';render()}).catch(e=>{$('count').textContent='Catalog unavailable';$('results').innerHTML='<div class="empty"><h3>Unable to load catalog</h3><p>Open this app from a web server rather than from a local file, or try again. '+safe(e.message)+'</p></div>'});
 </script>
 </body></html>
