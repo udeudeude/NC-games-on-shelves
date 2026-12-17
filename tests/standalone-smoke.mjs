@@ -11,7 +11,7 @@ assert.match(html,/Offline research copy/);
 assert.doesNotMatch(html,/fetch\('\.\/data\/catalog\.json'\)/);
 const handlers=new Map(), els=new Map();
 function el(id){
- if(!els.has(id))els.set(id,{value:({region:'all',age:'all',route:'all',query:''})[id]||'',checked:false,hidden:false});
+ if(!els.has(id))els.set(id,{value:({region:'all',age:'all',route:'all',query:''})[id]||'',checked:false,hidden:['shareResult','inquiryResult'].includes(id)});
  const e=els.get(id);
  if(!e.addEventListener)e.addEventListener=(event,fn)=>handlers.set(id+':'+event,fn);
  return e;
