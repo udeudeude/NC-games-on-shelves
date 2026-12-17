@@ -348,5 +348,10 @@ Enable and verify GitHub Pages, test a shared shortlist on actual mobile Safari,
 2. **Reader:** A one-designer Critter Kitchen credit misstated authorship and North Carolina attribution. Restored Peter C. Hayward and qualified geography.
 3. **Wholesale specialist:** Consumer out-of-stock statuses must not be represented as wholesale on-hand. Dated the observations, preserved the conflict, kept risky items out of one-click ordering suggestions and separated producer from trade studio.
 
+### Further buyer-facing repairs from the hostile review
+- Found that the previous **four** Asmodee route links used dated PDF URLs that can redirect to the distributor home page, and the new three used brittle `#page` anchors on a mutable document. Replaced **all seven** buyer routes with Asmodee's current officially linked `ActiveCatalog.pdf`, requiring an exact SKU search rather than a potentially wrong page. The historical research URLs remain recorded separately.
+- Updated the retailer cards to place **stock and edition warnings before supplier ordering links**; increased warning readability. Renamed supplier snapshots to **dated availability reports (consumer or wholesale; not live dealer stock)**, so an Asmodee consumer sellout is not confused with trade-warehouse stock.
+- Extended regression tests for stable source links and warning placement. The automated one-page PDF's six featured titles were not changed by these sourcing corrections.
+
 ### Next highest-value task
 Confirm real US account-specific stock and pricing for CA05-GAMS-EN, PANSANDCORE and PANBEASTCORE and for previously matched Boxtop/Wolves; separately identify an authenticated US path for Asheville-based Julio E. Nazario's `Ctrl`, `Freehand` or `Dulce`. Public GitHub Pages remains unverified. Use a real retail buyer/Safari pilot after hosting is established. Do not conflate catalog visibility with an order.
