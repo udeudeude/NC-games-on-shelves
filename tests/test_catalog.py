@@ -127,6 +127,11 @@ class CatalogTests(unittest.TestCase):
         self.assertIn('!r.type.toLowerCase().includes("inquiry")', html)
         self.assertIn("Any supplier lead, including inquiries", html)
         self.assertIn("publisher-location-unresolved", html)
+        self.assertIn("otherRetailProducts", html)
+        self.assertEqual(dabble["alternateRetailProducts"][0]["item"], "26120")
+        self.assertEqual(dabble["alternateRetailProducts"][0]["msrp"], 29.99)
+        self.assertFalse(any(r["name"] == "PlayMonster" for r in dabble["routes"]),
+                         "A retail product entry does not establish wholesale inventory")
 
     def test_shortlist_printing_not_limited_by_active_filters(self):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
