@@ -48,3 +48,26 @@
 
 ### Next highest-value action
 Research the eleven *published* Asheville-linked titles missing from the catalog first, emphasizing **actual distributor/publisher wholesale paths** and age suitability. In particular investigate *Ctrl*, *Championland*, *Freehand*, *Dulce*, and the *Smug Owls* family-friendly expansions. Maintain the distinction between a game's GDofNC publication stage and a retailer's ability to order it.
+
+
+## 2026-12-16 — Wholesale contradiction investigation and four sourced additions
+
+### Done
+- Followed the highest-value wholesale lead: Pandasaurus now has a public [live first-party retailer order-form export](https://pandasaurusdirect.com/pages/catalog), including actual per-title SKU, barcodes, wholesale and retail prices, case pack, and status. The [wholesale program](https://pandasaurusdirect.com/) advertises approximately 50% of MSRP, cases, and free freight at $250. Terms are mutable.
+- **Found a real stock-data contradiction:** for *Sandcastles*, the first-party export showed **In stock (500+)**, yet the [linked wholesale product page](https://pandasaurusdirect.com/products/sandcastles) said **Sold out** on the same date. The buyer catalog displays both dated source links and says immediate availability is unverified. The publisher's distribution partners ACD, Asmodee North America, and PHD are only **publisher-level** associations, not title-level claims.
+- Added **Sandcastles** by Alex Cutler, whose [GDofNC profile](https://gdofnc.herokuapp.com/users/alex-cutler) explicitly identifies Wake Forest, North Carolina. Recorded first-party Pandasaurus Direct listing, SKU `PANSANDCORE`, MSRP $19.95, age 8+, 2–6 players, and conflicting stock snapshots.
+- Added **Beasts** by GDofNC designer Clarence Simpson with a **publisher-sold-out/backordered** status. The [wholesale export](https://pandasaurusdirect.com/pages/catalog) showed SKU `PANBEASTCORE`, MSRP $17.95, case pack 6, backordered. The [wholesale product page](https://pandasaurusdirect.com/products/beasts) says 12+ and 2–6 players, while [consumer publisher listing](https://pandasaurusgames.com/products/beasts) says 8+ and 2–5 and [GDofNC](https://gdofnc.herokuapp.com/games/beasts) says 12+ and 2–5. The catalog uses conservative 12+ / 2–5 with explicit warning.
+- Added individually sourced **Pompous Owls** and **Poser Owls** expansion products. Both are designed by Mike Belsole and Grace Kendall; both **require Smug Owls**. Individual consumer product pages verified on [Pompous](https://www.runawayparade.com/shop/p/smug-owls-card-game-pompous-owls-expansion) and [Poser](https://www.runawayparade.com/shop/p/smug-owls-card-game-poser-owls-expansion). The [Faire wholesale brand catalog](https://external.faire.com/brand/b_eds28822xu) lists expansions as a range, not individually proven wholesale packs. Kept purchasing route as inquiry/pack-specific unverified rather than claiming listed stock.
+- App now includes **Pandasaurus Direct** supplier filtering, visible dated stock contradictions, and **expansion requires base game** information. Revised buyer-facing language so 'published' is not mistaken for 'in stock'.
+- Updated [research note](../research/2026-12-16-wholesale-stock-conflicts.md), catalog tests, and generated GDofNC coverage. Catalog now holds **23 products**; **17** of 105 GDofNC discovery titles matched, **88** left to research (65 as-listed published, 23 upcoming).
+
+### Adversarial review and repairs
+1. **Retail buyer:** A supplier name with contradictory first-party stock widgets could cause a failed order. Exposed both sources and never claims live orderability.
+2. **Reader:** Expansion products appeared eligible as standalone recommendations. Introduced `requiresBaseGame` and clear product-level warnings; adults-only Smut Owls remains excluded.
+3. **Wholesale specialist:** Publisher-level distributor associations and conflicting age/player specs could be mistaken for title-level confirmation. Recorded source-specific observations, conservative Beasts specifications, and no inferred ACD/Asmodee/PHD listings.
+
+### Next highest-value work
+- Find additional **game-level ACD, Asmodee, and PHD purchasing records**, beginning with *Sandcastles*, *Beasts*, *Ctrl*, and *Art Society*. In particular, look for a supplier-confirmed *Ctrl* wholesale entry rather than treating consumer SKU `PAN202007` as evidence of distribution.
+- Investigate **Championland: Track & Field**, **Freehand**, and **Dulce** for Asheville-designed family-friendly products, and verify retail age and current production.
+- Test with an actual retailer's wholesaler accounts, then improve targeted shelf assortments.
+- Confirm GitHub Pages hosting and add a visitor-visible print/PDF entry point when enabled.
