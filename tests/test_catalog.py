@@ -85,7 +85,7 @@ class CatalogTests(unittest.TestCase):
 
     def test_asheville_games_do_not_infer_us_wholesale(self):
         by_id = {g["id"]: g for g in GAMES}
-        self.assertEqual(len(GAMES), 27)
+        self.assertEqual(len(GAMES), 28)
         for slug in ("ctrl", "freehand", "dulce"):
             g = by_id[slug]
             self.assertEqual(g["region"], "Asheville")
@@ -146,6 +146,36 @@ class CatalogTests(unittest.TestCase):
         self.assertIn("[hidden]{display:none!important}", html)
         self.assertIn('requestAnimationFrame(()=>window.print())', html)
         self.assertNotIn('Some selected games are hidden by current filters', html)
+
+    def test_new_acd_title_and_us_trade_catalog(self):
+        by_id = {g["id"]: g for g in GAMES}
+        books = by_id["a-place-for-all-my-books"]
+        self.assertEqual(books["designers"], ["Alex Cutler", "Mike Mihealsick"])
+        self.assertEqual(books["sku"], "SND1025")
+        self.assertEqual(books["msrp"], 44.99)
+        self.assertEqual(books["age"], 10)
+        self.assertTrue(any(r["name"] == "ACD Distribution" and r["certainty"] == "listed"
+                            and "/a-place-for-all-my-books/" in r["url"]
+                            for r in books["routes"]))
+        for slug, code, case_size in (("chomp", "GMECH", 24),
+                                     ("message-from-stars", "GME-MFS", 12)):
+            game = by_id[slug]
+            self.assertEqual(game["sku"], code)
+            self.assertTrue(any(r["name"] == "Asmodee USA" and
+                                r["certainty"] == "listed" and
+                                "AUSA-Active-06012026.pdf" in r["url"]
+                                for r in game["routes"]))
+            self.assertIn("stock", game["warning"].lower())
+        html = (ROOT / "index.html").read_text(encoding="utf-8")
+        self.assertIn('value="asmodee"', html)
+        self.assertIn('if(choice==="asmodee")', html)
+
+    def test_wholesale_links_exclude_unverified_lookalike_domain(self):
+        for game in GAMES:
+            for route in game["routes"]:
+                self.assertNotIn("gtsdistribution.store", route["url"])
+            for source in game["sources"]:
+                self.assertNotIn("gtsdistribution.store", source)
 
     def test_flyer_ids_exist(self):
         source = (ROOT / "scripts/build_flyer.py").read_text(encoding="utf-8")
