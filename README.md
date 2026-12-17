@@ -4,7 +4,7 @@ A research-backed initiative to help stores stock tabletop games by North Caroli
 
 ## First working version (December 16, 2026)
 
-- [Retailer catalog prototype](index.html) with title/designer/publisher search, geography, age, supplier filters including Pandasaurus Direct, awards, sourcing links, and print shortlist. The static app reads [26 sourced products](data/catalog.json).
+- [Retailer catalog prototype](index.html) with title/designer/publisher search, geography, age, supplier filters including Pandasaurus Direct, awards, sourcing links, and print shortlist. The static app reads [27 sourced products](data/catalog.json).
 - [One-page retailer handout generator](scripts/build_flyer.py), producing a six-game PDF from the same catalog.
 - [PDF download from the latest GitHub Actions run](actions/workflows/verify.yml). The successful workflow builds the PDF as a downloadable artifact; it is not yet checked into the repository as a binary.
 - [Evidence notebook](research/2026-12-16-commercial-leads.md) and [research method](docs/research-method.md).
@@ -16,6 +16,12 @@ A research-backed initiative to help stores stock tabletop games by North Caroli
 **Build PDF:** Install `reportlab`, then run `python scripts/build_flyer.py`. The output is `flyer/NC-Games-On-Shelves.pdf`. GitHub Actions also builds and validates a one-page PDF on every push.
 
 **Public hosting:** The app's source is ready for a static host, but GitHub Pages is not yet confirmed enabled. In GitHub repository Settings > Pages, choose deploy from branch `main`, folder `/(root)` to host it if authorized.
+
+## Most recent research and buyer-facing change
+
+- [Charlotte independent-publisher investigation](research/2026-12-16-charlotte-publisher-and-historical-distribution.md): added *Dabble* from **INI, LLC**, whose first-party page gives a Charlotte corporate address, while historic directories give Maryland locations. Its wholesale inquiry program is **not** a proven Dabble product listing.
+- Located a **March 2021 Alliance retailer order sheet** naming Asheville-designed *Ctrl* (PAN 20007). This is valuable distributor history, **not evidence of present US inventory**.
+- Added a **title-specific wholesale listing** filter and corrected the existing 'no listing' filter to exclude generic publisher inquiry programs and old partnerships. Released titles with listings are counted separately from all published titles. All counts explicitly disclaim live stock.
 
 ## Latest research corrections
 
