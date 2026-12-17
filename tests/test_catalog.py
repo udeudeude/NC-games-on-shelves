@@ -59,6 +59,30 @@ class CatalogTests(unittest.TestCase):
         self.assertIn('value="acd"', html)
         self.assertIn('g.connection==="nc-publisher"', html)
 
+    def test_stock_evidence_and_expansion_dependencies(self):
+        by_id = {g["id"]: g for g in GAMES}
+        for slug in ("sandcastles", "beasts"):
+            game = by_id[slug]
+            self.assertTrue(any(r["name"] == "Pandasaurus Direct" for r in game["routes"]))
+            self.assertTrue(game.get("warning"))
+            self.assertGreaterEqual(len(game["stockEvidence"]), 2)
+            self.assertEqual({s["checked"] for s in game["stockEvidence"]}, {"2026-12-16"})
+            self.assertTrue(all(s["url"].startswith("https://") for s in game["stockEvidence"]))
+        self.assertIn("Sold out", [s["status"] for s in by_id["sandcastles"]["stockEvidence"]])
+        self.assertIn("In stock (500+)", [s["status"] for s in by_id["sandcastles"]["stockEvidence"]])
+        self.assertEqual(by_id["beasts"]["status"], "publisher sold out")
+        self.assertEqual(by_id["sandcastles"]["sku"], "PANSANDCORE")
+        for slug in ("smug-owls-pompous", "smug-owls-poser"):
+            game = by_id[slug]
+            self.assertEqual(game["requiresBaseGame"], "Smug Owls")
+            self.assertEqual(game["work"], by_id["smug-owls"]["work"])
+            self.assertNotIn("listed", [r["certainty"] for r in game["routes"]])
+            self.assertIn("smug-owls-card-game-", game["product"])
+        html = (ROOT / "index.html").read_text(encoding="utf-8")
+        for token in ('value="pandasaurus"', 'g.requiresBaseGame', 'g.stockEvidence',
+                      'Supplier status snapshots', 'Requires'):
+            self.assertIn(token, html)
+
     def test_flyer_ids_exist(self):
         source = (ROOT / "scripts/build_flyer.py").read_text(encoding="utf-8")
         for ident in ("smug-owls", "sky-5", "dont-botch-broccoli",
