@@ -105,6 +105,7 @@ class CatalogTests(unittest.TestCase):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
         self.assertIn('printing?games.filter(g=>chosen.has(g.id))', html)
         self.assertIn("window.addEventListener('afterprint',restoreAfterPrint)", html)
+        self.assertIn("[hidden]{display:none!important}", html)
         self.assertIn('requestAnimationFrame(()=>window.print())', html)
         self.assertNotIn('Some selected games are hidden by current filters', html)
 
