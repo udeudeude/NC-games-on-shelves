@@ -4,11 +4,11 @@ A research-backed initiative to help stores stock tabletop games by North Caroli
 
 ## First working version (December 16, 2026)
 
-- [Retailer catalog prototype](index.html) with title/designer/publisher search, geography, age, supplier filters including Pandasaurus Direct, awards, sourcing links, and print shortlist. The static app reads [23 sourced products](data/catalog.json).
+- [Retailer catalog prototype](index.html) with title/designer/publisher search, geography, age, supplier filters including Pandasaurus Direct, awards, sourcing links, and print shortlist. The static app reads [26 sourced products](data/catalog.json).
 - [One-page retailer handout generator](scripts/build_flyer.py), producing a six-game PDF from the same catalog.
 - [PDF download from the latest GitHub Actions run](actions/workflows/verify.yml). The successful workflow builds the PDF as a downloadable artifact; it is not yet checked into the repository as a binary.
 - [Evidence notebook](research/2026-12-16-commercial-leads.md) and [research method](docs/research-method.md).
-- [GDofNC as-listed discovery roster](research/gdofnc-published-upcoming.tsv): 105 published/upcoming entries recorded from the group's public game index (81 published, 24 upcoming). [Coverage report](research/gdofnc-coverage.md): 17 titles currently represented in the curated catalog and 88 not yet individually vetted. Generate or verify with `python scripts/report_coverage.py [--check]`. These are **leads**, not available-to-order claims.
+- [GDofNC as-listed discovery roster](research/gdofnc-published-upcoming.tsv): 105 published/upcoming entries recorded from the group's public game index (81 published, 24 upcoming). [Coverage report](research/gdofnc-coverage.md): 20 titles currently represented in the curated catalog and 85 not yet individually vetted. Generate or verify with `python scripts/report_coverage.py [--check]`. These are **leads**, not available-to-order claims.
 - [Automated catalog tests](tests/test_catalog.py), run with every commit.
 
 **Run locally:** From the repository root, run `python -m http.server 8000` and open `http://localhost:8000`. Opening `index.html` directly from the file system may fail to load JSON.
@@ -18,6 +18,9 @@ A research-backed initiative to help stores stock tabletop games by North Caroli
 **Public hosting:** The app's source is ready for a static host, but GitHub Pages is not yet confirmed enabled. In GitHub repository Settings > Pages, choose deploy from branch `main`, folder `/(root)` to host it if authorized.
 
 ## Latest research corrections
+
+- [Asheville wholesale investigation](research/2026-12-16-asheville-title-wholesale-gaps.md): added **Ctrl**, **Freehand**, and **Dulce** with independently sourced game specifications and confirmed Asheville designer connection. Their US retailer wholesale routes remain unverified; Asmodee **Canada** listing for Ctrl is explicitly not a US-ordering claim. Button Shy's **Championland: Track & Field** print-and-play version is not a shelf-ready wholesale title.
+- Printing a selected shortlist now includes games hidden by active filters, and restores the catalog afterward.
 
 - [Pandasaurus Direct research](research/2026-12-16-wholesale-stock-conflicts.md): stock records for *Sandcastles* contradict between the publisher's first-party wholesale export and individual product page. The app shows both dated sources instead of asserting in-stock availability.
 - New GDofNC entries: *Sandcastles* and backordered *Beasts*. Also added the separately listed family-friendly *Smug Owls* expansions *Pompous Owls* and *Poser Owls*, prominently marked as requiring the base game. Individual expansion-pack wholesale availability is not established.
