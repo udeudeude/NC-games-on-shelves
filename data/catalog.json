@@ -116,13 +116,13 @@
           "name": "Runaway Parade Retailers",
           "type": "publisher wholesale inquiry",
           "url": "https://www.runawayparade.com/retailers",
-          "certainty": "listed"
+          "certainty": "publisher retailer inquiry; game-level stock unverified"
         },
         {
           "name": "Faire (Runaway Parade)",
           "type": "wholesale marketplace via publisher link",
-          "url": "https://www.runawayparade.com/retailers",
-          "certainty": "publisher-directed"
+          "url": "https://runawayparadegames.faire.com/",
+          "certainty": "publisher-directed, title stock unverified"
         }
       ],
       "awards": [
@@ -145,8 +145,10 @@
         "https://gdofnc.herokuapp.com/games",
         "https://gdofnc.herokuapp.com/users/michael-belsole-iii",
         "https://boardgamegeek.com/boardgame/393343/smug-owls",
-        "https://www.runawayparade.com/retailers"
-      ]
+        "https://www.runawayparade.com/retailers",
+        "https://runawayparadegames.faire.com/"
+      ],
+      "warning": "Runaway Parade's official retailer page links to its direct order form and Faire brand storefront. Buyer must confirm Smug Owls product terms and stock; the program link is not a title-level stock confirmation."
     },
     {
       "id": "holi",
