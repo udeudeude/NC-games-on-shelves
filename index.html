@@ -37,13 +37,13 @@ main{padding:40px 24px 76px}.intro{display:flex;justify-content:space-between;al
 <div class="field"><label for="query">Search titles, designers, publishers</label><input id="query" type="search" placeholder="Try Asheville, Tsuro, dice…"></div>
 <div class="field"><label for="region">NC connection</label><select id="region"><option value="all">All research</option><option value="asheville">Asheville-area designer</option><option value="nc">Other NC designers / publishers</option><option value="postal">Publisher NC address (unresolved)</option></select></div>
 <div class="field"><label for="age">Suitable for age</label><select id="age"><option value="all">Any / age not checked</option><option value="7">Age 7</option><option value="8">Age 8</option><option value="10">Age 10</option><option value="12">Age 12</option><option value="14">Age 14</option></select></div>
-<div class="field"><label for="route">Ordering channel</label><select id="route"><option value="all">Any (including unverified)</option><option value="acd">ACD Distribution</option><option value="allplay">Allplay wholesale</option><option value="pandasaurus">Pandasaurus Direct</option><option value="faire">Faire</option><option value="publisher">Publisher inquiry</option><option value="anyroute">Any documented route</option><option value="none">No confirmed title-level wholesale listing</option></select></div>
+<div class="field"><label for="route">Ordering channel</label><select id="route"><option value="all">Any (including unverified)</option><option value="acd">ACD Distribution</option><option value="allplay">Allplay wholesale</option><option value="pandasaurus">Pandasaurus Direct</option><option value="faire">Faire</option><option value="publisher">Publisher inquiry</option><option value="listing">Title-specific wholesale listing (stock unverified)</option><option value="anyroute">Any supplier lead, including inquiries</option><option value="none">No title-specific wholesale listing</option></select></div>
 </div>
 <div class="filter-bottom"><div class="field" style="flex-direction:row;align-items:center;gap:9px"><input style="width:auto;min-height:auto" type="checkbox" id="includeUnavailable"><label style="text-transform:none;font-size:13px;letter-spacing:normal" for="includeUnavailable">Include upcoming, backordered and publisher-sold-out titles</label></div><button class="plain" type="button" id="reset">Reset filters</button></div>
 </div>
 <div id="shortlist" hidden><span id="shortlist-info"></span><div><button id="print" type="button">Print selected games</button> <button id="clear" type="button">Clear selection</button></div></div>
 <div class="grid" id="results" aria-live="polite"></div>
-<p class="footnote">Research checked December 16, 2026. “Published” means released, not necessarily in stock. Ordering links are documented channels, not live inventory confirmations. Some supplier stock pages contradict one another; warnings identify these cases. Age is the published recommended minimum, not a clinical or developmental assessment. Some regional memberships are verified only to a GDofNC chapter. Calliope Games has a North Carolina postal address but conflicting location evidence from Faire.</p>
+<p class="footnote">Research checked December 16, 2026. The “title-specific wholesale listing” filter excludes generic retailer-registration pages and publisher inquiries. “Published” means released, not necessarily in stock. Ordering links are documented channels, not live inventory confirmations. Some supplier stock pages contradict one another; warnings identify these cases. Age is the published recommended minimum, not a clinical or developmental assessment. Some regional memberships are verified only to a GDofNC chapter. Calliope Games has a North Carolina postal address but conflicting location evidence from Faire.</p>
 <div class="info" id="how-to-order">
 <section><h2>Ordering without guesswork</h2><p>Choose a supplier you already use. Listings show documented retailer-facing routes, including distributors, wholesale marketplaces and direct publisher inquiries. Retailers must verify current stock, terms, and account eligibility before ordering.</p><p>Not all games from a publisher are necessarily offered through that publisher's wholesale partner. We don't silently infer a route from a brand relationship.</p></section>
 <section><h2>Meet a local designer</h2><p>One of this initiative's goals is to connect willing North Carolina game designers with shops for demonstrations and events. No designer's private contact information is shared here without consent.</p><p>To explore an introduction, begin with <a href="https://gdofnc.herokuapp.com/about.html">Game Designers of North Carolina</a>. A formal opt-in request system is planned.</p></section>
@@ -58,6 +58,8 @@ const chosen=new Set();
 let printing=false;
 const safe=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const statusAvailable=g=>g.status==="published";
+// A wholesale program or retailer-inquiry page is not proof that an individual game is listed.
+const hasTitleListing=g=>g.routes.some(r=>r.certainty==="listed" && !r.type.toLowerCase().includes("inquiry") && /wholesale|distributor/i.test(r.type));
 function regionMatch(g,choice){
  if(choice==="all")return true;
  if(choice==="asheville")return g.region.toLowerCase().includes("asheville");
@@ -68,7 +70,8 @@ function regionMatch(g,choice){
 function routeMatch(g,choice){
  if(choice==="all")return true;
  if(choice==="anyroute")return g.routes.length>0;
- if(choice==="none")return !g.routes.some(r=>r.certainty==="listed");
+ if(choice==="listing")return hasTitleListing(g);
+ if(choice==="none")return !hasTitleListing(g);
  if(choice==="acd")return g.routes.some(r=>r.name==="ACD Distribution");
  if(choice==="allplay")return g.routes.some(r=>r.name==="Allplay Wholesale");
  if(choice==="pandasaurus")return g.routes.some(r=>r.name==="Pandasaurus Direct");
@@ -77,7 +80,7 @@ function routeMatch(g,choice){
  return true;
 }
 function rank(g){
- return (g.region.toLowerCase().includes("asheville")?100:0)+(g.awards?.length?12:0)+(g.routes.some(r=>r.certainty==="listed")?10:0)+(g.connection==="publisher-postal"?-20:0);
+ return (g.region.toLowerCase().includes("asheville")?100:0)+(g.awards?.length?12:0)+(hasTitleListing(g)?10:0)+(g.connection==="publisher-postal"?-20:0);
 }
 function renderCard(g){
  const local=g.region.toLowerCase().includes("asheville");
@@ -96,7 +99,7 @@ function render(){
  const q=$('query').value.trim().toLowerCase(),region=$('region').value,age=$('age').value,route=$('route').value,more=$('includeUnavailable').checked;
  let filtered=printing?games.filter(g=>chosen.has(g.id)):games.filter(g=>(more||statusAvailable(g))&&regionMatch(g,region)&&(age==="all"||(g.age!==null&&g.age<=Number(age)))&&routeMatch(g,route)&&(!q||[g.name,...g.designers,g.publisher,g.category,g.region].join(" ").toLowerCase().includes(q)));
  filtered.sort((a,b)=>rank(b)-rank(a)||a.name.localeCompare(b.name));
- $('count').textContent=filtered.length+' of '+games.length+' researched editions';
+ $('count').textContent=filtered.length+' of '+games.length+' researched editions · '+games.filter(g=>statusAvailable(g)&&hasTitleListing(g)).length+' published products have title-specific wholesale listings (not live stock)';
  $('results').innerHTML=filtered.length?filtered.map(renderCard).join(''):'<div class="empty"><h3>No matches</h3><p>Try widening the age, area, or ordering filters. An unverified route is not proof that the game cannot be ordered.</p></div>';
  $('shortlist').hidden=printing||chosen.size===0;
  $('shortlist-info').textContent=chosen.size+' game'+(chosen.size===1?'':'s')+' selected for your shelf';
