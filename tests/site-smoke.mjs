@@ -23,9 +23,27 @@ function getElement(id) {
   return el;
 }
 let printed = 0;
+let exportedBlob = null;
+let exportClicks = 0;
+let exportedName = '';
 const windowEvents = {};
+const fakeAnchor = {
+  click: () => { exportClicks += 1; exportedName = fakeAnchor.download; },
+  remove: () => {},
+};
+const fakeBody = { appendChild: el => assert.equal(el, fakeAnchor) };
 const context = {
-  document: { getElementById: getElement },
+  document: {
+    getElementById: getElement,
+    createElement: tag => { assert.equal(tag, 'a'); return fakeAnchor; },
+    body: fakeBody,
+  },
+  Blob,
+  URL: {
+    createObjectURL: blob => { exportedBlob = blob; return 'blob:mock'; },
+    revokeObjectURL: () => {},
+  },
+  setTimeout: () => {},
   window: {
     addEventListener: (event, fn) => { windowEvents[event] = fn; },
     print: () => { printed += 1; },
@@ -62,10 +80,27 @@ windowEvents.afterprint();
 assert.doesNotMatch(result.innerHTML, /data-id="tsuro"/, 'Normal filters must return after print');
 assert.equal(getElement('shortlist').hidden, false);
 
+// The buyer export must include selected titles hidden by the supplier filter,
+// preserve individual supplier leads, and resist spreadsheet formula injection.
+handlers.get('export:click')();
+assert.equal(exportClicks, 1);
+assert.equal(exportedName, 'nc-games-buyer-research.csv');
+const csv = await exportedBlob.text();
+assert.ok(csv.startsWith('\uFEFF'), 'CSV should carry a UTF-8 BOM for spreadsheet apps');
+assert.match(csv, /Tsuro: The Game of the Path/);
+assert.match(csv, /Calliope retailer registration/);
+assert.doesNotMatch(csv, /Sky 5/, 'Unselected games must not leak into export');
+assert.match(csv, /Not guaranteed|stock|unresolved/i, 'Supplier uncertainty must survive export');
+const lines = csv.trimEnd().split('\r\n');
+assert.equal(lines.length, 1 + catalog.games.find(g => g.id === 'tsuro').routes.length);
+assert.equal(vm.runInNewContext('csvCell("=HYPERLINK(1)")', context), '"\'=HYPERLINK(1)"');
+assert.equal(vm.runInNewContext('csvCell("+2")', context), '"\'+2"');
+assert.equal(vm.runInNewContext('csvCell("quoted \\"cell\\"")', context), '"quoted ""cell"""');
+
 // Clear the selected shelf and reset the buyer filters.
 handlers.get('clear:click')();
 assert.equal(getElement('shortlist').hidden, true);
 handlers.get('reset:click')();
 assert.equal(getElement('route').value, 'all');
 assert.match(result.innerHTML, /data-id="tsuro"/);
-console.log('Retailer app smoke test: render, filter, select, print, restore and reset passed');
+console.log('Retailer app smoke test: render, filter, select, print, export, CSV injection safety, restore and reset passed');
