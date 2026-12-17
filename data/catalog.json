@@ -1151,16 +1151,25 @@
         "https://boardgamegeek.com/boardgamepublisher/3855/ini-llc",
         "https://www.faire.com/brand/b_y8grumsynw",
         "https://playmonster.com/category/press-release/page/18/0/page/2/",
-        "https://www.playmonster.com/product/dabble/"
+        "https://www.playmonster.com/product/dabble/",
+        "https://static1.squarespace.com/static/651627ccfa75fe1a3a3a7802/t/6994d14a30ab785cc6c8a3b7/1771360586492/PlayMonster_2026_Catalog_LR_compressed.pdf"
       ],
-      "warning": "INI self-reports a Charlotte corporate address, but its Faire supplier storefront identifies Potomac, Maryland; NC business operations are unresolved. Faire lists Dabble by name for wholesale but does not expose live stock or account prices here. PlayMonster announced a Dabble distribution partnership in February 2025; it is not yet a verified 2026 item-level ordering route. PlayMonster currently publishes a Dabble product page (item 26120, MSRP $29.99); this product's edition and wholesale stock must not be assumed identical to the INI Faire listing.",
+      "warning": "INI self-reports a Charlotte corporate address, but its Faire supplier storefront identifies Potomac, Maryland; NC business operations are unresolved. Faire lists Dabble by name for wholesale but does not expose live stock or account prices here. PlayMonster announced a Dabble distribution partnership in February 2025; it is not yet a verified 2026 item-level ordering route. PlayMonster's 2026 trade catalog lists Dabble item 26120, UPC 093514261203, case pack 6; dealer stock and edition equivalence with INI's Faire listing remain unverified.",
       "alternateRetailProducts": [
         {
-          "name": "PlayMonster-distributed Dabble product",
+          "name": "PlayMonster 2026 catalog Dabble",
           "item": "26120",
+          "upc": "093514261203",
+          "casePack": 6,
+          "dimensionsInches": [
+            10.5,
+            2.5,
+            10.5
+          ],
           "msrp": 29.99,
           "url": "https://www.playmonster.com/product/dabble/",
-          "status": "First-party retail product page, not confirmed wholesale stock",
+          "catalogSource": "https://static1.squarespace.com/static/651627ccfa75fe1a3a3a7802/t/6994d14a30ab785cc6c8a3b7/1771360586492/PlayMonster_2026_Catalog_LR_compressed.pdf",
+          "status": "Listed in PlayMonster 2026 family-games trade catalog, pages 16–17; not proof of live stock or direct ordering",
           "checked": "2026-12-16"
         }
       ]
