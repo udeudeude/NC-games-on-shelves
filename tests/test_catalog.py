@@ -107,10 +107,14 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(dabble["publisher"], "INI, LLC")
         self.assertEqual(dabble["age"], 8)
         self.assertEqual(dabble["players"], [2, 4])
-        self.assertEqual(dabble["connection"], "nc-publisher")
+        self.assertEqual(dabble["connection"], "publisher-location-unresolved")
         self.assertTrue(any("Charlotte" in s for s in (dabble["region"], dabble["regionBasis"])))
         self.assertTrue(dabble.get("warning"))
-        self.assertTrue(all(r["certainty"] != "listed" for r in dabble["routes"]),
+        self.assertIn("Potomac", dabble["regionBasis"])
+        self.assertTrue(any(r["name"] == "Faire (Ideas Never Implemented)" and
+                            r["certainty"] == "listed" for r in dabble["routes"]))
+        self.assertTrue(all(r["certainty"] != "listed" for r in dabble["routes"]
+                            if r["name"] == "INI Wholesale"),
                         "A general wholesale signup is not a title-level listing")
         ctrl = by_id["ctrl"]
         self.assertEqual(ctrl["routes"], [], "Historical Alliance catalog is not current distribution")
@@ -122,6 +126,7 @@ class CatalogTests(unittest.TestCase):
         self.assertIn('if(choice==="none")return !hasTitleListing(g)', html)
         self.assertIn('!r.type.toLowerCase().includes("inquiry")', html)
         self.assertIn("Any supplier lead, including inquiries", html)
+        self.assertIn("publisher-location-unresolved", html)
 
     def test_shortlist_printing_not_limited_by_active_filters(self):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
