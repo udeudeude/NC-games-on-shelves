@@ -33,7 +33,7 @@ Verified games and editions; confirmed North Carolina connections; current whole
 
 ## Current state (December 17, 2026)
 - Catalog: **31 product records**; GDofNC as-listed roster: **105 title leads**, 23 matched, 82 uncurated.
-- Retail app: source prototype with filters, print shortlist, product/route-qualified buyer CSV export, and a supplier-specific wholesale availability inquiry draft for retailer follow-up; public hosting still unconfirmed.
+- Retail app: source prototype with filters, print shortlist, product/route-qualified buyer CSV export, and a supplier-specific wholesale availability inquiry draft for retailer follow-up; public hosting still unconfirmed. A generated downloadable self-contained HTML catalog now supports offline desktop browsing and buyer exports without a server.
 - One-page flyer: a six-title starter shelf with supplier leads, generated and verified in GitHub Actions and now **published as a public binary** in `flyer/NC-Games-On-Shelves.pdf` after successful main-branch checks.
 - Verified US catalog/product listings now include ACD (Sky 5, Off With Their Heads!, A Place for All My Books) and Asmodee USA (Chomp, A Message From the Stars, Boxtop Pinball: Haunted House, The Wolves, **Critter Kitchen, Sandcastles, Beasts**), plus multiple publisher and marketplace routes. Asmodee's official site links a mutable active catalog; December 17 checks and first-party cross-checks support the three newly matched codes, but dealer stock is unknown. See [December 17 trade-route investigation](../research/2026-12-17-asmodee-current-trade-gaps.md).
 - **Buyer security:** A recently appeared GTS-lookalike domain remains unauthenticated. Only use wholesale domains verified against established company contacts and publisher referrals.

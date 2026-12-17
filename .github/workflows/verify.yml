@@ -29,6 +29,19 @@ jobs:
           node --check /tmp/nc-app.js
       - name: Execute retailer app interaction smoke test
         run: node tests/site-smoke.mjs
+      - name: Build standalone buyer catalog
+        run: python scripts/build_standalone.py
+      - name: Execute real offline buyer interactions
+        run: node tests/standalone-smoke.mjs
+      - name: Verify reproducible offline catalog
+        run: |
+          cp dist/NC-Games-On-Shelves-Offline.html /tmp/nc-standalone-first.html
+          python scripts/build_standalone.py
+          cmp /tmp/nc-standalone-first.html dist/NC-Games-On-Shelves-Offline.html
+      - uses: actions/upload-artifact@v4
+        with:
+          name: NC-games-retailer-offline-catalog
+          path: dist/NC-Games-On-Shelves-Offline.html
       - name: Generate one-page retailer PDF
         run: python scripts/build_flyer.py
       - name: Assert one page
@@ -54,8 +67,8 @@ jobs:
           name: NC-games-retailer-flyer
           path: flyer/NC-Games-On-Shelves.pdf
 
-  publish-flyer:
-    # A direct, public PDF works without GitHub Pages or an Actions login.
+  publish-retailer-artifacts:
+    # Publish verified PDF and downloadable self-contained HTML without Pages.
     # Publishing only follows successful tests, and PRs never receive write access.
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     needs: validate
@@ -70,7 +83,11 @@ jobs:
         with:
           name: NC-games-retailer-flyer
           path: flyer
-      - name: Publish tested PDF to main only if changed
+      - uses: actions/download-artifact@v4
+        with:
+          name: NC-games-retailer-offline-catalog
+          path: dist
+      - name: Publish tested retailer files to main only if changed
         run: |
           # Checkout can be stale if another commit arrives while tests run.
           # Compare against the remote immediately before publishing.
@@ -79,14 +96,14 @@ jobs:
             echo "Newer main commit exists; leave flyer publication to its workflow."
             exit 0
           fi
-          git add -- flyer/NC-Games-On-Shelves.pdf
+          git add -- flyer/NC-Games-On-Shelves.pdf dist/NC-Games-On-Shelves-Offline.html
           if git diff --cached --quiet; then
-            echo "Public PDF already matches verified output."
+            echo "Public PDF and offline HTML already match verified output."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Publish verified retailer PDF [skip ci]"
+          git commit -m "Publish verified retailer PDF and offline HTML [skip ci]"
           # If another push wins the race, that newer run owns the publication.
           # Preserve real failures (permissions, network) instead of hiding them.
           if ! git push origin HEAD:main; then

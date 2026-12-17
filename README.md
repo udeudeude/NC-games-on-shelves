@@ -11,6 +11,8 @@ A research-backed initiative to help stores stock tabletop games by North Caroli
 - [GDofNC as-listed discovery roster](research/gdofnc-published-upcoming.tsv): 105 published/upcoming entries recorded from the group's public game index (81 published, 24 upcoming). [Coverage report](research/gdofnc-coverage.md): 23 titles currently represented in the curated catalog and 82 not yet individually vetted. Generate or verify with `python scripts/report_coverage.py [--check]`. These are **leads**, not available-to-order claims.
 - [Automated catalog tests](tests/test_catalog.py) and an [executed retailer interaction smoke test](tests/site-smoke.mjs), run with every commit.
 
+**Working offline catalog:** [Downloadable single-file HTML](dist/NC-Games-On-Shelves-Offline.html) contains all 31 researched editions. Select **Download raw** on the GitHub file page, save as an `.html` file and open in a desktop browser. Search, filtering, shortlist printing, supplier inquiries and the buyer CSV work without a local server or internet. Supplier websites and the separate PDF require connectivity, and supplier stock must still be checked. **Shareable shelf URLs are disabled for local files** to prevent disclosure of unopenable private file paths. Actual iPhone/iPad Safari behavior has not been tested. Regenerate with `python scripts/build_standalone.py`.
+
 **Run locally:** From the repository root, run `python -m http.server 8000` and open `http://localhost:8000`. Opening `index.html` directly from the file system may fail to load JSON.
 
 **Build PDF:** Install `reportlab`, then run `python scripts/build_flyer.py`. The output is `flyer/NC-Games-On-Shelves.pdf`. GitHub Actions also builds and validates a one-page PDF on every push.
