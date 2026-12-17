@@ -203,3 +203,9 @@ Research the eleven *published* Asheville-linked titles missing from the catalog
 - Verify the latest GitHub Actions run after changes. No real-device Safari spreadsheet import test has been performed.
 - Public Pages site is still not verified enabled; connected GitHub tools cannot change Pages repository settings.
 - Prioritize current title-specific US wholesale paths for Asheville-designed games; pilot the buyer workflow with willing retailers after site deployment.
+
+### Same-session geographic correction and print review (2026-12-17)
+- Revisited the primary [Mike Belsole profile](https://gdofnc.herokuapp.com/users/michael-belsole-iii): it says he **lives in North Carolina** and belongs to the **Asheville chapter**, not that he necessarily lives in Asheville. By contrast [Julio E. Nazario's profile](https://gdofnc.herokuapp.com/users/julio-nazario) explicitly identifies Asheville as his base.
+- The web catalog now labels **Asheville chapter affiliate** separately from **Asheville designer**, and ranks confirmed city associations above chapter affiliations. Added a behavioral assertion for both badges.
+- Found the PDF generator had the same misleading 'ASHEVILLE DESIGNER' assertion for *Smug Owls* and *Sky 5*. Changed it to 'ASHEVILLE CHAPTER AFFILIATE' for chapter-only evidence, adjusted the award footer, and added a PDF-text regression assertion. Font measurements confirm both replacement strings fit their allotted widths.
+- **Verification:** previous CSV-export and catalog pipeline passed [run 49985010981](https://github.com/udeudeude/NC-games-on-shelves/actions/runs/49985010981); final PDF/label revision is separately checked by subsequent workflow run. Actual hosted Pages and iPhone Safari behavior remain unverified.
