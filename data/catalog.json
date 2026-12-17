@@ -459,12 +459,13 @@
       "work": "critter-kitchen",
       "name": "Critter Kitchen",
       "designers": [
-        "Alex Cutler"
+        "Alex Cutler",
+        "Peter C. Hayward"
       ],
       "publisher": "Cardboard Alchemy",
       "connection": "designer",
       "region": "Triangle",
-      "regionBasis": "Alex Cutler GDofNC profile says Wake Forest, NC.",
+      "regionBasis": "North Carolina connection is co-designer Alex Cutler, whose GDofNC profile specifies Wake Forest, NC. Cardboard Alchemy's official game page also credits Peter C. Hayward, whose NC residence has not been verified.",
       "age": 12,
       "players": [
         1,
@@ -474,18 +475,44 @@
         60,
         60
       ],
-      "msrp": null,
-      "sku": "PCBA-CA05-GAMS-EN",
+      "msrp": 44.99,
+      "sku": "CA05-GAMS-EN",
       "category": "Worker-placement family strategy",
       "status": "published",
-      "product": "https://allplay.com/board-games/critter-kitchen",
-      "routes": [],
+      "product": "https://cardboardalchemy.com/critter-kitchen/",
+      "routes": [
+        {
+          "name": "Asmodee USA",
+          "type": "Asmodee USA active US trade catalog (retrieved 2026-12-17); Lucky Duck Games trade studio, standard base game, 5 per case; listing only, stock unknown",
+          "url": "https://www.asmodeena.com/ActiveCatalog.pdf#page=40",
+          "certainty": "listed"
+        }
+      ],
       "sources": [
         "https://gdofnc.herokuapp.com/games",
         "https://gdofnc.herokuapp.com/users/alex-cutler",
-        "https://allplay.com/board-games/critter-kitchen"
+        "https://allplay.com/board-games/critter-kitchen",
+        "https://cardboardalchemy.com/critter-kitchen/",
+        "https://luckyduckgames.com/usa/game/974-2065-critter-kitchen",
+        "https://www.asmodeena.com/ActiveCatalog.pdf",
+        "https://store.asmodee.com/products/critter-kitchen"
       ],
-      "warning": "Product listing displays $45 while specifications list $39 MSRP; price withheld pending confirmation."
+      "warning": "Buyer caution: Asmodee USA's official active trade catalog lists standard Critter Kitchen as CA05-GAMS-EN (UPC 5905965251168, five per case, MSRP $44.99) under the Lucky Duck Games trade studio; Cardboard Alchemy is the original publisher. Allplay shows $45 and another $39 specification, with a different PCBA-prefixed identifier. Asmodee's consumer store says sold out and Allplay says unavailable in the contiguous US (2026-12-17); neither status proves dealer warehouse stock. Supplier account inventory, exact edition and pricing must be checked. Co-designer Peter C. Hayward has no verified NC residence.",
+      "upc": "5905965251168",
+      "stockEvidence": [
+        {
+          "channel": "Asmodee USA consumer store (not dealer-account inventory)",
+          "status": "Sold out",
+          "checked": "2026-12-17",
+          "url": "https://store.asmodee.com/products/critter-kitchen"
+        },
+        {
+          "channel": "Allplay consumer listing for contiguous United States (not dealer inventory)",
+          "status": "Not currently available in contiguous US",
+          "checked": "2026-12-17",
+          "url": "https://allplay.com/board-games/critter-kitchen"
+        }
+      ]
     },
     {
       "id": "art-society",
@@ -900,7 +927,7 @@
         20,
         20
       ],
-      "msrp": 19.95,
+      "msrp": 24.95,
       "sku": "PANSANDCORE",
       "category": "Family tile-drafting and placement",
       "status": "published",
@@ -910,6 +937,12 @@
           "name": "Pandasaurus Direct",
           "type": "publisher-direct wholesale listing (case pack 6)",
           "url": "https://pandasaurusdirect.com/pages/catalog",
+          "certainty": "listed"
+        },
+        {
+          "name": "Asmodee USA",
+          "type": "Asmodee USA active US trade catalog (retrieved 2026-12-17); PANSANDCORE, 6 per case, MSRP $24.95; no confirmed dealer stock",
+          "url": "https://www.asmodeena.com/ActiveCatalog.pdf#page=43",
           "certainty": "listed"
         }
       ],
@@ -934,9 +967,12 @@
         "https://pandasaurusdirect.com/pages/catalog",
         "https://pandasaurusdirect.com/products/sandcastles",
         "https://boardgamegeek.com/boardgame/469599/sandcastles",
-        "https://pandasaurusgames.com/pages/retailers"
+        "https://pandasaurusgames.com/pages/retailers",
+        "https://www.asmodeena.com/ActiveCatalog.pdf",
+        "https://store.asmodee.com/products/sandcastles"
       ],
-      "warning": "Wholesale catalog showed stock, but its own linked product page said sold out when checked 2026-12-16. Immediate ordering status is uncertain; contact supplier before promising availability."
+      "warning": "Price discrepancy: Asmodee USA's active trade catalog lists MSRP $24.95, case of 6 and UPC 850059057483, while Pandasaurus's current consumer page advertises $19.95. The Pandasaurus Direct wholesale export reported in stock (500+) but its named wholesale page reported Sold out on 2026-12-16. Asmodee's consumer store also says Sold out; none of those observations establishes current Asmodee dealer stock. Verify supplier inventory, pricing and margin before making a buying commitment.",
+      "upc": "850059057483"
     },
     {
       "id": "beasts",
@@ -969,6 +1005,12 @@
           "type": "publisher-direct wholesale listing (backordered, case pack 6)",
           "url": "https://pandasaurusdirect.com/pages/catalog",
           "certainty": "listed"
+        },
+        {
+          "name": "Asmodee USA",
+          "type": "Asmodee USA active US trade catalog (retrieved 2026-12-17); PANBEASTCORE, 6 per case, MSRP $17.95; no confirmed dealer stock",
+          "url": "https://www.asmodeena.com/ActiveCatalog.pdf#page=43",
+          "certainty": "listed"
         }
       ],
       "stockEvidence": [
@@ -991,9 +1033,12 @@
         "https://pandasaurusdirect.com/pages/catalog",
         "https://pandasaurusdirect.com/products/beasts",
         "https://pandasaurusgames.com/products/beasts",
-        "https://pandasaurusgames.com/pages/retailers"
+        "https://pandasaurusgames.com/pages/retailers",
+        "https://www.asmodeena.com/ActiveCatalog.pdf",
+        "https://store.asmodee.com/products/beasts"
       ],
-      "warning": "Not immediately orderable from Pandasaurus Direct (backordered 2026-12-16). Conflicting specifications: wholesale says 12+ / 2–6 players, consumer publisher says 8+ / 2–5; GDofNC says 12+ / 2–5. Display uses more conservative limits pending box verification."
+      "warning": "Not immediately orderable from Pandasaurus Direct (backordered 2026-12-16). Conflicting specifications: wholesale says 12+ / 2–6 players, consumer publisher says 8+ / 2–5; GDofNC says 12+ / 2–5. Display uses more conservative limits pending box verification. Asmodee USA's active trade catalog also lists PANBEASTCORE, UPC 850059057346, six per case, but trade listing is not confirmed stock; Asmodee's consumer storefront says Sold out. Exclude from automatic starter shelves until direct orderability is verified.",
+      "upc": "850059057346"
     },
     {
       "id": "smug-owls-pompous",
