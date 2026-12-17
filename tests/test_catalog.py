@@ -169,6 +169,7 @@ class CatalogTests(unittest.TestCase):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
         self.assertIn('value="asmodee"', html)
         self.assertIn('if(choice==="asmodee")', html)
+        self.assertIn('r.name==="Allplay Wholesale" || r.name==="Allplay"', html)
 
     def test_wholesale_links_exclude_unverified_lookalike_domain(self):
         for game in GAMES:
@@ -177,10 +178,17 @@ class CatalogTests(unittest.TestCase):
             for source in game["sources"]:
                 self.assertNotIn("gtsdistribution.store", source)
 
+    def test_flyer_excludes_geographically_unresolved_publishers(self):
+        source = (ROOT / "scripts/build_flyer.py").read_text(encoding="utf-8")
+        self.assertIn('"a-place-for-all-my-books"', source)
+        ids_block = source.split("IDS = [", 1)[1].split("]", 1)[0]
+        self.assertNotIn('"tsuro"', ids_block)
+        self.assertNotIn("Calliope publishes a Spindale mailing address", source)
+
     def test_flyer_ids_exist(self):
         source = (ROOT / "scripts/build_flyer.py").read_text(encoding="utf-8")
         for ident in ("smug-owls", "sky-5", "dont-botch-broccoli",
-                      "mountain-goats-legacy", "off-with-their-heads", "tsuro"):
+                      "mountain-goats-legacy", "off-with-their-heads", "a-place-for-all-my-books"):
             self.assertIn(ident, source)
             self.assertIn(ident, {g["id"] for g in GAMES})
 
