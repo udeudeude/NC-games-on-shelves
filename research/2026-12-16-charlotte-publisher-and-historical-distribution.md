@@ -21,9 +21,9 @@ INI's assortment is closer to a conventional **toy/gift and mass-market game** p
 - [Asmodee Canada's current catalog](https://shop.asmodee.ca/en/pandasaurus-games-canadian-exclusive/pan202007) identifies **PAN202007**. These are **different printed codes**, so do not assume they represent the same currently orderable item without corroboration.
 - The earlier search of [Pandasaurus Direct's US wholesale export](https://pandasaurusdirect.com/pages/catalog) did not find Ctrl. **No current US title-specific listing was confirmed during this check.** The retailer catalog therefore leaves Ctrl's ordering routes empty while retaining the historical evidence.
 
-## Additional distributor research lead: GTS
+## Distributor-domain correction: GTS
 
-[GTS's public wholesale board-game catalog](https://www.gtsdistribution.store/catalog?inStock=1&line=Board+Games) allows title/SKU searching without login and states dealer ordering terms. Its published freight policy lists a **$3,000 shipping threshold**, which may be a poor fit for a single independent toy shop unless it already orders from GTS. No title-specific listing for the investigated Asheville games has yet been established; do not add GTS as an ordering route by association.
+**Security correction (2026-12-16):** The earlier link to a lookalike `gtsdistribution[.]store` domain was unverified and has been withdrawn. It should **not** be used for retailer signups or payments. The established distributor is [GTS Distribution at gtsdistribution.com](https://www.gtsdistribution.com/), and its [published account instructions](https://www.gtsdistribution.com/info/open-a-gts-business-account.asp) provide different contact details. See the [dedicated source and domain review](2026-12-16-us-distribution-verification-and-domain-safety.md). No GTS title-specific listing should be added without official-domain corroboration.
 
 ## Quality and scope
 
