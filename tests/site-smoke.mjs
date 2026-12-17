@@ -99,10 +99,39 @@ assert.equal(vm.runInNewContext('csvCell("=HYPERLINK(1)")', context), '"\'=HYPER
 assert.equal(vm.runInNewContext('csvCell("+2")', context), '"\'+2"');
 assert.equal(vm.runInNewContext('csvCell("quoted \\"cell\\"")', context), '"quoted ""cell"""');
 
+// A buyer can build a conservative supplier-listed shelf from actual filters.
+handlers.get('reset:click')();
+handlers.get('starterShelf:click')();
+let suggested = [...vm.runInNewContext('chosen', context)];
+assert.equal(suggested.length, 6, 'Default starter shelf should contain six titles');
+for (const id of suggested) {
+  const g = catalog.games.find(x => x.id === id);
+  assert.equal(g.status, 'published');
+  assert.ok(!g.requiresBaseGame, 'Starter must exclude expansion-only products');
+  assert.ok(!['publisher-postal', 'publisher-location-unresolved'].includes(g.connection));
+  assert.ok(g.routes.some(r => r.certainty === 'listed' && !r.type.toLowerCase().includes('inquiry') && /wholesale|distributor/i.test(r.type)));
+  assert.ok(!(g.stockEvidence || []).some(s => /sold out|backorder/i.test(s.status)));
+}
+assert.match(getElement('shelf-message').textContent, /Confirm current stock/);
+getElement('route').value = 'acd';
+handlers.get('route:input')();
+handlers.get('starterShelf:click')();
+suggested = [...vm.runInNewContext('chosen', context)];
+assert.ok(suggested.length > 0 && suggested.length < 6, 'Supplier-specific shelf should be smaller');
+assert.ok(suggested.every(id => catalog.games.find(g => g.id === id).routes.some(r => r.name === 'ACD Distribution')));
+const before = suggested.join(',');
+getElement('route').value = 'none';
+handlers.get('route:input')();
+handlers.get('starterShelf:click')();
+assert.equal([...vm.runInNewContext('chosen', context)].join(','), before, 'Empty supplier choices must preserve the previous selection');
+assert.match(getElement('shelf-message').textContent, /No eligible standalone/);
+handlers.get('reset:click')();
+assert.equal(getElement('shelf-message').textContent, '', 'Reset must clear stale shelf feedback');
+
 // Clear the selected shelf and reset the buyer filters.
 handlers.get('clear:click')();
 assert.equal(getElement('shortlist').hidden, true);
 handlers.get('reset:click')();
 assert.equal(getElement('route').value, 'all');
 assert.match(result.innerHTML, /data-id="tsuro"/);
-console.log('Retailer app smoke test: render, filter, select, print, export, CSV injection safety, restore and reset passed');
+console.log('Retailer app smoke test: render, filter, select, print, export, CSV injection safety, supplier-aware starter shelf, restore and reset passed');

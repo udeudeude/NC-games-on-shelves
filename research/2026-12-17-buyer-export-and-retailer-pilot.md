@@ -27,3 +27,9 @@ The catalog supports an exportable buyer research sheet for selected games. Each
 
 ## Next
 Resolve the unhosted live website (GitHub Pages currently requires repository configuration); test CSV downloads in Safari and actual spreadsheet software; pursue title-level distributor details for Asheville games without conflating historical catalog entries with present stock.
+
+
+## December 17 first-party retailer evidence and shelf-builder test
+- Runaway Parade's [official Smug Owls retailer map](https://www.runawayparade.com/smugowlsretail), checked December 17, lists **Well Played (Asheville, NC)** among stores carrying *Smug Owls*. This is publisher-reported local retail placement, not independently reverified shelf inventory or an established project relationship. Do not present it as real-time stock or a partnership.
+- Added a one-click supplier-listed starter shelf. It uses active age, region, text, and supplier filters, and replaces a shortlist only when eligible matches exist. It suggests up to six published standalone products with specific wholesale listings, excludes contested location-only ties, expansions and supplier backorder/sold-out snapshots, and cautions that listings are not stock.
+- Behavioral tests exercise six-item selection, eligibility exclusions, narrower ACD-only selection, zero-match preservation and feedback reset. Actual Safari and retailer order-placement trials are still outstanding.

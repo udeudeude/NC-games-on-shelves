@@ -209,3 +209,21 @@ Research the eleven *published* Asheville-linked titles missing from the catalog
 - The web catalog now labels **Asheville chapter affiliate** separately from **Asheville designer**, and ranks confirmed city associations above chapter affiliations. Added a behavioral assertion for both badges.
 - Found the PDF generator had the same misleading 'ASHEVILLE DESIGNER' assertion for *Smug Owls* and *Sky 5*. Changed it to 'ASHEVILLE CHAPTER AFFILIATE' for chapter-only evidence, adjusted the award footer, and added a PDF-text regression assertion. Font measurements confirm both replacement strings fit their allotted widths.
 - **Verification:** previous CSV-export and catalog pipeline passed [run 49985010981](https://github.com/udeudeude/NC-games-on-shelves/actions/runs/49985010981); final PDF/label revision is separately checked by subsequent workflow run. Actual hosted Pages and iPhone Safari behavior remain unverified.
+
+
+## 2026-12-17 — Supplier-aware starter shelf and local retailer evidence
+
+### Implemented
+- Built **Build supplier-listed shelf** in the retailer app. Active text, geographic, age, and supplier filters feed an up-to-six game starting assortment from published standalone titles with product-specific wholesale listings. An existing selection is replaced only if matches exist.
+- Excluded expansions requiring base games, contested publisher-office-only North Carolina claims, backordered/sold-out supplier snapshots, and generic retailer inquiries. The interface explicitly distinguishes title-level listing from present stock.
+- Added executed JavaScript test cases for default six-title selection, route-specific smaller shortlists, geographic/dependency exclusions, and retaining selections on no results.
+- Verified [Runaway Parade's retailer map](https://www.runawayparade.com/smugowlsretail) names **Well Played, Asheville** for *Smug Owls*. This is publisher-reported prior or present placement, not a current stock check or project partnership. Documented the potential local retail validation lead in the pilot research note.
+- Rechecked the public GitHub Pages URL; hosting remains unconfirmed. Official configure-pages action documentation requires additional credentials for automatic first-time enablement, so no knowingly failing deployment job was introduced.
+
+### Adversarial revisions
+1. **Buyer:** A filtered list still required manual purchasing-route vetting. The starter shelf now limits its suggestions to verified title-level listings and honors existing distributor filters.
+2. **Reader:** The button explains that a rebuilt shortlist replaces previous choices, and the result states stock still needs supplier confirmation.
+3. **Wholesale specialist:** Expansions, disputed geographic claims, and stock contradictions cannot enter the automated shortlist. A listing still does not imply orderability.
+
+### Next
+Verify the GitHub Actions result; publish the actual Pages site once repository Pages configuration is enabled; test Safari/real retailer tasks; continue authentic US wholesale verification for Asheville-designed Ctrl, Freehand and Dulce.
