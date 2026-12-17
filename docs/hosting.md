@@ -12,6 +12,10 @@ Expected address: **https://udeudeude.github.io/NC-games-on-shelves/**
 
 This repository's connected GitHub actions can edit code and verify commits, but currently do not expose the repository Pages enablement setting. The site's actual public availability must be checked after configuration; do not state that it is live based only on committing source files.
 
+## Public flyer without Pages
+
+The [one-page retailer PDF](https://raw.githubusercontent.com/udeudeude/NC-games-on-shelves/main/flyer/NC-Games-On-Shelves.pdf) has its own public raw-file address, independent of the website. After successful validation of a push to `main`, the verification workflow commits the tested binary to `flyer/` **only if the bytes changed**. The browser's PDF link points to that file even before Pages is enabled. Publication uses a token scoped to repository contents on the default branch, not pull requests. Check the PDF URL after the first publishing workflow run before distributing it.
+
 ## Acceptance checks on the actual site
 
 1. Load on phone and desktop. The page should show game cards, not raw JavaScript text after the footer.
@@ -19,9 +23,10 @@ This repository's connected GitHub actions can edit code and verify commits, but
 3. Select *Tsuro* using the unfiltered view, then filter to ACD. *Tsuro* should disappear from the catalog view but remain in the saved shortlist; **Print selected games** must include it.
 4. While *Tsuro* is selected but hidden by the ACD filter, choose **Download buyer list (CSV)**. Open the file in a spreadsheet and verify it contains *Tsuro*, each of its documented supplier leads, and the caveat about Calliope's unresolved North Carolina location, but not the unselected ACD games. Treat it as a research sheet, not an order.
 5. Cancel/finish printing and confirm the original filter view returns.
-6. Verify that supplier links go to authentic domains and open the expected product or supplier page. Never enter dealer credentials via a domain that has not been independently authenticated.
-7. Do not mistake a successful app smoke test or a title-specific wholesale listing for validated live distributor inventory.
+6. Open the **View one-page retailer PDF** link; confirm it displays the six-title, single-page handout without logging in to GitHub.
+7. Verify that supplier links go to authentic domains and open the expected product or supplier page. Never enter dealer credentials via a domain that has not been independently authenticated.
+8. Do not mistake a successful app smoke test or a title-specific wholesale listing for validated live distributor inventory.
 
 ## Automated checks
 
-The `Verify catalog and PDF` workflow runs unit and discovery tests, validates browser JavaScript syntax, executes a JavaScript interaction smoke test, builds a one-page PDF, and confirms that it is one page. A successful workflow tests committed code; it does not activate hosting or provide proof of the hosted site's performance.
+The `Verify catalog and PDF` workflow runs unit and discovery tests, validates browser JavaScript syntax, executes a JavaScript interaction smoke test, builds a one-page PDF, and confirms that it is one page. A successful workflow tests committed code and now attempts to publish a public PDF on main; it does not activate hosting or provide proof of the hosted site's performance.

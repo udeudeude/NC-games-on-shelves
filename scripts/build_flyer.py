@@ -77,7 +77,7 @@ def main():
         raise ValueError(f"Missing flyer game records: {sorted(missing)}")
     dest.parent.mkdir(parents=True, exist_ok=True)
     regular, bold, serif = setup_fonts()
-    c = canvas.Canvas(str(dest), pagesize=(612, 792), pageCompression=1)
+    c = canvas.Canvas(str(dest), pagesize=(612, 792), pageCompression=1, invariant=1)
     c.setTitle("North Carolina Games | Retailer Starter Shelf")
     c.setAuthor("NC Games on Shelves")
     c.setFillColor(CREAM)

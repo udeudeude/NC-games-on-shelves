@@ -232,3 +232,22 @@ Verify the GitHub Actions result; publish the actual Pages site once repository 
 ### Specialist follow-up: enforce selected *supplier*, not just any supplier
 - The first version required the game to have at least one title-specific listing but could, in principle, combine an unrelated supplier's title-specific listing with a generic inquiry at the buyer-selected supplier. Corrected starter shelf eligibility to apply the current supplier filter only to the game's title-listed routes.
 - The executable smoke test injects a mock ACD inquiry on an Asmodee-listed product and asserts that it cannot appear on an ACD starter shelf. This guards against a consequential wholesaler attribution error as research grows.
+
+
+## 2026-12-17 — Public retailer PDF delivery without waiting for site hosting
+
+### Implemented
+- Found a major adoption barrier: the one-page retailer PDF existed only behind an ephemeral GitHub Actions artifact. A shop owner receiving the website link could not open the handout directly, and GitHub Pages was still not enabled.
+- Added a direct, browser-viewable [one-page PDF](https://raw.githubusercontent.com/udeudeude/NC-games-on-shelves/main/flyer/NC-Games-On-Shelves.pdf) link to the retailer website and README, and a protected workflow publication job that commits the tested PDF under `flyer/` after successful validation of pushes to main. It will never run for pull requests, and skips writes when the content has not changed or the branch moved.
+- Enabled ReportLab invariant metadata for reproducible PDF bytes and added an acceptance comparison on repeat builds. This prevents arbitrary binary churn on documentation-only commits.
+- Added a regression test for the public link, deterministic generator option, and gated release configuration; updated publication and real-browser acceptance documentation.
+
+### Adversarial review
+1. **Retailer:** A handout hidden inside a workflow artifact is not a usable sales resource. The PDF now has a direct public address independent of Pages settings.
+2. **Reader:** The catalog's hero had no simple printable entry point. Added a prominent but secondary PDF link alongside the main catalog action.
+3. **Wholesale specialist:** A published PDF must be the exact verified version, not a different render or an inventory guarantee. Publication depends on a successful build and retains the existing route/stock caveats.
+
+### Verification and next priority
+- Previous one-page PDF was rendered and visually inspected: all six cards, ordering channel labels, and caution text are legible. This change does not alter layout, only deterministic metadata.
+- **Pending first run:** Confirm the new workflow actually commits the PDF, then verify the public raw URL and the downloadable one-page file. This step can still be blocked if GitHub Actions contents write permission is disabled by repository policy.
+- Next priority after reliable public download: enable and verify GitHub Pages; test mobile Safari; seek verified title-level US wholesale purchasing paths for Asheville-designed games.

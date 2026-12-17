@@ -196,6 +196,18 @@ class CatalogTests(unittest.TestCase):
         self.assertNotIn('"tsuro"', ids_block)
         self.assertNotIn("Calliope publishes a Spindale mailing address", source)
 
+    def test_public_pdf_and_safe_publish_workflow(self):
+        html = (ROOT / "index.html").read_text(encoding="utf-8")
+        workflow = (ROOT / ".github/workflows/verify.yml").read_text(encoding="utf-8")
+        flyer_source = (ROOT / "scripts/build_flyer.py").read_text(encoding="utf-8")
+        self.assertIn("https://raw.githubusercontent.com/udeudeude/NC-games-on-shelves/main/flyer/NC-Games-On-Shelves.pdf", html)
+        self.assertIn('invariant=1', flyer_source)
+        self.assertIn('publish-flyer:', workflow)
+        self.assertIn('needs: validate', workflow)
+        self.assertIn("github.event_name == 'push'", workflow)
+        self.assertIn('contents: write', workflow)
+        self.assertIn('git diff --cached --quiet', workflow)
+
     def test_flyer_ids_exist(self):
         source = (ROOT / "scripts/build_flyer.py").read_text(encoding="utf-8")
         for ident in ("smug-owls", "sky-5", "dont-botch-broccoli",

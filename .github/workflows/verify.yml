@@ -44,7 +44,45 @@ jobs:
           assert text.count('ASHEVILLE CHAPTER AFFILIATE') >= 2, 'Chapter-only locality incorrectly presented as verified Asheville residence'
           print('One-page PDF verified:', path)
           PY
+      - name: Check deterministic PDF output
+        run: |
+          cp flyer/NC-Games-On-Shelves.pdf /tmp/nc-flyer-first.pdf
+          python scripts/build_flyer.py
+          cmp /tmp/nc-flyer-first.pdf flyer/NC-Games-On-Shelves.pdf
       - uses: actions/upload-artifact@v4
         with:
           name: NC-games-retailer-flyer
           path: flyer/NC-Games-On-Shelves.pdf
+
+  publish-flyer:
+    # A direct, public PDF works without GitHub Pages or an Actions login.
+    # Publishing only follows successful tests, and PRs never receive write access.
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: validate
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/download-artifact@v4
+        with:
+          name: NC-games-retailer-flyer
+          path: flyer
+      - name: Publish tested PDF to main only if changed
+        run: |
+          # Avoid publishing a stale flyer if a newer commit arrived meanwhile.
+          if [ "$(git rev-parse HEAD)" != "$GITHUB_SHA" ]; then
+            echo "Newer main commit exists; this run will not publish an outdated flyer."
+            exit 0
+          fi
+          git add -- flyer/NC-Games-On-Shelves.pdf
+          if git diff --cached --quiet; then
+            echo "Public PDF already matches verified output."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Publish verified retailer PDF [skip ci]"
+          git push origin HEAD:main
