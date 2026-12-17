@@ -16,7 +16,7 @@ from reportlab.pdfbase.ttfonts import TTFont
 
 IDS = [
     "smug-owls", "sky-5", "dont-botch-broccoli",
-    "mountain-goats-legacy", "off-with-their-heads", "tsuro",
+    "mountain-goats-legacy", "off-with-their-heads", "a-place-for-all-my-books",
 ]
 HOOKS = {
     "smug-owls": "Answer improbable riddles together.",
@@ -24,7 +24,7 @@ HOOKS = {
     "dont-botch-broccoli": "A five-minute simultaneous card game.",
     "mountain-goats-legacy": "Accessible evolving dice adventure.",
     "off-with-their-heads": "Interactive reveal-and-write strategy.",
-    "tsuro": "A modern, easy-to-teach family classic.",
+    "a-place-for-all-my-books": "Cozy book organizing for readers & gamers.",
 }
 DARK = HexColor("#16382E")
 GREEN = HexColor("#D8E6A4")
@@ -169,7 +169,7 @@ def main():
     c.setFillColor(MUTED)
     c.setFont(regular, 8.2)
     c.drawString(37, 76, "Asheville-area Smug Owls: Origins Best Party/Social Game winner (2023 award cycle).")
-    c.drawString(37, 63, "Calliope publishes a Spindale mailing address; its operating location remains unverified.")
+    c.drawString(37, 63, "A Place for All My Books: the standard edition is listed at ACD as SND1025.")
     c.setStrokeColor(BORDER)
     c.line(37, 49, 575, 49)
     c.setFillColor(MUTED)
