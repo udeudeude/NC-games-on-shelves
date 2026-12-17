@@ -370,17 +370,27 @@
         45,
         45
       ],
-      "msrp": 40,
+      "msrp": 39.99,
       "sku": "GME-MFS",
       "category": "Deduction and words",
       "status": "published",
       "product": "https://www.allplay.com/board-games/a-message-from-the-stars",
-      "routes": [],
+      "routes": [
+        {
+          "name": "Asmodee USA",
+          "type": "distributor trade catalog listing",
+          "url": "https://www.asmodeena.com/AUSA-Active-06012026.pdf",
+          "certainty": "listed"
+        }
+      ],
       "sources": [
         "https://gdofnc.herokuapp.com/games",
         "https://gdofnc.herokuapp.com/users/clarence-simpson",
-        "https://www.allplay.com/board-games/a-message-from-the-stars"
-      ]
+        "https://www.allplay.com/board-games/a-message-from-the-stars",
+        "https://www.asmodeena.com/AUSA-Active-06012026.pdf"
+      ],
+      "upc": "618149323586",
+      "warning": "Listed in Asmodee USA's dated June 2026 active trade catalog (GME-MFS; case 12); live distributor stock and account eligibility are unverified."
     },
     {
       "id": "chomp",
@@ -402,17 +412,27 @@
         20,
         20
       ],
-      "msrp": 20,
-      "sku": "GME-CH",
+      "msrp": 19.99,
+      "sku": "GMECH",
       "category": "Dinosaur card drafting",
       "status": "published",
       "product": "https://allplay.com/board-games/chomp",
-      "routes": [],
+      "routes": [
+        {
+          "name": "Asmodee USA",
+          "type": "distributor trade catalog listing",
+          "url": "https://www.asmodeena.com/AUSA-Active-06012026.pdf",
+          "certainty": "listed"
+        }
+      ],
       "sources": [
         "https://gdofnc.herokuapp.com/games",
         "https://gdofnc.herokuapp.com/users/clarence-simpson",
-        "https://allplay.com/board-games/chomp"
-      ]
+        "https://allplay.com/board-games/chomp",
+        "https://www.asmodeena.com/AUSA-Active-06012026.pdf"
+      ],
+      "upc": "618149323333",
+      "warning": "Asmodee USA's June 2026 active trade catalog lists Chomp (GMECH; case 24). This does not confirm December stock. Allplay's consumer page also says 'Not currently available' for the contiguous US; ask the distributor about current supply."
     },
     {
       "id": "critter-kitchen",
@@ -1173,6 +1193,49 @@
           "checked": "2026-12-16"
         }
       ]
+    },
+    {
+      "id": "a-place-for-all-my-books",
+      "work": "a-place-for-all-my-books",
+      "name": "A Place for All My Books",
+      "designers": [
+        "Alex Cutler",
+        "Mike Mihealsick"
+      ],
+      "publisher": "Smirk & Dagger",
+      "connection": "designer",
+      "region": "Triangle",
+      "regionBasis": "Both designers are labeled Triangle on the GDofNC game page. This is a chapter connection, not verified current residence for either designer.",
+      "age": 10,
+      "players": [
+        1,
+        4
+      ],
+      "minutes": [
+        40,
+        60
+      ],
+      "msrp": 44.99,
+      "sku": "SND1025",
+      "upc": "894769000407",
+      "category": "Cozy book-collecting strategy",
+      "status": "published",
+      "product": "https://smirkanddagger.com/products/a-place-for-all-my-books-a-cozy-game-of-gathering-organizing-and-admiring-good-books",
+      "routes": [
+        {
+          "name": "ACD Distribution",
+          "type": "distributor product listing",
+          "url": "https://www.acdd.com/a-place-for-all-my-books/",
+          "certainty": "listed"
+        }
+      ],
+      "sources": [
+        "https://gdofnc.herokuapp.com/games/a-place-for-all-my-books",
+        "https://www.acdd.com/a-place-for-all-my-books/",
+        "https://smirkanddagger.com/products/a-place-for-all-my-books-a-cozy-game-of-gathering-organizing-and-admiring-good-books",
+        "https://rules.dized.com/game/yXCjgmokT0ajcRZhTFOAEw/undefined"
+      ],
+      "warning": "ACD lists standard-edition SKU SND1025; MSRP $44.99, 1–4 players, 10+. The game also has distinct deluxe editions. No current ACD stock check is available. Use the publisher MSRP, not prices from unverified reseller domains."
     }
   ]
 }
