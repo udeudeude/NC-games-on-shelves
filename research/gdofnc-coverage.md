@@ -5,8 +5,8 @@ Generated from [the as-listed GDofNC roster](gdofnc-published-upcoming.tsv) and 
 **Important:** GDofNC's published/upcoming classifications are not current-stock or distributor confirmations. Rows may be expansions or editions rather than standalone retail products. The roster lists only designers shown on GDofNC's index and is not exhaustive of all co-designers.
 
 - Discovery entries from GDofNC: **105** (81 published, 24 upcoming as listed).
-- Direct title matches already in curated catalog: **20**.
-- Uncurated leads: **85** (62 published, 23 upcoming as listed).
+- Direct title matches already in curated catalog: **21**.
+- Uncurated leads: **84** (61 published, 23 upcoming as listed).
 
 A title match is **not** equivalent to commercial verification; the curated catalog can also contain independent North Carolina publishers and multiple editions of one work.
 
@@ -150,9 +150,6 @@ Best Eleven.
 
 ### Skybound Tabletop (1)
 Ultimate Dibs.
-
-### Smirk & Dagger (1)
-A Place for All My Books.
 
 ### Smirk & Laughter (1)
 Before There Were Stars.
