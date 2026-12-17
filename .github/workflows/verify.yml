@@ -41,6 +41,7 @@ jobs:
           text = p.pages[0].extract_text()
           for title in ['Smug Owls', 'Sky 5', "Don't Botch the Broccoli", 'A Place for All My Books']:
               assert title in text, f'Missing {title}'
+          assert text.count('ASHEVILLE CHAPTER AFFILIATE') >= 2, 'Chapter-only locality incorrectly presented as verified Asheville residence'
           print('One-page PDF verified:', path)
           PY
       - uses: actions/upload-artifact@v4
