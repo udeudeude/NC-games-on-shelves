@@ -118,7 +118,13 @@ handlers.get('route:input')();
 handlers.get('starterShelf:click')();
 suggested = [...vm.runInNewContext('chosen', context)];
 assert.ok(suggested.length > 0 && suggested.length < 6, 'Supplier-specific shelf should be smaller');
-assert.ok(suggested.every(id => catalog.games.find(g => g.id === id).routes.some(r => r.name === 'ACD Distribution')));
+assert.ok(suggested.every(id => catalog.games.find(g => g.id === id).routes.some(r => r.name === 'ACD Distribution' && r.certainty === 'listed')));
+// Reproduce a cross-supplier trap: an Asmodee-listed title also has a generic
+// ACD inquiry. It must not be suggested as ACD-listed.
+vm.runInNewContext("games.find(g => g.id === 'chomp').routes.push({name:'ACD Distribution',type:'publisher inquiry',certainty:'inquiry',url:'https://www.acdd.com/'})", context);
+handlers.get('starterShelf:click')();
+assert.ok(![...vm.runInNewContext('chosen', context)].includes('chomp'), 'A generic ACD inquiry must not inherit an Asmodee title listing');
+vm.runInNewContext("games.find(g => g.id === 'chomp').routes.pop()", context);
 const before = suggested.join(',');
 getElement('route').value = 'none';
 handlers.get('route:input')();

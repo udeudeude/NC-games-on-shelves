@@ -227,3 +227,8 @@ Research the eleven *published* Asheville-linked titles missing from the catalog
 
 ### Next
 Verify the GitHub Actions result; publish the actual Pages site once repository Pages configuration is enabled; test Safari/real retailer tasks; continue authentic US wholesale verification for Asheville-designed Ctrl, Freehand and Dulce.
+
+
+### Specialist follow-up: enforce selected *supplier*, not just any supplier
+- The first version required the game to have at least one title-specific listing but could, in principle, combine an unrelated supplier's title-specific listing with a generic inquiry at the buyer-selected supplier. Corrected starter shelf eligibility to apply the current supplier filter only to the game's title-listed routes.
+- The executable smoke test injects a mock ACD inquiry on an Asmodee-listed product and asserts that it cannot appear on an ACD starter shelf. This guards against a consequential wholesaler attribution error as research grows.
