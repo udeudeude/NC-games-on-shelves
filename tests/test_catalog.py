@@ -234,6 +234,39 @@ class CatalogTests(unittest.TestCase):
             self.assertIn("https://www.faire.com/brand/", game["sources"][1])
         self.assertEqual(by_id["tsuro-anniversary"]["work"], by_id["tsuro"]["work"])
 
+    def test_asmod_2026_reverse_supplier_match_and_stock_guard(self):
+        by_id = {g["id"]: g for g in GAMES}
+        self.assertGreaterEqual(len(GAMES), 31)
+        pinball = by_id["boxtop-pinball-haunted-house"]
+        wolves = by_id["the-wolves"]
+        self.assertEqual(pinball["designers"], ["Zachary Connelly", "Alex Cutler"])
+        self.assertIn("Wake Forest", pinball["region"])
+        self.assertEqual((pinball["sku"], pinball["upc"], pinball["msrp"]),
+                         ("PANBTPHH", "850059057070", 29.95))
+        self.assertEqual((wolves["sku"], wolves["upc"], wolves["msrp"]),
+                         ("PAN202203", "850029278658", 49.95))
+        self.assertEqual(wolves["region"], "Triangle chapter")
+        for game, case_pack in ((pinball, "4 per case"), (wolves, "6 per case")):
+            routes = [r for r in game["routes"] if r["name"] == "Asmodee USA"]
+            self.assertEqual(len(routes), 1)
+            self.assertEqual(routes[0]["certainty"], "listed")
+            self.assertIn("August 5 2026", routes[0]["type"])
+            self.assertIn("ausa_active-08052026.pdf#page=41", routes[0]["url"])
+            self.assertIn(case_pack, routes[0]["type"])
+            self.assertEqual(game["status"], "publisher sold out",
+                             "Buyer starter shelf must exclude documented publisher sellouts")
+            self.assertIn("stock", game["warning"].lower())
+        self.assertEqual(pinball["awards"][0]["result"], "Nominee")
+        self.assertEqual(pinball["awards"][0]["year"], 2024)
+        self.assertIn("boardgamequest.com/2024-board-game-award-nominees",
+                      pinball["awards"][0]["source"])
+        self.assertTrue(any(s["checked"] == "2026-12-17" and
+                            "Sold out" in s["status"] for s in pinball["stockEvidence"]))
+        self.assertTrue(any(r["name"] == "Pandasaurus Direct" and
+                            "boxtop-pinball-haunted-house" in r["url"] for r in pinball["routes"]))
+        self.assertNotIn("dont-skip-leg-day", by_id,
+                         "Older, absent supplier-list titles remain research leads")
+
     def test_catalog_review_date_not_hard_coded(self):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
         self.assertIn('id="inline-updated"', html)
