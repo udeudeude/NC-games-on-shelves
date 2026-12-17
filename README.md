@@ -9,13 +9,13 @@ A research-backed initiative to help stores stock tabletop games by North Caroli
 - [PDF download from the latest GitHub Actions run](actions/workflows/verify.yml). The successful workflow builds the PDF as a downloadable artifact; it is not yet checked into the repository as a binary.
 - [Evidence notebook](research/2026-12-16-commercial-leads.md) and [research method](docs/research-method.md).
 - [GDofNC as-listed discovery roster](research/gdofnc-published-upcoming.tsv): 105 published/upcoming entries recorded from the group's public game index (81 published, 24 upcoming). [Coverage report](research/gdofnc-coverage.md): 21 titles currently represented in the curated catalog and 84 not yet individually vetted. Generate or verify with `python scripts/report_coverage.py [--check]`. These are **leads**, not available-to-order claims.
-- [Automated catalog tests](tests/test_catalog.py), run with every commit.
+- [Automated catalog tests](tests/test_catalog.py) and an [executed retailer interaction smoke test](tests/site-smoke.mjs), run with every commit.
 
 **Run locally:** From the repository root, run `python -m http.server 8000` and open `http://localhost:8000`. Opening `index.html` directly from the file system may fail to load JSON.
 
 **Build PDF:** Install `reportlab`, then run `python scripts/build_flyer.py`. The output is `flyer/NC-Games-On-Shelves.pdf`. GitHub Actions also builds and validates a one-page PDF on every push.
 
-**Public hosting:** The app's source is ready for a static host, but GitHub Pages is not yet confirmed enabled. In GitHub repository Settings > Pages, choose deploy from branch `main`, folder `/(root)` to host it if authorized.
+**Public hosting:** GitHub Pages has not yet been verified enabled. Follow the [one-time publication and live-site acceptance checklist](docs/hosting.md).
 
 ## Most recent research: 2026 US distributor routes and buyer safety
 
