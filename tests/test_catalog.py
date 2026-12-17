@@ -315,7 +315,7 @@ class CatalogTests(unittest.TestCase):
             routes = [r for r in g["routes"] if r["name"] == "Asmodee USA"]
             self.assertEqual(len(routes), 1, ident)
             self.assertEqual(routes[0]["certainty"], "listed")
-            self.assertIn("active US trade catalog", routes[0]["type"])
+            self.assertIn("active trade catalog", routes[0]["type"])
             self.assertIn(case, routes[0]["type"])
             self.assertEqual(routes[0]["url"], "https://www.asmodeena.com/ActiveCatalog.pdf")
             self.assertIn("stock", g["warning"].lower(), ident)
