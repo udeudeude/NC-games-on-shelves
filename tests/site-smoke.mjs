@@ -175,6 +175,22 @@ for (const id of suggested) {
   assert.ok(!(g.stockEvidence || []).some(s => /sold out|backorder/i.test(s.status)));
 }
 assert.match(getElement('shelf-message').textContent, /Confirm current stock/);
+// An authenticated US trade-catalog listing is a buyer lead, not proof of
+// purchase-ready inventory. Contradictory consumer status must block the
+// one-click assortment even when the Asmodee supplier filter is selected.
+getElement('route').value = 'asmodee';
+handlers.get('route:input')();
+for (const id of ['critter-kitchen', 'sandcastles', 'beasts']) {
+  if (id !== 'beasts') assert.match(result.innerHTML, new RegExp('data-id="' + id + '"'));
+}
+assert.match(result.innerHTML, /CA05-GAMS-EN/);
+assert.match(result.innerHTML, /Peter C\. Hayward/);
+handlers.get('starterShelf:click')();
+const asmodeeSuggestions = [...vm.runInNewContext('chosen', context)];
+for (const id of ['critter-kitchen', 'sandcastles', 'beasts']) {
+  assert.ok(!asmodeeSuggestions.includes(id), id + ' has consumer-stock warnings or is publisher sold out');
+}
+handlers.get('reset:click')();
 getElement('route').value = 'acd';
 handlers.get('route:input')();
 handlers.get('starterShelf:click')();
