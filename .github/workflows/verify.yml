@@ -37,7 +37,7 @@ jobs:
           p = PdfReader(path)
           assert len(p.pages) == 1, f'Expected one page, got {len(p.pages)}'
           text = p.pages[0].extract_text()
-          for title in ['Smug Owls', 'Sky 5', "Don't Botch the Broccoli", 'Tsuro']:
+          for title in ['Smug Owls', 'Sky 5', "Don't Botch the Broccoli", 'A Place for All My Books']:
               assert title in text, f'Missing {title}'
           print('One-page PDF verified:', path)
           PY
