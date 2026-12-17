@@ -783,6 +783,219 @@
         "https://boardgamegeek.com/blog/1/blogpost/189503/designer-diary-spirits-of-christmas"
       ],
       "warning": "Official product page says sold out; designer reports potential restock around mid-2027, not a confirmed date. Retailer program advertises no minimum quantity and free shipping to US retailers. Do not represent title as orderable today."
+    },
+    {
+      "id": "sandcastles",
+      "work": "sandcastles",
+      "name": "Sandcastles",
+      "designers": [
+        "Alex Cutler"
+      ],
+      "publisher": "Pandasaurus Games",
+      "connection": "designer",
+      "region": "Triangle",
+      "regionBasis": "GDofNC Alex Cutler profile states that he lives in Wake Forest, NC (Triangle).",
+      "age": 8,
+      "players": [
+        2,
+        6
+      ],
+      "minutes": [
+        20,
+        20
+      ],
+      "msrp": 19.95,
+      "sku": "PANSANDCORE",
+      "category": "Family tile-drafting and placement",
+      "status": "published",
+      "product": "https://pandasaurusgames.com/products/sandcastles",
+      "routes": [
+        {
+          "name": "Pandasaurus Direct",
+          "type": "publisher-direct wholesale listing (case pack 6)",
+          "url": "https://pandasaurusdirect.com/pages/catalog",
+          "certainty": "listed"
+        }
+      ],
+      "stockEvidence": [
+        {
+          "channel": "Pandasaurus Direct catalog",
+          "status": "In stock (500+)",
+          "checked": "2026-12-16",
+          "url": "https://pandasaurusdirect.com/pages/catalog"
+        },
+        {
+          "channel": "Pandasaurus Direct product page",
+          "status": "Sold out",
+          "checked": "2026-12-16",
+          "url": "https://pandasaurusdirect.com/products/sandcastles"
+        }
+      ],
+      "sources": [
+        "https://gdofnc.herokuapp.com/games",
+        "https://gdofnc.herokuapp.com/users/alex-cutler",
+        "https://pandasaurusgames.com/products/sandcastles",
+        "https://pandasaurusdirect.com/pages/catalog",
+        "https://pandasaurusdirect.com/products/sandcastles",
+        "https://boardgamegeek.com/boardgame/469599/sandcastles"
+      ],
+      "warning": "Wholesale catalog showed stock, but its own linked product page said sold out when checked 2026-12-16. Immediate ordering status is uncertain; contact supplier before promising availability."
+    },
+    {
+      "id": "beasts",
+      "work": "beasts",
+      "name": "Beasts",
+      "designers": [
+        "Clarence Simpson"
+      ],
+      "publisher": "Pandasaurus Games",
+      "connection": "designer",
+      "region": "Triangle",
+      "regionBasis": "GDofNC Beasts page identifies Clarence Simpson with Triangle chapter; residence not independently established.",
+      "age": 12,
+      "players": [
+        2,
+        5
+      ],
+      "minutes": [
+        20,
+        30
+      ],
+      "msrp": 17.95,
+      "sku": "PANBEASTCORE",
+      "category": "Cooperative number-card strategy",
+      "status": "publisher sold out",
+      "product": "https://pandasaurusgames.com/products/beasts",
+      "routes": [
+        {
+          "name": "Pandasaurus Direct",
+          "type": "publisher-direct wholesale listing (backordered, case pack 6)",
+          "url": "https://pandasaurusdirect.com/pages/catalog",
+          "certainty": "listed"
+        }
+      ],
+      "stockEvidence": [
+        {
+          "channel": "Pandasaurus Direct catalog",
+          "status": "Backordered",
+          "checked": "2026-12-16",
+          "url": "https://pandasaurusdirect.com/pages/catalog"
+        },
+        {
+          "channel": "Pandasaurus Direct product page",
+          "status": "Sold out",
+          "checked": "2026-12-16",
+          "url": "https://pandasaurusdirect.com/products/beasts"
+        }
+      ],
+      "sources": [
+        "https://gdofnc.herokuapp.com/games",
+        "https://gdofnc.herokuapp.com/games/beasts",
+        "https://pandasaurusdirect.com/pages/catalog",
+        "https://pandasaurusdirect.com/products/beasts",
+        "https://pandasaurusgames.com/products/beasts"
+      ],
+      "warning": "Not immediately orderable from Pandasaurus Direct (backordered 2026-12-16). Conflicting specifications: wholesale says 12+ / 2–6 players, consumer publisher says 8+ / 2–5; GDofNC says 12+ / 2–5. Display uses more conservative limits pending box verification."
+    },
+    {
+      "id": "smug-owls-pompous",
+      "work": "smug-owls",
+      "name": "Smug Owls: Pompous Owls",
+      "designers": [
+        "Mike Belsole",
+        "Grace Kendall"
+      ],
+      "publisher": "Runaway Parade Games",
+      "connection": "designer",
+      "region": "Asheville chapter",
+      "regionBasis": "Mike Belsole listed in GDofNC Asheville chapter; Grace Kendall location not independently verified.",
+      "age": 8,
+      "players": [
+        3,
+        15
+      ],
+      "minutes": [
+        15,
+        20
+      ],
+      "msrp": 8.99,
+      "sku": null,
+      "category": "Riddle party-game expansion",
+      "status": "published",
+      "requiresBaseGame": "Smug Owls",
+      "product": "https://www.runawayparade.com/shop/p/smug-owls-pompous-owls-expansion-pack",
+      "routes": [
+        {
+          "name": "Runaway Parade Retailers",
+          "type": "publisher wholesale inquiry (named pack not confirmed)",
+          "url": "https://www.runawayparade.com/retailers",
+          "certainty": "inquiry only"
+        },
+        {
+          "name": "Faire (Runaway Parade)",
+          "type": "wholesale marketplace (expansion range; specific pack unverified)",
+          "url": "https://external.faire.com/brand/b_eds28822xu",
+          "certainty": "range listed; individual pack unverified"
+        }
+      ],
+      "sources": [
+        "https://gdofnc.herokuapp.com/games",
+        "https://gdofnc.herokuapp.com/users/michael-belsole-iii",
+        "https://www.runawayparade.com/shop/p/smug-owls-card-game-expansion-family-friendly-pack",
+        "https://www.runawayparade.com/retailers",
+        "https://external.faire.com/brand/b_eds28822xu"
+      ],
+      "warning": "Expansion only: requires Smug Owls base game. Age, players and duration inherit the base game's specifications. Publisher offers individual packs to consumers; separate wholesale pack availability requires confirmation."
+    },
+    {
+      "id": "smug-owls-poser",
+      "work": "smug-owls",
+      "name": "Smug Owls: Poser Owls",
+      "designers": [
+        "Mike Belsole",
+        "Grace Kendall"
+      ],
+      "publisher": "Runaway Parade Games",
+      "connection": "designer",
+      "region": "Asheville chapter",
+      "regionBasis": "Mike Belsole listed in GDofNC Asheville chapter; Grace Kendall location not independently verified.",
+      "age": 8,
+      "players": [
+        3,
+        15
+      ],
+      "minutes": [
+        15,
+        20
+      ],
+      "msrp": 8.99,
+      "sku": null,
+      "category": "Riddle party-game expansion",
+      "status": "published",
+      "requiresBaseGame": "Smug Owls",
+      "product": "https://www.runawayparade.com/shop/p/smug-owls-poser-owls-expansion-pack",
+      "routes": [
+        {
+          "name": "Runaway Parade Retailers",
+          "type": "publisher wholesale inquiry (named pack not confirmed)",
+          "url": "https://www.runawayparade.com/retailers",
+          "certainty": "inquiry only"
+        },
+        {
+          "name": "Faire (Runaway Parade)",
+          "type": "wholesale marketplace (expansion range; specific pack unverified)",
+          "url": "https://external.faire.com/brand/b_eds28822xu",
+          "certainty": "range listed; individual pack unverified"
+        }
+      ],
+      "sources": [
+        "https://gdofnc.herokuapp.com/games",
+        "https://gdofnc.herokuapp.com/users/michael-belsole-iii",
+        "https://www.runawayparade.com/shop/p/smug-owls-card-game-expansion-family-friendly-pack",
+        "https://www.runawayparade.com/retailers",
+        "https://external.faire.com/brand/b_eds28822xu"
+      ],
+      "warning": "Expansion only: requires Smug Owls base game. Age, players and duration inherit the base game's specifications. Publisher offers individual packs to consumers; separate wholesale pack availability requires confirmation."
     }
   ]
 }
